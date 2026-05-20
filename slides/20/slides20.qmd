@@ -1,13 +1,13 @@
 ---
-title: "Intro to <br>Web Scraping"
-subtitle: Day 20
+title: "Web Scraping"
+subtitle: Day 21
 title-slide-attributes:
   data-background-image: ../img/robot_mower2.jpg
   data-background-size: 35%
   data-background-position: bottom right
   data-background-opacity: "0.8"
   data-slide-number: none
-format:  
+format: 
   revealjs:
     incremental: true
     code-copy: true
@@ -30,6 +30,8 @@ library(ggthemes)
 library(nycflights23)
 library(here)
 library(httr2)
+library(rvest)
+library(readr)
 slides_theme = theme_minimal(
   base_family = "Atkinson Hyperlegible",
   base_size = 16)
@@ -42,49 +44,6 @@ theme_set(slides_theme)
 1. Web APIs (application programming interface): website offers a set of structured http requests that return JSON or XML files.
 
 2. Screen scraping:<br> extract data from source code of website, with html parser (easy) or regular expression matching (less easy).
-
-## API `httr` request from last class
-
-```{r}
-#| echo: true
-#| eval: false
-request("https://api.census.gov/data") %>% 
-    req_url_path_append("2019") %>% 
-    req_url_path_append("acs") %>% 
-    req_url_path_append("acs1") %>% 
-    req_url_query(get = c("NAME", "B02015_009E", "B02015_009M"), 
-                  `for` = I("state:*"), 
-                  key = census_api_key, 
-                  .multi = "comma")
-```
-
-```
-<httr2_request>
-GET
-https://api.census.gov/data/2019/acs/acs1?get=NAME,B02015_009E,B02015_009M&for=state:*&key=4a2344XXXXXXXXXXXXXXXXXXXXXXXXXXXXX
-Body: empty
-```
-
-Can use your browser to go to the URL address and see what will be returned
-
-
-## 
-
-When debugging, you can also test a single URL and build up your pipeline from there
-
-```{r}
-#| echo: true
-#| eval: false
-request("https://api.census.gov/data/2019/acs/acs1?get=NAME,B02015_009E,B02015_009M&for=state:*") 
-
-```
-
-```
-<httr2_request>
-GET
-https://api.census.gov/data/2019/acs/acs1?get=NAME,B02015_009E,B02015_009M&for=state:*
-Body: empty
-```
 
 ## API vs Screen Scraping
 
@@ -122,7 +81,11 @@ Body: empty
 
 - ...and more...
 
-## Checking for permission to scrape
+::: aside
+You can access a lot of information by visiting a website url followed by "robots.txt", e.g. <https://www.change.org/robots.txt>
+:::
+
+## Checking for permission to scrape through R
 
 
 Use `robotstxt::paths_allowed()` to see if you can scrape the web page.
@@ -228,6 +191,8 @@ Function       | Description
 - Take a look at the web page **and** the html source code 
 
     Chrome or Firefox: right click -> View page source
+    
+    right click -> Inspect will also help and highlight what part of site corresponds to what html code
 
 - Look for the `"table"` div ID or tag
 
@@ -239,6 +204,8 @@ Function       | Description
 
 :::
 :::::
+
+
 
 ## Read HTML into R
 
@@ -252,11 +219,11 @@ str(page)
 
 There are over 100 HTML elements: 
 
+::: nonincremental
   - Every HTML page must be in an `<html>` element, and it must have two children: `<head>` and `<body>`
   - Block tags like `<h1>`, `<p>`, `<ol>` form the structure of the page
   - Inline tags like `<b>`, `<i>`, and `<a>` format text inside block tags
-
-. . . 
+::: 
 
 We'll often work with `tables`. HTML tables are composed of four main elements `<table>`, `<tr>` (table row), `<th>` (table heading), and `<td>` (table data).
   
@@ -301,23 +268,14 @@ But we don't have a data frame yet...
 tables[[1]]
 ```
 
-## Parse a table into a data frame
+
+## Parse a table into a data frame/tibble
 
 ```{r top2022-df}
 top2024 <- html_table(tables[[1]])
 glimpse(top2024)
 ```
 
-## Parse tables into data frames
-
-If there had been multiple tables on the webpage, then we could parse them all at once using `html_table()`
-
-It returns a list of data frames
-
-```{r}
-table_list <- html_table(tables)
-str(table_list)
-```
 
 ## Scrape then wrangle
 
@@ -327,6 +285,7 @@ Data aren't ready for analysis, too many character columns!
 #| echo: false
 glimpse(top2024)
 ```
+
 
 ## Scrape then wrangle
 
@@ -342,7 +301,6 @@ top2024 <- top2024 %>%
 glimpse(top2024)
 ```
 
-
 ## Scraped data will almost always need wrangling/cleaning
 
 - Are numeric columns numeric?
@@ -351,22 +309,322 @@ glimpse(top2024)
 
 ## 
 
-![](../img/eighty-twenty-ruiz.png)
-
-. . . 
-
 ![](../img/ninety-ten-drob.png)
 
-::: aside
+## Data aren't always stored as tables
 
-Source: [Playing the Whole Game](https://www.tandfonline.com/doi/full/10.1080/10691898.2020.1799728#abstract), Kim & Hardin
+<https://www.carleton.edu/catalog/current/search/?subject=STAT&term=26SP>
+
+::: {.task .nonincremental}
+View the page source to try to find the html elements where this data is located (e.g. 'h1', 'p', 'table')
+
+- Course number
+- Course title
+- Course description
+- Course meetings
+- Faculty
+- Course meetings
 
 :::
+```{r}
+#| echo: false
+countdown(3)
+```
 
-## What next? 
+## 
 
-- Data we want to access isn't always stored in tables
+```{r}
+listings = read_html("https://www.carleton.edu/catalog/current/search/?subject=STAT&term=26SP")
+```
 
-  - Example: [Carleton course search](https://www.carleton.edu/catalog/current/search/?term=25/WI&subject=STAT&number=220)
+```{r}
+listings |>
+  html_elements("h3")
+```
+
+## 
+```{r}
+listings |>
+  html_elements("h3") |>
+  html_text()
+```
+
+
+## 
+
+```{r}
+listings |>
+  html_elements("h3") |>
+  html_text() |> 
+  str_squish()
+```
+
+# CSS selectors {.maize}
+
+## Selecting courseNumber class
+
+Course numbers are between `<span class="courseNumber"> ... </span>` tags
+
+These tags can be selected using `.` followed by the name of the class
+
+
+```{r}
+listings %>% 
+  html_elements(".courseNumber")
+```
+
+
+## Scraping courseNumbers
+
+```{r}
+listings %>% 
+  html_elements(".courseNumber") %>%
+  html_text()
+```
+
+## Scraping credits
+
+```{r}
+listings %>% 
+  html_elements(".credits") %>%
+  html_text()
+```
+
+## Scraping credits
+
+```{r}
+listings %>% 
+  html_elements(".credits") %>%
+  html_text() %>%
+  str_squish()
+```
+
+## 
+
+```{r}
+stat_spring2026 <- tibble(
+  course = listings %>% html_elements(".courseNumber") %>% html_text(),
+  title = listings %>% html_elements(".courseTitle") %>% html_text(),
+  credits = listings %>% html_elements(".credits") %>% html_text() %>% str_squish(),
+  description = listings %>% html_elements(".courseDetailWrapper") %>% html_text() %>% str_squish()
+)
+
+stat_spring2026
+```
+
+## What about sections?
+
+```{r}
+listings %>% 
+  html_elements(".course-section") %>%
+  html_element(".courseSectionNumber") %>% 
+  html_text() %>% 
+  str_squish()
+```
+
+## Sometimes, we can't get around regex :( 
+
+```{r}
+listings %>% 
+  html_elements(".classMeetings") %>% 
+  html_text() %>% 
+  str_squish()
+```
+
+## selectorGadget
+
+::::: columns
+::: {.column .nonincremental width="50%"}
+
+- Open source tool that eases CSS selector generation and discovery
+
+- Easiest to use with the [Chrome Extension](https://chrome.google.com/webstore/detail/selectorgadget/mhjhnkcfbdhnjickkkdbjoemdmbfginb) 
+
+- Find out more on the [SelectorGadget vignette](https://cran.r-project.org/web/packages/rvest/vignettes/selectorgadget.html)
+:::
+
+:::{.column .nonincremental width="50%"}
+
+![](../img/selector-gadget.png)
+:::
+:::::
+
+
+## selectorGadget
+
+::::: columns
+::: {.column .nonincremental width="50%"}
+
+- Click on the app logo next to the search bar
+- A box will open in the bottom right of the website
+- Click on a page element (it will turn green), SelectorGadget will generate a minimal CSS selector for that element, and will highlight (yellow) everything that is matched by the selector
+- Click on a highlighted element to remove it from the selector (red), or 
+click on an unhighlighted element to add it to the selector
+:::
+
+:::{.column .nonincremental width="50%"}
+
+![](../img/selector-gadget.gif)
+
+:::
+:::::
+
+
+
+## Try it 
+
+::: {.task .nonincremental}
+- Use the SelectorGadget to explore <http://www.imdb.com/chart/top>
+
+- What should the columns of our target dataset be? Do they correspond to any specific css selectors?
+:::
+
+```{r echo=FALSE}
+countdown(3)
+```
+
+## Extract title
+
+```{r}
+#| error: true
+
+
+imdb <- read_html("http://www.imdb.com/chart/top")
+titles <- imdb %>%
+  html_elements(".ipc-title-link-wrapper .ipc-title__text") %>%
+  html_text()
+
+head(titles)
+
+```
+
+## With local version of website
+
+```{r}
+imdb_local <- read_html("IMDb Top 250 Movies.html")
+titles <- imdb_local %>%
+  html_elements(".with-margin .ipc-title__text") %>%
+  html_text()
+
+
+titles
+```
+
+## Extract year
+
+```{r}
+years <- imdb_local %>%
+  html_elements(".cli-title-metadata-item:nth-child(1)") %>%
+  html_text()
+
+head(years)
+
+```
+
+
+
+## Extract runtime
+
+```{r}
+runtimes <- imdb_local %>%
+  html_elements(".cli-title-metadata-item:nth-child(2)") %>%
+  html_text()
+
+head(runtimes)
+
+```
+
+
+
+
+## Extract MPAA rating
+
+
+```{r}
+mpaas <- imdb_local %>%
+  html_elements(".cli-title-metadata-item:nth-child(3)") %>%
+  html_text()
+
+head(mpaas)
+
+```
+
+
+## Put the pieces together
+
+```{r}
+#| error: true
+
+
+imdb_top_250 <- tibble(
+  title = titles, 
+  year = years, 
+  runtime = runtimes,
+  mpaa = mpaas
+  )
+
+imdb_top_250
+```
+
+## Scraping `mpaas` directly doesn't catch the NA's
+
+There are 250 movies but only 245 MPAA ratings
+
+```{r}
+length(mpaas)
+length(titles)
+```
+
+Solution: scrape movies first, and then extract elements: 
+
+```{r}
+movies <- imdb_local |>
+  html_elements(".cli-children") 
+
+movies |>
+  html_element(".cli-title-metadata-item:nth-child(3)") |>
+  html_text() |>
+  length()
+```
+
+## What do we do if scraping doesn't work? 
+
+1. Is there an API available? Can I access it as a student/researcher at no/low cost?
+   - IMDb: Yes, but cost prohibitive
+
+2. Is there a different scraping tool available? 
+   - Yes, {RSelenium} is one that might work, but beyond the scope of this course
   
-- More next class! 
+3. Can I get the information I need from a different website?
+   - [The Movie Database](https://www.themoviedb.org/?language=en-US) might work
+
+4. If I download the page, is more information available? 
+   - In this case, yes, but might not always work
+
+# Ethics
+
+## Considerations
+
+- We don't want to scrape a website more than we need to - server hits
+- For projects that involve intensive data-gathering:
+    - use an R script to read in the "raw" data, clean it, and save it to a tidy csv
+    - Read your "clean" data to your .qmd and proceed as usual - don't rescrape every time to get your data!
+- Again, check terms of service/use to see if a site allows you to scrape
+- Even if scraping is legally allowed or website makes no comment, ask yourself whether people's privacy is being respected with the scraping you are doing
+
+## Your turn: 
+
+::: {.task .nonincremental}
+
+- In an R script:
+
+  - Scrape the names, scores, and years of most popular TV shows on IMDB:
+  [www.imdb.com/chart/tvmeter](http://www.imdb.com/chart/tvmeter)
+  
+  - Create a data frame called `tvshows` with the variables:
+    `rank`, `title`, `stars`, `year`, `episodes`, `n_ratings`
+    
+  - Wrangle your resulting data so that all variable types are imported correctly
+  
+  - Use `write_csv` to save your file. If time, read it into the `20-scraping.qmd` and make a graph
+:::

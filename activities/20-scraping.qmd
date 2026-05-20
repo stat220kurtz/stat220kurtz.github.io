@@ -47,35 +47,7 @@ View the page source to try to find the html elements where this data is located
 
 # Scraping IMDb Movie Page 
 
-```{r}
-#imdb <- read_html("http://www.imdb.com/chart/top")
-```
-
-```{r, eval=FALSE}
-#| eval: false
-
-#_______ <- imdb %>%
-#  html_elements(".with-margin .ipc-title__text") %>%
-#  html_text()
-
-#_______ <- imdb %>%
-#  html_elements(".cli-title-metadata-item:nth-child(1)") %>%
-#  html_text()
-
-#_______ <- imdb %>%
-#  html_elements(".cli-title-metadata-item:nth-child(2)") %>%
-#  html_text()
-
-#_______ <- imdb %>%
-#  html_elements(".cli-title-metadata-item:nth-child(3)") %>%
-#  html_text()
-
-#imdb_top_250 <- tibble(
-  
-#  )
-
-#imdb_top_250
-```
+You can save your own local version of the site if you'd like to code along by right clicking in your browser on the page and choosing Save as... Then keep the default file type (.html).
 
 # Your Turn: IMDb TV Shows Page
 
