@@ -26,7 +26,7 @@
     "href": "index.html",
     "title": "Stat 220: Intro to Data Science",
     "section": "",
-    "text": "This page contains an outline of the topics, content, and assignments for the term. Note that this schedule will be updated as the term progresses and the timeline of topics and assignments might be updated. Any major changes to due dates will be announced in class and indicated in bold here.\n\n\n\n\n\n\n\n\nWEEK\nDOW\nDATE\nPREPARE\nTOPIC\nMATERIALS\nDUE\n\n\n\n\n1\nM\nMon, Mar 30\n📝complete welcome survey\nWelcome + data, R review\nslides01\n\n\n\n\n1\nW\nWed, Apr 1\n📚 R basics  📚 R4DS 28.1-28.5  📺 git and GitHub for poets  📝 Read syllabus\nGithub + reproducible reports\nslides02  02-example-unvotes  UN report to replicate\n\n\n\n\n1\nF\nFri, Apr 3\n📝 10 minute activity on markdown  📚 R4DS Ch1  📺 intro to ggplot\nggplot\nslides03  03-ggplot-intro  Survivor data\nHW 1\n\n\n2\nM\nMon, Apr 6\n📚 DataViz 17-21 \nTheming + Design\nslides04  TB Data\n\n\n\n\n2\nW\nWed, Apr 8\n📚 DataViz 15 \nMaps/spatial data\nslides05  05-maps  ACS Data\nHW 2\n\n\n2\nF\nFri, Apr 10\n📺 first 15 minutes of Accessible Data Science Beyond Visual Models  📚 Skim Writing Alt Text to Communicate the Meaning in Data Visualizations\nAccesibility for data viz\nslides06\n\n\n\n\n3\nM\nMon, Apr 13\n📚 R4DS 3.1-3.4 \nVerbs\nslides07  07-verbs\n\n\n\n\n3\nW\nWed, Apr 15\n📚 R4DS 3.5  📚 R4DS 5.1-5.4 \nGroups and summarizing Tidy data\nslides08  08-dplyr2\nHW 3\n\n\n3\nF\nFri, Apr 17\n📚 R4DS 4 \nCode style\nslides09\n\n\n\n\n4\nM\nMon, Apr 20\n📚 R4DS 19.1-19.3\nCombining datasets\nslides10  10-combining\n\n\n\n\n4\nW\nWed, Apr 22\n📚 R4DS 7.1-7.4  📚 R4DS 17.1-17.3 \nImport data and dates/times\nslides11  11-import\nHW 4\n\n\n4\nF\nFri, Apr 24\nNO CLASS - FEEL FREE TO TAKE A BREAK, CATCH UP, OR LEARN TO BUILD A WEBSITE\nOPTIONAL: building a website using GitHub Pages  Note: in YouTube tutorial, she clones repo slightly differently than we do. You can use usual procedure.\nGetting started with GitHub Pages  YouTube Tutorial with Quarto and GitHub Pages\n\n\n\n\n5\nM\nMon, Apr 27\n📚 R4DS 16 \nWorking with factors\nslides12  12-factors\nPortfolio 1\n\n\n5\nW\nWed, Apr 29\n📚 R4DS 14  📚 R4DS 15.1-15.5\nWorking with strings and Regex\nslides13  13-strings-regex\n\n\n\n\n5\nF\nFri, May 1\n📚 MDSR 19.2  🌎 Google ngram viewer\nIntro to Text Analysis\nslides14  14-text-case-study\nHW 5\n\n\n6\nM\nMon, May 4\n\n\n🏝️ Midterm Break; no class\n\n\n\n\n\n\n6\nW\nWed, May 6\n📚 The Trouble with Sentiment Analysis\nText Analysis\nslides15  15-sentiment\n\n\n\n\n6\nF\nFri, May 8\n📚 R4DS 25\nFunctions\nslides16  16-functions\nPortfolio 2\n\n\n7\nM\nMon, May 11\n\n\n\n\n\n\n\n\n\n\n7\nW\nWed, May 13\n📚 MDSR 7.1-7.3\nIteration\nslides17  17-iteration\nHW6\n\n\n7\nF\nFri, May 15\n\n\nIteration II\nslides18  18-iteration-2\n\n\n\n\n8\nM\nMon, May 18\n\n\nAPIs\nslides19  19-apis\nHW7\n\n\n8\nW\nWed, May 20\n📚 R4DS 24.2;24.5  📝 install and test selectorGadget\nScraping I\nslides20  20-scraping\nFinal Project Idea Form\n\n\n8\nF\nFri, May 22\n\n\nScraping II\ntbd\nFinal Project Ranking Form\n\n\n9\nM\nMon, May 25\n🌎 Explore htmlWidgets gallery + source code  🌎 Explore NZ Earthquakes and source code\nIntro to Interactivity\ntbd\nHW8  Portfolio 3\n\n\n9\nW\nWed, May 27\nPick one:  📺 Shiny basics playlist  📚Ch 1-2 of Mastering Shiny\nShiny 1\ntbd\n\n\n\n\n9\nF\nFri, May 29\nPick one:  📺 Reactivity in shiny playlist  📚Ch 3 of Mastering Shiny\nShiny 2\ntbd\n\n\n\n\n10\nM\nMon, Jun 1\n\n\nProject Demos\ntbd\nPortfolio 4\n\n\n10\nW\nWed, Jun 3\n\n\nProject Demos\ntbd\nHW9\n\n\n\n\nNA\nMon, Jun 8\n\n\nFinal Project Due @ noon\ntbd\nFinal Project",
+    "text": "This page contains an outline of the topics, content, and assignments for the term. Note that this schedule will be updated as the term progresses and the timeline of topics and assignments might be updated. Any major changes to due dates will be announced in class and indicated in bold here.\n\n\n\n\n\n\n\n\nWEEK\nDOW\nDATE\nPREPARE\nTOPIC\nMATERIALS\nDUE\n\n\n\n\n1\nM\nMon, Mar 30\n📝complete welcome survey\nWelcome + data, R review\nslides01\n\n\n\n\n1\nW\nWed, Apr 1\n📚 R basics  📚 R4DS 28.1-28.5  📺 git and GitHub for poets  📝 Read syllabus\nGithub + reproducible reports\nslides02  02-example-unvotes  UN report to replicate\n\n\n\n\n1\nF\nFri, Apr 3\n📝 10 minute activity on markdown  📚 R4DS Ch1  📺 intro to ggplot\nggplot\nslides03  03-ggplot-intro  Survivor data\nHW 1\n\n\n2\nM\nMon, Apr 6\n📚 DataViz 17-21 \nTheming + Design\nslides04  TB Data\n\n\n\n\n2\nW\nWed, Apr 8\n📚 DataViz 15 \nMaps/spatial data\nslides05  05-maps  ACS Data\nHW 2\n\n\n2\nF\nFri, Apr 10\n📺 first 15 minutes of Accessible Data Science Beyond Visual Models  📚 Skim Writing Alt Text to Communicate the Meaning in Data Visualizations\nAccesibility for data viz\nslides06\n\n\n\n\n3\nM\nMon, Apr 13\n📚 R4DS 3.1-3.4 \nVerbs\nslides07  07-verbs\n\n\n\n\n3\nW\nWed, Apr 15\n📚 R4DS 3.5  📚 R4DS 5.1-5.4 \nGroups and summarizing Tidy data\nslides08  08-dplyr2\nHW 3\n\n\n3\nF\nFri, Apr 17\n📚 R4DS 4 \nCode style\nslides09\n\n\n\n\n4\nM\nMon, Apr 20\n📚 R4DS 19.1-19.3\nCombining datasets\nslides10  10-combining\n\n\n\n\n4\nW\nWed, Apr 22\n📚 R4DS 7.1-7.4  📚 R4DS 17.1-17.3 \nImport data and dates/times\nslides11  11-import\nHW 4\n\n\n4\nF\nFri, Apr 24\nNO CLASS - FEEL FREE TO TAKE A BREAK, CATCH UP, OR LEARN TO BUILD A WEBSITE\nOPTIONAL: building a website using GitHub Pages  Note: in YouTube tutorial, she clones repo slightly differently than we do. You can use usual procedure.\nGetting started with GitHub Pages  YouTube Tutorial with Quarto and GitHub Pages\n\n\n\n\n5\nM\nMon, Apr 27\n📚 R4DS 16 \nWorking with factors\nslides12  12-factors\nPortfolio 1\n\n\n5\nW\nWed, Apr 29\n📚 R4DS 14  📚 R4DS 15.1-15.5\nWorking with strings and Regex\nslides13  13-strings-regex\n\n\n\n\n5\nF\nFri, May 1\n📚 MDSR 19.2  🌎 Google ngram viewer\nIntro to Text Analysis\nslides14  14-text-case-study\nHW 5\n\n\n6\nM\nMon, May 4\n\n\n🏝️ Midterm Break; no class\n\n\n\n\n\n\n6\nW\nWed, May 6\n📚 The Trouble with Sentiment Analysis\nText Analysis\nslides15  15-sentiment\n\n\n\n\n6\nF\nFri, May 8\n📚 R4DS 25\nFunctions\nslides16  16-functions\nPortfolio 2\n\n\n7\nM\nMon, May 11\n\n\n\n\n\n\n\n\n\n\n7\nW\nWed, May 13\n📚 MDSR 7.1-7.3\nIteration\nslides17  17-iteration\nHW6\n\n\n7\nF\nFri, May 15\n\n\nIteration II\nslides18  18-iteration-2\n\n\n\n\n8\nM\nMon, May 18\n\n\nAPIs\nslides19  19-apis\nHW7\n\n\n8\nW\nWed, May 20\n📚 R4DS 24.2;24.5  📝 install and test selectorGadget\nScraping I\nslides20  20-scraping\nFinal Project Idea Form\n\n\n8\nF\nFri, May 22\n\n\nWork session\n\n\nFinal Project Ranking Form\n\n\n9\nM\nMon, May 25\n🌎 Explore htmlWidgets gallery + source code  🌎 Explore NZ Earthquakes and source code\nIntro to Interactivity\ntbd\nHW8  Portfolio 3\n\n\n9\nW\nWed, May 27\nPick one:  📺 Shiny basics playlist  📚Ch 1-2 of Mastering Shiny\nShiny 1\ntbd\n\n\n\n\n9\nF\nFri, May 29\nPick one:  📺 Reactivity in shiny playlist  📚Ch 3 of Mastering Shiny\nShiny 2\ntbd\n\n\n\n\n10\nM\nMon, Jun 1\n\n\nProject Demos\ntbd\nPortfolio 4\n\n\n10\nW\nWed, Jun 3\n\n\nProject Demos\ntbd\nHW9\n\n\n\n\nNA\nMon, Jun 8\n\n\nFinal Project Due @ noon\ntbd\nFinal Project",
     "crumbs": [
       "Course information",
       "Schedule"
@@ -5394,5 +5394,68 @@
     "title": "Web Scraping",
     "section": "Your turn:",
     "text": "Your turn:\n\n\nIn an R script:\n\nScrape the names, scores, and years of most popular TV shows on IMDB: www.imdb.com/chart/tvmeter\nCreate a data frame called tvshows with the variables: rank, title, stars, year, episodes, n_ratings\nWrangle your resulting data so that all variable types are imported correctly\nUse write_csv to save your file. If time, read it into the 20-scraping.qmd and make a graph"
+  },
+  {
+    "objectID": "portfolio/final.html",
+    "href": "portfolio/final.html",
+    "title": "Final Project",
+    "section": "",
+    "text": "The goal of this project is for you to demonstrate proficiency in the areas of the data science lifecycle we’ve focused on:\n\nAcquire\nWrangle\nVisualize\nCommunicate\nDocument\n\nThis project is intentionally open-ended. There is no limit on what tools or packages you may use, but you should demonstrate proficiency with the {tidyverse} tools that we’ve focused on in class. You should focus on data that was not accessible to you in previous stat classes.\n\n\n\nAcquire data from at least 2 sources\nAcquire data using one of the advanced techniques discussed in class\nConsider the who, what, when, why, and how of your datasets, with particular attention given to the ethical considerations\nWork with a type of data that was not accessible to you as a Stat120 student (e.g. text, spatial, time series, network, etc.)\n\n\n\n\n\nDemonstrate proficiency with joining data\nDemonstrate proficiency with tidying data\nDemonstrate proficiency using non-numeric data types\n\nGeospatial data\nText data\nDate/time data\nFactors\n\n\n\n\n\n\nCreate high-quality, customized graphics using R/ggplot\nDeliberately consider design choices, labelling, space, etc. - do not just use R/ggplot defaults\n\n\n\n\nYou’ll communicate your findings through a final product produced in R:\n\nWebsite\nInteractive shiny app\nSlideshow\netc.\n\nWhatever product form you choose, I’ll be looking for a high degree of professionalism and polish.\n\n\n\n\nAll group members have a commit history on GitHub\nCode is well-documented and clean\nProject is organized and I can navigate your repo"
+  },
+  {
+    "objectID": "portfolio/final.html#acquire",
+    "href": "portfolio/final.html#acquire",
+    "title": "Final Project",
+    "section": "",
+    "text": "Acquire data from at least 2 sources\nAcquire data using one of the advanced techniques discussed in class\nConsider the who, what, when, why, and how of your datasets, with particular attention given to the ethical considerations\nWork with a type of data that was not accessible to you as a Stat120 student (e.g. text, spatial, time series, network, etc.)"
+  },
+  {
+    "objectID": "portfolio/final.html#wrangle",
+    "href": "portfolio/final.html#wrangle",
+    "title": "Final Project",
+    "section": "",
+    "text": "Demonstrate proficiency with joining data\nDemonstrate proficiency with tidying data\nDemonstrate proficiency using non-numeric data types\n\nGeospatial data\nText data\nDate/time data\nFactors"
+  },
+  {
+    "objectID": "portfolio/final.html#visualize",
+    "href": "portfolio/final.html#visualize",
+    "title": "Final Project",
+    "section": "",
+    "text": "Create high-quality, customized graphics using R/ggplot\nDeliberately consider design choices, labelling, space, etc. - do not just use R/ggplot defaults"
+  },
+  {
+    "objectID": "portfolio/final.html#communicate",
+    "href": "portfolio/final.html#communicate",
+    "title": "Final Project",
+    "section": "",
+    "text": "You’ll communicate your findings through a final product produced in R:\n\nWebsite\nInteractive shiny app\nSlideshow\netc.\n\nWhatever product form you choose, I’ll be looking for a high degree of professionalism and polish."
+  },
+  {
+    "objectID": "portfolio/final.html#document",
+    "href": "portfolio/final.html#document",
+    "title": "Final Project",
+    "section": "",
+    "text": "All group members have a commit history on GitHub\nCode is well-documented and clean\nProject is organized and I can navigate your repo"
+  },
+  {
+    "objectID": "portfolio/final.html#project-progress-demos",
+    "href": "portfolio/final.html#project-progress-demos",
+    "title": "Final Project",
+    "section": "Project progress demos",
+    "text": "Project progress demos\nYou should prepare a 6 minute presentation of your progress so far on the final projects. This presentation will make up 15% of your final project grade. Please focus on:\n\nThe data you’ve gathered/will gather\nYour research questions\n\nYour presentation should include:\n\nAn overview of your data source(s)\n\nAre the sources trustworthy?\nIs the data real/accurate?\nDid you need to use any scraping/APIs/etc. to access the data?\n\nAn overview of your data structure\n\nWhat are the variables? What are the cases?\nWhat is the level of detail/aggregation?\nDoes the data contain non-standard formats discussed in class? (text, spatial, time, etc.)\n\nYour primary research questions\n\nWhy are these questions fun/interesting/important to answer?\nIs it clear that they are answerable with the data you have?\n\n2-3 static graphs or tables, or an interactive visual\n\nThese should provide more context to your data (e.g. distributions or comparisons)\nand/or begin to answer your research questions\nShould be polished and easy to read/understand\nIf you have done a substantial amount of data gathering/cleaning work and would prefer to discuss that, it’s OK to include only 1-2 static graphs or tables.\n\nEnd with a 1 slide overview of the additional work you plan to do\n\nAre you adding interactivity?\nDo you have additional data gathering to do?\n\nDid all group members speak?\n\nEach group has a 10 minute slot for the presentation (~6 minutes) questions (~2 minutes) and transitions (~2 minutes). I will cut presentations off at 8 minutes, leaving less time for questions and feedback.\nI will circulate a peer feedback google form before the presentations. You will give each other feedback on what each project has done well, and what are some potential areas to focus on before the final version is submitted. The point is not to present a finished product, but to gather ideas and feedback before moving into the final stage of the project.\nYou are welcome to provide feedback to all of the groups, but are only required to complete the form for the groups presenting on your non-presentation day. I also expect everybody to ask at least one question during the Q&A period over the two days. These aspects of participation will be a part of your final project grade."
+  },
+  {
+    "objectID": "portfolio/final.html#project-demos-schedule-tbd",
+    "href": "portfolio/final.html#project-demos-schedule-tbd",
+    "title": "Final Project",
+    "section": "Project Demos schedule (TBD)",
+    "text": "Project Demos schedule (TBD)\nIf your group would like to switch with another group, just let me know. If your group needs to present on the other day but you do not have a group to switch with, let me know ASAP."
+  },
+  {
+    "objectID": "portfolio/final.html#what-if-im-assigned-a-group-member-who-does-not-do-their-fair-share-of-the-work",
+    "href": "portfolio/final.html#what-if-im-assigned-a-group-member-who-does-not-do-their-fair-share-of-the-work",
+    "title": "Final Project",
+    "section": "What if I’m assigned a group member who does not do their fair share of the work?",
+    "text": "What if I’m assigned a group member who does not do their fair share of the work?\nIf this becomes an issue early in the project period, I may remove individuals from group projects. If you are removed from a group, it means that you are responsible for submitting a complete project on your own. Since you will not be able to demonstrate key aspects of the project goals which require working in groups, your final grade will also be impacted.\nI will also ask everyone to complete a reflection form at the end of the project period. If a group member stops participating after the group presentations, their final grade will be impacted."
   }
 ]
