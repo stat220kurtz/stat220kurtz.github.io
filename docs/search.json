@@ -5457,5 +5457,334 @@
     "title": "Final Project",
     "section": "What if I’m assigned a group member who does not do their fair share of the work?",
     "text": "What if I’m assigned a group member who does not do their fair share of the work?\nIf this becomes an issue early in the project period, I may remove individuals from group projects. If you are removed from a group, it means that you are responsible for submitting a complete project on your own. Since you will not be able to demonstrate key aspects of the project goals which require working in groups, your final grade will also be impacted.\nI will also ask everyone to complete a reflection form at the end of the project period. If a group member stops participating after the group presentations, their final grade will be impacted."
+  },
+  {
+    "objectID": "slides/22/slides22.html#today",
+    "href": "slides/22/slides22.html#today",
+    "title": "Intro to Interactivity in R",
+    "section": "Today",
+    "text": "Today\n\nQuarto outputs\nDashboards\nIntro to interactivity"
+  },
+  {
+    "objectID": "slides/22/slides22.html#rmarkdown-outputs-pdf",
+    "href": "slides/22/slides22.html#rmarkdown-outputs-pdf",
+    "title": "Intro to Interactivity in R",
+    "section": "rmarkdown outputs: pdf",
+    "text": "rmarkdown outputs: pdf\n\n\n\n---\ntitle: \"Example Document\"\nauthor: \"Amanda Luby\"\ndate: \"2025-02-26\"\noutput:\n  pdf_document\n---"
+  },
+  {
+    "objectID": "slides/22/slides22.html#rmarkdown-outputs-html",
+    "href": "slides/22/slides22.html#rmarkdown-outputs-html",
+    "title": "Intro to Interactivity in R",
+    "section": "rmarkdown outputs: html",
+    "text": "rmarkdown outputs: html\n\n\n\n---\ntitle: \"Example Document\"\nauthor: \"Amanda Luby\"\ndate: \"2025-02-26\"\noutput:\n  html_document\n---"
+  },
+  {
+    "objectID": "slides/22/slides22.html#rmarkdown-outputs-html-custom-theme",
+    "href": "slides/22/slides22.html#rmarkdown-outputs-html-custom-theme",
+    "title": "Intro to Interactivity in R",
+    "section": "rmarkdown outputs: html, custom theme",
+    "text": "rmarkdown outputs: html, custom theme\n\n\n\n---\ntitle: \"Example Document\"\nauthor: \"Amanda Luby\"\ndate: \"2025-02-26\"\noutput:\n  html_document:\n    theme: darkly\n---"
+  },
+  {
+    "objectID": "slides/22/slides22.html#rmarkdown-outputs-github-flavored-markdown",
+    "href": "slides/22/slides22.html#rmarkdown-outputs-github-flavored-markdown",
+    "title": "Intro to Interactivity in R",
+    "section": "rmarkdown outputs: github-flavored markdown",
+    "text": "rmarkdown outputs: github-flavored markdown\n\n\n\n---\ntitle: \"Example Document\"\nauthor: \"Amanda Luby\"\ndate: \"2025-02-26\"\noutput:\n  github_document\n---"
+  },
+  {
+    "objectID": "slides/22/slides22.html#rmarkdown-outputs-html-theme-in-a-package",
+    "href": "slides/22/slides22.html#rmarkdown-outputs-html-theme-in-a-package",
+    "title": "Intro to Interactivity in R",
+    "section": "rmarkdown outputs: html theme in a package",
+    "text": "rmarkdown outputs: html theme in a package\n\n\n\n---\ntitle: \"Example Document\"\nauthor: \"Amanda Luby\"\ndate: \"2025-02-26\"\noutput:\n prettydoc::html_pretty:\n    theme: hpstr\n---"
+  },
+  {
+    "objectID": "slides/22/slides22.html#dashboards",
+    "href": "slides/22/slides22.html#dashboards",
+    "title": "Intro to Interactivity in R",
+    "section": "Dashboards",
+    "text": "Dashboards\n\n\n\n---\ntitle: \"Recent Earthquakes in Aotearoa New Zealand\"\nauthor: \"Of Weak Intensity or Greater\"\nformat: \n  dashboard:\n    orientation: columns\n    theme: yeti\n---"
+  },
+  {
+    "objectID": "slides/22/slides22.html#components-of-a-dashboard",
+    "href": "slides/22/slides22.html#components-of-a-dashboard",
+    "title": "Intro to Interactivity in R",
+    "section": "Components of a dashboard",
+    "text": "Components of a dashboard\n\nNavigation Bar and Pages — Title and author along with links to sub-pages (if more than one page is defined).\nSidebars, Rows & Columns, and Tabsets — Rows and columns using markdown heading (with optional attributes to control height, width, etc.). Sidebars for interactive inputs. Tabsets to further divide content.\nSections – Sections are containers for cell outputs and free form markdown text. The content of sections typically maps to cells in your notebook or source document."
+  },
+  {
+    "objectID": "slides/22/slides22.html#navigation-bar-and-pages",
+    "href": "slides/22/slides22.html#navigation-bar-and-pages",
+    "title": "Intro to Interactivity in R",
+    "section": "Navigation bar and pages",
+    "text": "Navigation bar and pages\nThe title and author are specified as usual. You can also include a logo and one or more nav-buttons\n---\ntitle: \"Palmer Penguins\"\nauthor: \"Your Name\"\nformat: \n  dashboard:\n    orientation: columns\n    logo: https://allisonhorst.github.io/palmerpenguins/logo.png\n    nav-buttons:\n      - text: \"Data Source\"\n        href: https://allisonhorst.github.io/palmerpenguins/\n---"
+  },
+  {
+    "objectID": "slides/22/slides22.html#rows-and-columns",
+    "href": "slides/22/slides22.html#rows-and-columns",
+    "title": "Intro to Interactivity in R",
+    "section": "Rows and columns",
+    "text": "Rows and columns\n\n## Column {width=60%}\n\nR code chunk here to create Chart 1\n\n## Column {width=40%}\n\nR code chunk here to create Chart 2\n\n\nR code chunk here to create Chart 3"
+  },
+  {
+    "objectID": "slides/22/slides22.html#sections",
+    "href": "slides/22/slides22.html#sections",
+    "title": "Intro to Interactivity in R",
+    "section": "Sections",
+    "text": "Sections\n\n## Column {width=35%}\n\n### Chart 2\n\n### Chart 3"
+  },
+  {
+    "objectID": "slides/22/slides22.html#interactive-graphics-add-dimensions-to-static-visualizations-via-features-that-the-user-controls",
+    "href": "slides/22/slides22.html#interactive-graphics-add-dimensions-to-static-visualizations-via-features-that-the-user-controls",
+    "title": "Intro to Interactivity in R",
+    "section": "Interactive Graphics add dimensions to static visualizations via features that the user controls",
+    "text": "Interactive Graphics add dimensions to static visualizations via features that the user controls"
+  },
+  {
+    "objectID": "slides/22/slides22.html#features-well-focus-on-in-this-class",
+    "href": "slides/22/slides22.html#features-well-focus-on-in-this-class",
+    "title": "Intro to Interactivity in R",
+    "section": "Features we’ll focus on in this class:",
+    "text": "Features we’ll focus on in this class:\n\nHovering\n\nDisplay additional information about an observation or group via cursor\n\nChanging the representation of the data\n\nOption to select variables\nOption to select graph\nOption to tweak parameters of graphs\n\nFiltering/subsetting\n\nAllow user to control which subset of the data is shown"
+  },
+  {
+    "objectID": "slides/22/slides22.html#workflow",
+    "href": "slides/22/slides22.html#workflow",
+    "title": "Intro to Interactivity in R",
+    "section": "Workflow",
+    "text": "Workflow\n\nStart with a static graph, describe what insights it offers, then build up\nDemonstrate how the interactive features allow you to obtain additional insight that you would not otherwise be able to\n\nJust because you can doesn’t mean you should\n\nDocument how to use the features (“click on the drop down menu to choose a variable”)"
+  },
+  {
+    "objectID": "slides/22/slides22.html#explanation-to-exploration",
+    "href": "slides/22/slides22.html#explanation-to-exploration",
+    "title": "Intro to Interactivity in R",
+    "section": "Explanation \\(\\to\\) Exploration",
+    "text": "Explanation \\(\\to\\) Exploration\nInteractive components can help with both exploration and explanation\n\nExploration: Open-ended; the user decides what the story is\n\nNCAA Swimming Data Explorer\nEconomic Census Industry Data\n\nExplanation: fully static; the story is the same regardless of what the user does\n\nEuro Final"
+  },
+  {
+    "objectID": "slides/22/slides22.html#plotly",
+    "href": "slides/22/slides22.html#plotly",
+    "title": "Intro to Interactivity in R",
+    "section": "plotly",
+    "text": "plotly\n\nVisualization library for interactive and dynamic web-based graphics\nPlots work in multiple formats\n\nviewer windows\nQuarto documents\nshiny apps"
+  },
+  {
+    "objectID": "slides/22/slides22.html#static-plot",
+    "href": "slides/22/slides22.html#static-plot",
+    "title": "Intro to Interactivity in R",
+    "section": "Static plot",
+    "text": "Static plot\n\n\ngap2021 &lt;- gapminder %&gt;% \n  filter(year == 2021) %&gt;%\n  ggplot(aes(x = income, y = life, color = four_regions, size = population)) +\n    geom_point() +\n  labs(\n    x = \"GDP per capita\",\n    y = \"Life expectancy\",\n    color = \"Region\"\n  ) +\n  scale_x_continuous(labels = scales::dollar_format()) +\n  theme_minimal()\n\ngap2021"
+  },
+  {
+    "objectID": "slides/22/slides22.html#static-to-interactive",
+    "href": "slides/22/slides22.html#static-to-interactive",
+    "title": "Intro to Interactivity in R",
+    "section": "Static \\(\\to\\) interactive",
+    "text": "Static \\(\\to\\) interactive\n\nlibrary(plotly)\nggplotly(gap2021)"
+  },
+  {
+    "objectID": "slides/22/slides22.html#wouldnt-it-be-nice-if-we-could-see-the-country-name-when-we-hover",
+    "href": "slides/22/slides22.html#wouldnt-it-be-nice-if-we-could-see-the-country-name-when-we-hover",
+    "title": "Intro to Interactivity in R",
+    "section": "Wouldn’t it be nice if we could see the country name when we hover?",
+    "text": "Wouldn’t it be nice if we could see the country name when we hover?\n\n\ngap2021 &lt;- gapminder %&gt;% \n  filter(year == 2021) %&gt;%\n  ggplot(aes(x = income, \n             y = life, \n             color = four_regions, \n             size = population,\n             text = country)) +\n    geom_point() +\n  labs(\n    x = \"GDP per capita\",\n    y = \"Life expectancy\",\n    color = \"Region\"\n  ) +\n  scale_x_continuous(labels = scales::dollar_format()) +\n  theme_minimal()\n\nggplotly(gap2021)"
+  },
+  {
+    "objectID": "slides/22/slides22.html#wouldnt-it-be-nice-if-we-could-see-the-country-name-when-we-hover-output",
+    "href": "slides/22/slides22.html#wouldnt-it-be-nice-if-we-could-see-the-country-name-when-we-hover-output",
+    "title": "Intro to Interactivity in R",
+    "section": "Wouldn’t it be nice if we could see the country name when we hover?",
+    "text": "Wouldn’t it be nice if we could see the country name when we hover?"
+  },
+  {
+    "objectID": "slides/22/slides22.html#wouldnt-it-be-nice-if-we-could-see-only-the-country-name-when-we-hover",
+    "href": "slides/22/slides22.html#wouldnt-it-be-nice-if-we-could-see-only-the-country-name-when-we-hover",
+    "title": "Intro to Interactivity in R",
+    "section": "Wouldn’t it be nice if we could see only the country name when we hover?",
+    "text": "Wouldn’t it be nice if we could see only the country name when we hover?\n\n\nggplotly(gap2021, tooltip = \"text\")"
+  },
+  {
+    "objectID": "slides/22/slides22.html#your-turn",
+    "href": "slides/22/slides22.html#your-turn",
+    "title": "Intro to Interactivity in R",
+    "section": "Your turn",
+    "text": "Your turn\n\nLoad the {palmerpenguins} data set and create a scatterplot of body_mass_g vs. flipper_length_mm from the penguins data set. Use color and shape to specify the species.\nOnce you have a static graphic you’re happy with, load {plotly} and convert it to an interactive graphic.\n\nWhat tools tips are included by default?\nChange the default tooltip to include “Species”\n(If time) use stringr so that the tooltip shows: “Species: Adelie” instead of just “Adelie”"
+  },
+  {
+    "objectID": "slides/22/slides22.html#your-turn-2",
+    "href": "slides/22/slides22.html#your-turn-2",
+    "title": "Intro to Interactivity in R",
+    "section": "Your turn 2",
+    "text": "Your turn 2\n\nCreate a bar chart of species from the penguins data set, then convert it to an interactive bar chart.\n\nWhat information is included in the tooltips by default?\nWhat would you change?\n(If time) change colors of bars to match color scheme in previous exercise"
+  },
+  {
+    "objectID": "slides/22/slides22.html#leaflet-1",
+    "href": "slides/22/slides22.html#leaflet-1",
+    "title": "Intro to Interactivity in R",
+    "section": "Leaflet",
+    "text": "Leaflet\n\nLeaflet is a javascript library AND an R package\nFully open source\nCan make choropleths (non-ggplot-syntax) or proportional symbol maps"
+  },
+  {
+    "objectID": "slides/22/slides22.html#create-a-default-leaflet-map",
+    "href": "slides/22/slides22.html#create-a-default-leaflet-map",
+    "title": "Intro to Interactivity in R",
+    "section": "Create a default leaflet map",
+    "text": "Create a default leaflet map\n\nlibrary(leaflet)\nm = leaflet() %&gt;% \n  addTiles()\nm"
+  },
+  {
+    "objectID": "slides/22/slides22.html#zoom-into-a-specific-latlong-coordinate",
+    "href": "slides/22/slides22.html#zoom-into-a-specific-latlong-coordinate",
+    "title": "Intro to Interactivity in R",
+    "section": "Zoom into a specific lat/long coordinate",
+    "text": "Zoom into a specific lat/long coordinate\n\nm = m %&gt;% setView(-93.1560, 44.4614, zoom = 10)\nm"
+  },
+  {
+    "objectID": "slides/22/slides22.html#zoom-into-a-specific-latlong-coordinate-1",
+    "href": "slides/22/slides22.html#zoom-into-a-specific-latlong-coordinate-1",
+    "title": "Intro to Interactivity in R",
+    "section": "Zoom into a specific lat/long coordinate",
+    "text": "Zoom into a specific lat/long coordinate\n\nm = m %&gt;% setView(-93.1560, 44.4614, zoom = 16)\nm"
+  },
+  {
+    "objectID": "slides/22/slides22.html#annotate-with-markers",
+    "href": "slides/22/slides22.html#annotate-with-markers",
+    "title": "Intro to Interactivity in R",
+    "section": "Annotate with markers",
+    "text": "Annotate with markers\n\nm %&gt;% \n  addMarkers(-93.153617, \n            44.462511)"
+  },
+  {
+    "objectID": "slides/22/slides22.html#or-add-a-popup",
+    "href": "slides/22/slides22.html#or-add-a-popup",
+    "title": "Intro to Interactivity in R",
+    "section": "Or add a popup",
+    "text": "Or add a popup\n\nm %&gt;% \n  addPopups(-93.153617, \n            44.462511, \n            'Here is the &lt;b&gt;Math & Stat Dept&lt;/b&gt; &lt;br&gt;')"
+  },
+  {
+    "objectID": "slides/22/slides22.html#your-turn-1",
+    "href": "slides/22/slides22.html#your-turn-1",
+    "title": "Intro to Interactivity in R",
+    "section": "Your turn",
+    "text": "Your turn\n\n\nFind the names of the 3 islands in penguins\nFind appropriate lat/long locations for each of the islands in penguins using the internet\nCreate a leaflet map with markers for each island (Tip: Start with the world map with no zoom)\nInclude a popup with the island name"
+  },
+  {
+    "objectID": "slides/22/slides22.html#printing-tables",
+    "href": "slides/22/slides22.html#printing-tables",
+    "title": "Intro to Interactivity in R",
+    "section": "Printing tables",
+    "text": "Printing tables\nBy default, R prints the tibble using typical code formatting:\n\ngapminder2021\n\n# A tibble: 195 × 17\n   country         year  life income population geo   four_regions eight_regions\n   &lt;chr&gt;          &lt;dbl&gt; &lt;dbl&gt;  &lt;dbl&gt;      &lt;dbl&gt; &lt;chr&gt; &lt;chr&gt;        &lt;chr&gt;        \n 1 Afghanistan     2021  64.3   1990   40800000 afg   asia         asia_west    \n 2 Angola          2021  66.1   5980   35000000 ago   africa       africa_sub_s…\n 3 Albania         2021  78.8  14700    2870000 alb   europe       europe_east  \n 4 Andorra         2021  NA    56500      77500 and   europe       europe_west  \n 5 United Arab E…  2021  74.3  65200   10100000 are   asia         asia_west    \n 6 Argentina       2021  77    22100   46000000 arg   americas     america_south\n 7 Armenia         2021  76.1  13600    2970000 arm   europe       europe_east  \n 8 Antigua and B…  2021  76.7  18600      99500 atg   americas     america_north\n 9 Australia       2021  83.3  51900   26100000 aus   asia         east_asia_pa…\n10 Austria         2021  82.6  55000    9070000 aut   europe       europe_west  \n# ℹ 185 more rows\n# ℹ 9 more variables: six_regions &lt;chr&gt;, members_oecd_g77 &lt;chr&gt;,\n#   Latitude &lt;dbl&gt;, Longitude &lt;dbl&gt;, `UN member since` &lt;chr&gt;,\n#   `World bank region` &lt;chr&gt;, `World bank, 4 income groups 2017` &lt;chr&gt;,\n#   `World bank, 3 income groups 2017` &lt;chr&gt;, UNHCR &lt;chr&gt;\n\n\nThis is fine for people who are used to looking at R, but not great for public-facing work."
+  },
+  {
+    "objectID": "slides/22/slides22.html#dt-datatables",
+    "href": "slides/22/slides22.html#dt-datatables",
+    "title": "Intro to Interactivity in R",
+    "section": "{DT}: DataTables",
+    "text": "{DT}: DataTables\nThe R package {DT} provides an R interface to the JavaScript library DataTables. R data objects (matrices or data frames) can be displayed as tables on HTML pages, and DataTables provides filtering, pagination, sorting, and many other features in the tables."
+  },
+  {
+    "objectID": "slides/22/slides22.html#dt-example",
+    "href": "slides/22/slides22.html#dt-example",
+    "title": "Intro to Interactivity in R",
+    "section": "{DT} Example",
+    "text": "{DT} Example\n\nlibrary(DT)\ndatatable(gapminder2021)"
+  },
+  {
+    "objectID": "slides/22/slides22.html#remove-rownames",
+    "href": "slides/22/slides22.html#remove-rownames",
+    "title": "Intro to Interactivity in R",
+    "section": "Remove rownames",
+    "text": "Remove rownames\n\ndatatable(gapminder2021,\n          rownames = FALSE)"
+  },
+  {
+    "objectID": "slides/22/slides22.html#add-option-to-filter",
+    "href": "slides/22/slides22.html#add-option-to-filter",
+    "title": "Intro to Interactivity in R",
+    "section": "Add option to filter",
+    "text": "Add option to filter\n\ndatatable(gapminder2021,\n          rownames = FALSE,\n          filter = \"top\")"
+  },
+  {
+    "objectID": "slides/22/slides22.html#change-font-size-of-text-within-the-table",
+    "href": "slides/22/slides22.html#change-font-size-of-text-within-the-table",
+    "title": "Intro to Interactivity in R",
+    "section": "Change font size of text within the table",
+    "text": "Change font size of text within the table\nOtherwise, font options are passed from your html document settings\n\ndatatable(gapminder2021,\n          rownames = FALSE,\n          filter = \"top\") %&gt;%\n  formatStyle(columns = colnames(gapminder), fontSize = '12pt')"
+  },
+  {
+    "objectID": "slides/22/slides22.html#your-turn-3",
+    "href": "slides/22/slides22.html#your-turn-3",
+    "title": "Intro to Interactivity in R",
+    "section": "Your turn",
+    "text": "Your turn\n\n\nCreate a {DT} table of the penguins dataset\nAdd the option to filter, and make the font size 14pt"
+  },
+  {
+    "objectID": "slides/22/slides22.html#putting-it-all-together",
+    "href": "slides/22/slides22.html#putting-it-all-together",
+    "title": "Intro to Interactivity in R",
+    "section": "Putting it all together",
+    "text": "Putting it all together\n\nLet’s improve the dashboard-example.qmd Penguins data explorer:\n\nMake sure all graphs are plotly’s/leaflets with appropriate tooltips\nPlace your {DT} data table in the data section\nAdd value boxes above your map that show the number of penguins that live on each island. See activity for additional advice if stuck.\nChange the theme of the dashboard"
+  },
+  {
+    "objectID": "flexdashboard-example.html",
+    "href": "flexdashboard-example.html",
+    "title": "Palmer Penguins",
+    "section": "",
+    "text": "Graphs\n\n\nData"
+  },
+  {
+    "objectID": "slides/22/slides22.html#quarto-outputs-pdf",
+    "href": "slides/22/slides22.html#quarto-outputs-pdf",
+    "title": "Intro to Interactivity in R",
+    "section": "Quarto outputs: pdf",
+    "text": "Quarto outputs: pdf\n\n---\ntitle: \"Example Document\"\nauthor: \"Your Name\"\ndate: today\noutput:\n  pdf_document\n---"
+  },
+  {
+    "objectID": "slides/22/slides22.html#quarto-outputs-html",
+    "href": "slides/22/slides22.html#quarto-outputs-html",
+    "title": "Intro to Interactivity in R",
+    "section": "Quarto outputs: html",
+    "text": "Quarto outputs: html\n\n---\ntitle: \"Example Document\"\nauthor: \"Your Name\"\ndate: today\noutput:\n  html_document\n---"
+  },
+  {
+    "objectID": "slides/22/slides22.html#quarto-outputs-html-custom-theme",
+    "href": "slides/22/slides22.html#quarto-outputs-html-custom-theme",
+    "title": "Intro to Interactivity in R",
+    "section": "Quarto outputs: html, custom theme",
+    "text": "Quarto outputs: html, custom theme\n\n---\ntitle: \"Example Document\"\nauthor: \"Your Name\"\ndate: today\noutput:\n  html_document:\n    theme: darkly\n---"
+  },
+  {
+    "objectID": "slides/22/slides22.html#quarto-outputs-github-flavored-markdown",
+    "href": "slides/22/slides22.html#quarto-outputs-github-flavored-markdown",
+    "title": "Intro to Interactivity in R",
+    "section": "Quarto outputs: github-flavored markdown",
+    "text": "Quarto outputs: github-flavored markdown\n\n---\ntitle: \"Example Document\"\nauthor: \"Your Name\"\ndate: today\noutput:\n  github_document\n---"
+  },
+  {
+    "objectID": "slides/22/slides22.html#quarto-outputs-html-theme-in-a-package",
+    "href": "slides/22/slides22.html#quarto-outputs-html-theme-in-a-package",
+    "title": "Intro to Interactivity in R",
+    "section": "Quarto outputs: html theme in a package",
+    "text": "Quarto outputs: html theme in a package\n\n---\ntitle: \"Example Document\"\nauthor: \"You Name\"\ndate: today\noutput:\n prettydoc::html_pretty:\n    theme: hpstr\n---"
+  },
+  {
+    "objectID": "slides/22/slides22.html#navigation-bar",
+    "href": "slides/22/slides22.html#navigation-bar",
+    "title": "Intro to Interactivity in R",
+    "section": "Navigation bar",
+    "text": "Navigation bar\nThe title and author are specified as usual. You can also include a logo and one or more nav-buttons\n---\ntitle: \"Palmer Penguins\"\nauthor: \"Your Name\"\nformat: \n  dashboard:\n    orientation: columns\n    logo: https://allisonhorst.github.io/palmerpenguins/logo.png\n    nav-buttons:\n      - text: \"Data Source\"\n        href: https://allisonhorst.github.io/palmerpenguins/\n---"
+  },
+  {
+    "objectID": "slides/22/slides22.html#pages",
+    "href": "slides/22/slides22.html#pages",
+    "title": "Intro to Interactivity in R",
+    "section": "Pages",
+    "text": "Pages\nUse level 1 headings above the level 2 headings used to define rows and columns (see next slide). The text of the level 1 headings will be used to link to the pages in the navigation bar. For example, to get Graphs and Data as separate pages appearing in the navigation bar:\n# Graphs\n\n# Data"
+  },
+  {
+    "objectID": "slides/22/slides22.html#gapminder-data",
+    "href": "slides/22/slides22.html#gapminder-data",
+    "title": "Intro to Interactivity in R",
+    "section": "Gapminder Data",
+    "text": "Gapminder Data\n\nlibrary(dslabs)\nglimpse(gapminder)\n\nRows: 43,485\nColumns: 17\n$ country                            &lt;chr&gt; \"Afghanistan\", \"Afghanistan\", \"Afgh…\n$ year                               &lt;dbl&gt; 1799, 1800, 1801, 1802, 1803, 1804,…\n$ life                               &lt;dbl&gt; 28.2, 28.2, 28.2, 28.2, 28.2, 28.2,…\n$ income                             &lt;dbl&gt; 683, 683, 683, 683, 683, 683, 683, …\n$ population                         &lt;dbl&gt; 3280000, 3280000, 3280000, 3280000,…\n$ geo                                &lt;chr&gt; \"afg\", \"afg\", \"afg\", \"afg\", \"afg\", …\n$ four_regions                       &lt;chr&gt; \"asia\", \"asia\", \"asia\", \"asia\", \"as…\n$ eight_regions                      &lt;chr&gt; \"asia_west\", \"asia_west\", \"asia_wes…\n$ six_regions                        &lt;chr&gt; \"south_asia\", \"south_asia\", \"south_…\n$ members_oecd_g77                   &lt;chr&gt; \"g77\", \"g77\", \"g77\", \"g77\", \"g77\", …\n$ Latitude                           &lt;dbl&gt; 33, 33, 33, 33, 33, 33, 33, 33, 33,…\n$ Longitude                          &lt;dbl&gt; 66, 66, 66, 66, 66, 66, 66, 66, 66,…\n$ `UN member since`                  &lt;chr&gt; \"19/11/1946\", \"19/11/1946\", \"19/11/…\n$ `World bank region`                &lt;chr&gt; \"South Asia\", \"South Asia\", \"South …\n$ `World bank, 4 income groups 2017` &lt;chr&gt; \"Low income\", \"Low income\", \"Low in…\n$ `World bank, 3 income groups 2017` &lt;chr&gt; \"Low income\", \"Low income\", \"Low in…\n$ UNHCR                              &lt;chr&gt; \"Asia and the Pacific\", \"Asia and t…"
   }
 ]

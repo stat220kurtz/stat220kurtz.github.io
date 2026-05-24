@@ -31,6 +31,7 @@ library(nycflights23)
 library(here)
 library(httr2)
 library(rvest)
+library(plotly)
 slides_theme = theme_minimal(
   base_family = "Atkinson Hyperlegible",
   base_size = 16)
@@ -49,69 +50,49 @@ gapminder2021 <- gapminder %>%
 
 ## Today
 
-- RMarkdown outputs
+- Quarto outputs
 - Dashboards
-- Intro to interactive toolkit
+- Intro to interactivity
 
-## rmarkdown outputs: pdf 
+## Quarto outputs: pdf 
 
-::::: columns
-::: {.column .nonincremental width="50%"}
 ```{r}
 #| eval: false
 ---
 title: "Example Document"
-author: "Amanda Luby"
-date: "2025-02-26"
+author: "Your Name"
+date: today
 output:
   pdf_document
 ---
 
 ```
 
-:::
 
-:::{.column .nonincremental width="50%"}
+## Quarto outputs: html 
 
-![](../img/rmd-pdf-example.png)
-
-:::
-:::::
-
-## rmarkdown outputs: html 
-
-::::: columns
-::: {.column .nonincremental width="50%"}
 ```{r}
 #| eval: false
 ---
 title: "Example Document"
-author: "Amanda Luby"
-date: "2025-02-26"
+author: "Your Name"
+date: today
 output:
   html_document
 ---
 
 ```
 
-:::
 
-:::{.column  .nonincremental width="50%"}
+## Quarto outputs: html, custom theme 
 
-![](../img/rmd-html-example.png)
-:::
-:::::
 
-## rmarkdown outputs: html, custom theme 
-
-::::: columns
-::: {.column .nonincremental width="50%"}
 ```{r}
 #| eval: false
 ---
 title: "Example Document"
-author: "Amanda Luby"
-date: "2025-02-26"
+author: "Your Name"
+date: today
 output:
   html_document:
     theme: darkly
@@ -119,80 +100,34 @@ output:
 
 ```
 
-:::
+## Quarto outputs: github-flavored markdown
 
-:::{.column  .nonincremental width="50%"}
-
-![](../img/rmd-darkly-example.png)
-:::
-:::::
-
-## rmarkdown outputs: github-flavored markdown
-
-::::: columns
-::: {.column .nonincremental width="50%"}
 ```{r}
 #| eval: false
 ---
 title: "Example Document"
-author: "Amanda Luby"
-date: "2025-02-26"
+author: "Your Name"
+date: today
 output:
   github_document
 ---
 
 ```
 
-:::
-
-:::{.column  .nonincremental width="50%"}
-
-![](../img/rmd-github-example.png)
-
-:::
-:::::
-
-## rmarkdown outputs: html theme in a package
-
-::::: columns
-::: {.column .nonincremental width="50%"}
-```{r}
-#| eval: false
----
-title: "Example Document"
-author: "Amanda Luby"
-date: "2025-02-26"
-output:
- prettydoc::html_pretty:
-    theme: hpstr
----
-
-```
-
-:::
-
-:::{.column .nonincremental width="50%"}
-
-![](../img/rmd-prettydoc-example.png)
-:::
-:::::
 
 ## Dashboards
 
 ::::: columns
 ::: {.column .nonincremental width="50%"}
 ```{r}
-library(flexdashboard)
-```
-```{r}
 #| eval: false
 ---
 title: "Recent Earthquakes in Aotearoa New Zealand"
-subtitle: "Of Weak Intensity or Greater"
-output: 
-  flex_dashboard:
+author: "Of Weak Intensity or Greater"
+format: 
+  dashboard:
     orientation: columns
-    vertical_layout: fill
+    theme: yeti
 ---
 ```
 
@@ -213,91 +148,78 @@ output:
 
 3. Sections -- Sections are containers for cell outputs and free form markdown text. The content of sections typically maps to cells in your notebook or source document.
 
-## Navigation bar and pages
+## Navigation bar
+
+The title and author are specified as usual. You can also include a logo and one or more nav-buttons
 
 ```
 ---
 title: "Palmer Penguins"
-author: "Amanda Luby"
-output: 
-  flexdashboard::flex_dashboard:
+author: "Your Name"
+format: 
+  dashboard:
     orientation: columns
-    vertical_layout: fill
-    navbar:
-      - { title: "Data Source", href: "https://allisonhorst.github.io/palmerpenguins/", align: right }
+    logo: https://allisonhorst.github.io/palmerpenguins/logo.png
+    nav-buttons:
+      - text: "Data Source"
+        href: https://allisonhorst.github.io/palmerpenguins/
 ---
-
-Graphs
-===================================== 
-      
-Data 
-=====================================  
 ```
 
 ![](../img/dashboard-header.png)
 
+## Pages
+
+Use level 1 headings above the level 2 headings used to define rows and columns (see next slide). The text of the level 1 headings will be used to link to the pages in the navigation bar. For example, to get Graphs and Data as separate pages appearing in the navigation bar:
+
+```
+# Graphs
+
+# Data
+```
+
 ## Rows and columns
 
-::::: columns
-::: {.column .nonincremental width="50%"}
 ```
 
-Graphs
-===================================== 
+## Column {width=60%}
 
-Column {data-width=650}
------------------------------------------------------------------------
+R code chunk here to create Chart 1
 
-### Chart 1
+## Column {width=40%}
 
-Column {data-width=350}
------------------------------------------------------------------------
+R code chunk here to create Chart 2
 
-### Chart 2
 
-### Chart 3
+R code chunk here to create Chart 3
+
 
 ```
-:::
-::: {.column .nonincremental width="50%"}
+
 ![](../img/chart-layout.png)
-:::
-:::::
+
 
 ## Sections 
 
-::::: columns
-::: {.column .nonincremental width="50%"}
 ```
 
-Column {data-width=350}
------------------------------------------------------------------------
+## Column {width=35%}
 
 ### Chart 2
 
 ### Chart 3
 
 ```
-:::
-::: {.column .nonincremental width="50%"}
+
 ![](../img/dashboards-sections.png)
-:::
-:::::
-
-# [html Widgets Showcase](https://testing-apps.shinyapps.io/flexdashboard-storyboard/)
-
-# [Earthquake Explorer](https://pub.demo.posit.team/public/nz-quakes/quakes.html) + [Source Code](https://github.com/cwickham/quakes/blob/main/quakes.qmd)
 
 # Interactive Graphics
-
-## Interactive Graphics add dimensions to static visualizations via features that the user controls
 
 ## Features we'll focus on in this class: 
 
 - Hovering
   - Display additional information about an observation or group via cursor
 - Changing the representation of the data
-  - User decides if they want to see the data in a table or a graph
   - Option to select variables
   - Option to select graph
   - Option to tweak parameters of graphs
@@ -313,13 +235,12 @@ Column {data-width=350}
 
 ## Explanation $\to$ Exploration
 
-I like to think of interactive components as somewhere on the "Explanation/Exploration" spectrum
+Interactive components can help with both exploration and explanation
 
 - Exploration: Open-ended; the user decides what the story is
   - [NCAA Swimming](https://gpilgrim.shinyapps.io/SwimmingProject-Click/) Data Explorer
   - [Economic Census Industry Data](https://www.census.gov/library/visualizations/interactive/economic-census-industry-data-by-geography.html)
 - Explanation: fully static; the story is the same regardless of what the user does
-  - [Shadow Peace](http://www.fallen.io/shadow-peace/1/)
   - [Euro Final](https://data-kicks.github.io/euro_final_scrollytelling_analysis/euro_final_scrollytelling_analysis.html)
   
 
@@ -329,8 +250,15 @@ I like to think of interactive components as somewhere on the "Explanation/Explo
 
 * Plots work in multiple formats 
    * viewer windows
-   * R Markdown documents
+   * Quarto documents
    * shiny apps
+   
+## Gapminder Data
+
+```{r}
+library(dslabs)
+glimpse(gapminder)
+```
 
 ## Static plot
 
@@ -391,7 +319,7 @@ gap2021 <- gapminder %>%
 ggplotly(gap2021)
 ```
 
-## Wouldn't it be nice if we could see **only** the country name when we hover? 
+## Wouldn't it be nice if we could see *only* the country name when we hover? 
 
 . . . 
 
@@ -414,6 +342,13 @@ Once you have a static graphic you're happy with, load `{plotly}` and convert it
 :::
 
 
+```{r, include=FALSE}
+penguins_plot <- penguins %>%
+  ggplot(aes(x=flipper_length_mm, y=body_mass_g, color=species, shape=species, text= str_c("Species: ", species)))+
+  geom_point()
+ggplotly(penguins_plot, tooltip = "text")
+```
+
 ```{r}
 #| echo: false
 
@@ -425,14 +360,22 @@ countdown(5)
 ::: {.task .nonincremental}
 Create a bar chart of `species` from the `penguins` data set, then convert it to an interactive bar chart.
 
-- What tools tips are included by default?
+- What information is included in the tooltips by default?
 - What would you change?
+- (If time) change colors of bars to match color scheme in previous exercise
 :::
+
+```{r, include=FALSE}
+penguins_bar <- penguins %>%
+  ggplot(aes(x=species))+
+  geom_bar()
+ggplotly(penguins_bar)
+```
 
 ```{r}
 #| echo: false
 
-countdown(3)
+countdown(5)
 ```
 
 # Leaflet
@@ -441,7 +384,7 @@ countdown(3)
 
 - Leaflet is a javascript library AND an R package
 - Fully open source
-- Can make chloropleths (non-ggplot-syntax) or proportional symbol maps
+- Can make choropleths (non-ggplot-syntax) or proportional symbol maps
 
 ## Create a default leaflet map
 
@@ -493,6 +436,21 @@ m %>%
   - Create a leaflet map with markers for each island (*Tip:* Start with the world map with no zoom)
   - Include a popup with the island name
 :::
+
+```{r, include=FALSE}
+unique(penguins$island)
+# torgersen - -64.7667, -64.0667
+penguin_map <- leaflet() %>% 
+  addTiles() %>%
+  setView(-64.08333, -64.7667, zoom = 15) %>%
+  addMarkers(-64.08333, -64.7667) %>%
+  addPopups(-64.08333, -64.7667, 
+            'Torgersen Island</b> <br>') %>%
+  addMarkers(-64.18333, -64.7667) %>%
+  addPopups(-64.18333, -64.7667, 
+            'Torgersen Island 2</b> <br>')
+penguin_map
+```
 
 
 ```{r}
@@ -557,6 +515,12 @@ datatable(gapminder2021,
   - Add the option to filter, and make the font size 14pt
 :::
 
+```{r, include=FALSE}
+datatable(penguins,
+          filter = "top") %>%
+  formatStyle(columns = colnames(penguins), fontSize = '14pt')
+```
+
 ```{r}
 #| echo: false
 countdown(2)
@@ -565,13 +529,12 @@ countdown(2)
 ## Putting it all together
 
 ::: {.task .nonincremental}
-Let's improve the `flexdashboard-example.Rmd` Penguins data explorer:
+Let's improve the `dashboard-example.qmd` Penguins data explorer:
 
-  - Make all graphs plotly's with appropriate tooltips
-  - Replace the data output with your {DT} datatable
-  - Include your leaflet map on a new *page* 
-  - Add [value boxes](https://rstudio.github.io/flexdashboard/articles/using.html#value-boxes) on the same page as your map that show the number of penguins that live on each island
-  - Change the [theme](https://pkgs.rstudio.com/flexdashboard/articles/using.html#appearance) of the dashboard
+ - Make sure all graphs are plotly's/leaflets with appropriate tooltips
+ - Place your {DT} data table in the data section
+ - Add [value boxes](https://rstudio.github.io/flexdashboard/articles/using.html#value-boxes) above your map that show the number of penguins that live on each island. See activity for additional advice if stuck.
+ - Change the [theme](https://pkgs.rstudio.com/flexdashboard/articles/using.html#appearance) of the dashboard
 :::
 
 

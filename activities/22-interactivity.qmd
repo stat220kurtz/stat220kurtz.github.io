@@ -17,7 +17,7 @@ Load the palmerpenguins data set and create a scatterplot of body_mass_g vs. fli
 
 Once you have a static graphic you’re happy with, load plotly and convert it to an interactive graphic.
 
-- What tools tips are included by default?
+- What tooltips are included by default?
 - Change the default tooltip to include “Species”
 - (If time) use stringr so that the tooltip shows: “Species: Adelie” instead of just “Adelie”
 
@@ -41,14 +41,16 @@ Create a bar chart of species from the penguins data set, then convert it to an 
 - Create a {DT} table of the penguins dataset
 - Add the option to filter, and make the font size 14pt
 
-# Putting it all together 
+# Putting it all together
 
-new file --> rmarkdown --> from template --> flexdashboard (with bslib theme)
+Open up the `22-dashboard-example-qmd` file and make a dashboard that combines all of the interactive plots/tables you made:
 
-  - Make all graphs plotly's with appropriate tooltips
-  - Replace the data output with your {DT} datatable
-  - Include your leaflet map on a new *page* 
-  - Add [value boxes](https://rstudio.github.io/flexdashboard/articles/using.html#value-boxes) on the same page as your map that show the number of penguins that live on each island
+  - Make sure all graphs are plotly's/leaflets with appropriate tooltips
+  - Place your {DT} data table in the data section
+  
+In addition:
+
+  - Add [value boxes](https://rstudio.github.io/flexdashboard/articles/using.html#value-boxes) above your map that show the number of penguins that live on each island. It may help to check out the [source code](https://github.com/cwickham/quakes/blob/main/quakes.qmd) for the NZ earthquake dashboard when figuring out how to layout the page dashboard with these value boxes.
   - Change the [theme](https://pkgs.rstudio.com/flexdashboard/articles/using.html#appearance) of the dashboard
   
 
