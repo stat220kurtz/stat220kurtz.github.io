@@ -26,7 +26,7 @@
     "href": "index.html",
     "title": "Stat 220: Intro to Data Science",
     "section": "",
-    "text": "This page contains an outline of the topics, content, and assignments for the term. Note that this schedule will be updated as the term progresses and the timeline of topics and assignments might be updated. Any major changes to due dates will be announced in class and indicated in bold here.\n\n\n\n\n\n\n\n\nWEEK\nDOW\nDATE\nPREPARE\nTOPIC\nMATERIALS\nDUE\n\n\n\n\n1\nM\nMon, Mar 30\n📝complete welcome survey\nWelcome + data, R review\nslides01\n\n\n\n\n1\nW\nWed, Apr 1\n📚 R basics  📚 R4DS 28.1-28.5  📺 git and GitHub for poets  📝 Read syllabus\nGithub + reproducible reports\nslides02  02-example-unvotes  UN report to replicate\n\n\n\n\n1\nF\nFri, Apr 3\n📝 10 minute activity on markdown  📚 R4DS Ch1  📺 intro to ggplot\nggplot\nslides03  03-ggplot-intro  Survivor data\nHW 1\n\n\n2\nM\nMon, Apr 6\n📚 DataViz 17-21 \nTheming + Design\nslides04  TB Data\n\n\n\n\n2\nW\nWed, Apr 8\n📚 DataViz 15 \nMaps/spatial data\nslides05  05-maps  ACS Data\nHW 2\n\n\n2\nF\nFri, Apr 10\n📺 first 15 minutes of Accessible Data Science Beyond Visual Models  📚 Skim Writing Alt Text to Communicate the Meaning in Data Visualizations\nAccesibility for data viz\nslides06\n\n\n\n\n3\nM\nMon, Apr 13\n📚 R4DS 3.1-3.4 \nVerbs\nslides07  07-verbs\n\n\n\n\n3\nW\nWed, Apr 15\n📚 R4DS 3.5  📚 R4DS 5.1-5.4 \nGroups and summarizing Tidy data\nslides08  08-dplyr2\nHW 3\n\n\n3\nF\nFri, Apr 17\n📚 R4DS 4 \nCode style\nslides09\n\n\n\n\n4\nM\nMon, Apr 20\n📚 R4DS 19.1-19.3\nCombining datasets\nslides10  10-combining\n\n\n\n\n4\nW\nWed, Apr 22\n📚 R4DS 7.1-7.4  📚 R4DS 17.1-17.3 \nImport data and dates/times\nslides11  11-import\nHW 4\n\n\n4\nF\nFri, Apr 24\nNO CLASS - FEEL FREE TO TAKE A BREAK, CATCH UP, OR LEARN TO BUILD A WEBSITE\nOPTIONAL: building a website using GitHub Pages  Note: in YouTube tutorial, she clones repo slightly differently than we do. You can use usual procedure.\nGetting started with GitHub Pages  YouTube Tutorial with Quarto and GitHub Pages\n\n\n\n\n5\nM\nMon, Apr 27\n📚 R4DS 16 \nWorking with factors\nslides12  12-factors\nPortfolio 1\n\n\n5\nW\nWed, Apr 29\n📚 R4DS 14  📚 R4DS 15.1-15.5\nWorking with strings and Regex\nslides13  13-strings-regex\n\n\n\n\n5\nF\nFri, May 1\n📚 MDSR 19.2  🌎 Google ngram viewer\nIntro to Text Analysis\nslides14  14-text-case-study\nHW 5\n\n\n6\nM\nMon, May 4\n\n\n🏝️ Midterm Break; no class\n\n\n\n\n\n\n6\nW\nWed, May 6\n📚 The Trouble with Sentiment Analysis\nText Analysis\nslides15  15-sentiment\n\n\n\n\n6\nF\nFri, May 8\n📚 R4DS 25\nFunctions\nslides16  16-functions\nPortfolio 2\n\n\n7\nM\nMon, May 11\n\n\n\n\n\n\n\n\n\n\n7\nW\nWed, May 13\n📚 MDSR 7.1-7.3\nIteration\nslides17  17-iteration\nHW6\n\n\n7\nF\nFri, May 15\n\n\nIteration II\nslides18  18-iteration-2\n\n\n\n\n8\nM\nMon, May 18\n\n\nAPIs\nslides19  19-apis\nHW7\n\n\n8\nW\nWed, May 20\n📚 R4DS 24.2;24.5  📝 install and test selectorGadget\nScraping I\nslides20  20-scraping\nFinal Project Idea Form\n\n\n8\nF\nFri, May 22\n\n\nWork session\n\n\nFinal Project Ranking Form\n\n\n9\nM\nMon, May 25\n🌎 Explore htmlWidgets gallery + source code  🌎 Explore NZ Earthquakes and source code\nIntro to Interactivity\nslides22  22-interactivity  22-dashboard-example\nHW8  Portfolio 3\n\n\n9\nW\nWed, May 27\nPick one:  📺 Shiny basics playlist  📚Ch 1-2 of Mastering Shiny\nShiny 1\ntbd\n\n\n\n\n9\nF\nFri, May 29\nPick one:  📺 Reactivity in shiny playlist  📚Ch 3 of Mastering Shiny\nShiny 2\ntbd\n\n\n\n\n10\nM\nMon, Jun 1\nYour demo (if presenting today)  Come ready to listen/ask questions (if not presenting today)\nProject Demos Groups presenting: abortion, colleges, pacs, partisanship\ntbd\nPortfolio 4\n\n\n10\nW\nWed, Jun 3\nYour demo (if presenting today)  Come ready to listen/ask questions (if not presenting today)\nProject Demos Groups presenting: birds, lassa virus, plants, political geography\ntbd\nHW9\n\n\n11\nM\nMon, Jun 8\n\n\nFinal Project Due @ end of finals period (9:30 pm)\ntbd\nFinal Project",
+    "text": "This page contains an outline of the topics, content, and assignments for the term. Note that this schedule will be updated as the term progresses and the timeline of topics and assignments might be updated. Any major changes to due dates will be announced in class and indicated in bold here.\n\n\n\n\n\n\n\n\nWEEK\nDOW\nDATE\nPREPARE\nTOPIC\nMATERIALS\nDUE\n\n\n\n\n1\nM\nMon, Mar 30\n📝complete welcome survey\nWelcome + data, R review\nslides01\n\n\n\n\n1\nW\nWed, Apr 1\n📚 R basics  📚 R4DS 28.1-28.5  📺 git and GitHub for poets  📝 Read syllabus\nGithub + reproducible reports\nslides02  02-example-unvotes  UN report to replicate\n\n\n\n\n1\nF\nFri, Apr 3\n📝 10 minute activity on markdown  📚 R4DS Ch1  📺 intro to ggplot\nggplot\nslides03  03-ggplot-intro  Survivor data\nHW 1\n\n\n2\nM\nMon, Apr 6\n📚 DataViz 17-21 \nTheming + Design\nslides04  TB Data\n\n\n\n\n2\nW\nWed, Apr 8\n📚 DataViz 15 \nMaps/spatial data\nslides05  05-maps  ACS Data\nHW 2\n\n\n2\nF\nFri, Apr 10\n📺 first 15 minutes of Accessible Data Science Beyond Visual Models  📚 Skim Writing Alt Text to Communicate the Meaning in Data Visualizations\nAccesibility for data viz\nslides06\n\n\n\n\n3\nM\nMon, Apr 13\n📚 R4DS 3.1-3.4 \nVerbs\nslides07  07-verbs\n\n\n\n\n3\nW\nWed, Apr 15\n📚 R4DS 3.5  📚 R4DS 5.1-5.4 \nGroups and summarizing Tidy data\nslides08  08-dplyr2\nHW 3\n\n\n3\nF\nFri, Apr 17\n📚 R4DS 4 \nCode style\nslides09\n\n\n\n\n4\nM\nMon, Apr 20\n📚 R4DS 19.1-19.3\nCombining datasets\nslides10  10-combining\n\n\n\n\n4\nW\nWed, Apr 22\n📚 R4DS 7.1-7.4  📚 R4DS 17.1-17.3 \nImport data and dates/times\nslides11  11-import\nHW 4\n\n\n4\nF\nFri, Apr 24\nNO CLASS - FEEL FREE TO TAKE A BREAK, CATCH UP, OR LEARN TO BUILD A WEBSITE\nOPTIONAL: building a website using GitHub Pages  Note: in YouTube tutorial, she clones repo slightly differently than we do. You can use usual procedure.\nGetting started with GitHub Pages  YouTube Tutorial with Quarto and GitHub Pages\n\n\n\n\n5\nM\nMon, Apr 27\n📚 R4DS 16 \nWorking with factors\nslides12  12-factors\nPortfolio 1\n\n\n5\nW\nWed, Apr 29\n📚 R4DS 14  📚 R4DS 15.1-15.5\nWorking with strings and Regex\nslides13  13-strings-regex\n\n\n\n\n5\nF\nFri, May 1\n📚 MDSR 19.2  🌎 Google ngram viewer\nIntro to Text Analysis\nslides14  14-text-case-study\nHW 5\n\n\n6\nM\nMon, May 4\n\n\n🏝️ Midterm Break; no class\n\n\n\n\n\n\n6\nW\nWed, May 6\n📚 The Trouble with Sentiment Analysis\nText Analysis\nslides15  15-sentiment\n\n\n\n\n6\nF\nFri, May 8\n📚 R4DS 25\nFunctions\nslides16  16-functions\nPortfolio 2\n\n\n7\nM\nMon, May 11\n\n\n\n\n\n\n\n\n\n\n7\nW\nWed, May 13\n📚 MDSR 7.1-7.3\nIteration\nslides17  17-iteration\nHW6\n\n\n7\nF\nFri, May 15\n\n\nIteration II\nslides18  18-iteration-2\n\n\n\n\n8\nM\nMon, May 18\n\n\nAPIs\nslides19  19-apis\nHW7\n\n\n8\nW\nWed, May 20\n📚 R4DS 24.2;24.5  📝 install and test selectorGadget\nScraping I\nslides20  20-scraping\nFinal Project Idea Form\n\n\n8\nF\nFri, May 22\n\n\nWork session\n\n\nFinal Project Ranking Form\n\n\n9\nM\nMon, May 25\n🌎 Explore htmlWidgets gallery + source code  🌎 Explore NZ Earthquakes and source code\nIntro to Interactivity\nslides22  22-interactivity  22-dashboard-example\nHW8  Portfolio 3\n\n\n9\nW\nWed, May 27\nPick one:  📺 Shiny basics playlist  📚Ch 1-2 of Mastering Shiny\nShiny 1\nslides23\n\n\n\n\n9\nF\nFri, May 29\nPick one:  📺 Reactivity in shiny playlist  📚Ch 3 of Mastering Shiny\nShiny 2\ntbd\n\n\n\n\n10\nM\nMon, Jun 1\nYour demo (if presenting today)  Come ready to listen/ask questions (if not presenting today)\nProject Demos Groups presenting: abortion, colleges, pacs, partisanship\ntbd\nPortfolio 4\n\n\n10\nW\nWed, Jun 3\nYour demo (if presenting today)  Come ready to listen/ask questions (if not presenting today)\nProject Demos Groups presenting: birds, lassa virus, plants, political geography\ntbd\nHW9\n\n\n11\nM\nMon, Jun 8\n\n\nFinal Project Due @ end of finals period (9:30 pm)\ntbd\nFinal Project",
     "crumbs": [
       "Course information",
       "Schedule"
@@ -5786,5 +5786,194 @@
     "title": "Intro to Interactivity in R",
     "section": "Gapminder Data",
     "text": "Gapminder Data\n\nlibrary(dslabs)\nglimpse(gapminder)\n\nRows: 43,485\nColumns: 17\n$ country                            &lt;chr&gt; \"Afghanistan\", \"Afghanistan\", \"Afgh…\n$ year                               &lt;dbl&gt; 1799, 1800, 1801, 1802, 1803, 1804,…\n$ life                               &lt;dbl&gt; 28.2, 28.2, 28.2, 28.2, 28.2, 28.2,…\n$ income                             &lt;dbl&gt; 683, 683, 683, 683, 683, 683, 683, …\n$ population                         &lt;dbl&gt; 3280000, 3280000, 3280000, 3280000,…\n$ geo                                &lt;chr&gt; \"afg\", \"afg\", \"afg\", \"afg\", \"afg\", …\n$ four_regions                       &lt;chr&gt; \"asia\", \"asia\", \"asia\", \"asia\", \"as…\n$ eight_regions                      &lt;chr&gt; \"asia_west\", \"asia_west\", \"asia_wes…\n$ six_regions                        &lt;chr&gt; \"south_asia\", \"south_asia\", \"south_…\n$ members_oecd_g77                   &lt;chr&gt; \"g77\", \"g77\", \"g77\", \"g77\", \"g77\", …\n$ Latitude                           &lt;dbl&gt; 33, 33, 33, 33, 33, 33, 33, 33, 33,…\n$ Longitude                          &lt;dbl&gt; 66, 66, 66, 66, 66, 66, 66, 66, 66,…\n$ `UN member since`                  &lt;chr&gt; \"19/11/1946\", \"19/11/1946\", \"19/11/…\n$ `World bank region`                &lt;chr&gt; \"South Asia\", \"South Asia\", \"South …\n$ `World bank, 4 income groups 2017` &lt;chr&gt; \"Low income\", \"Low income\", \"Low in…\n$ `World bank, 3 income groups 2017` &lt;chr&gt; \"Low income\", \"Low income\", \"Low in…\n$ UNHCR                              &lt;chr&gt; \"Asia and the Pacific\", \"Asia and t…"
+  },
+  {
+    "objectID": "slides/23/slides23.html#demo",
+    "href": "slides/23/slides23.html#demo",
+    "title": "Shiny - UI and Server",
+    "section": "Demo",
+    "text": "Demo\n\n\n\n\nSource: Shiny for R Gallery"
+  },
+  {
+    "objectID": "slides/23/slides23.html#section",
+    "href": "slides/23/slides23.html#section",
+    "title": "Shiny - UI and Server",
+    "section": "",
+    "text": "Every Shiny app has a webpage that the user visits,  and behind this webpage there is a computer that serves this webpage by running R."
+  },
+  {
+    "objectID": "slides/23/slides23.html#section-1",
+    "href": "slides/23/slides23.html#section-1",
+    "title": "Shiny - UI and Server",
+    "section": "",
+    "text": "When running your app locally, the computer serving your app is your computer."
+  },
+  {
+    "objectID": "slides/23/slides23.html#section-2",
+    "href": "slides/23/slides23.html#section-2",
+    "title": "Shiny - UI and Server",
+    "section": "",
+    "text": "When your app is deployed, the computer serving your app is a web server."
+  },
+  {
+    "objectID": "slides/23/slides23.html#shiny-vs.-plotly",
+    "href": "slides/23/slides23.html#shiny-vs.-plotly",
+    "title": "Shiny - UI and Server",
+    "section": "Shiny vs. plotly",
+    "text": "Shiny vs. plotly\n\nShiny graphs need to be “connected” to RStudio or an Rstudio server\n\nWhy? Data sets are rewrangled and a new graphic is drawn\n\nplotly isn’t changing the underlying data set/stats being displayed, can be displayed on webpage without an RStudio session"
+  },
+  {
+    "objectID": "slides/23/slides23.html#getting-started",
+    "href": "slides/23/slides23.html#getting-started",
+    "title": "Shiny - UI and Server",
+    "section": "Getting started",
+    "text": "Getting started\nOption 1: Embed a shiny plot/table in HTML docs\n\nNeed add runtime: shiny to your YAML header\n\n\nOption 2: Can create an app.R file with a ui() and server() function\n\nFor template File &gt; New File &gt; Shiny Web App..."
+  },
+  {
+    "objectID": "slides/23/slides23.html#whats-in-an-app",
+    "href": "slides/23/slides23.html#whats-in-an-app",
+    "title": "Shiny - UI and Server",
+    "section": "What’s in an app?",
+    "text": "What’s in an app?\n\n\n\nlibrary(shiny)\n# other relevant libraries, read in data, data cleaning, etc if needed\nui &lt;- fluidPage(\n  # define inputs\n  # define outputs\n)\n\n\nserver &lt;- function(input, output) {\n  ...\n}\n`\n\nshinyApp(\n  ui = ui, \n  server = server\n)\n\n\n\nUser interface (ui) controls the layout and appearance of app (generates what the human sees and interacts with)\nServer function (server) contains instructions needed to build app (tells the computer/server what to do with the “instructions” the human inputs into the UI)\nshinyApp assembles the app and is what tells R that the code we wrote is intended to be a shiny app - make sure this line of code is at the end of your document"
+  },
+  {
+    "objectID": "slides/23/slides23.html#final-details",
+    "href": "slides/23/slides23.html#final-details",
+    "title": "Shiny - UI and Server",
+    "section": "Final details",
+    "text": "Final details\n\nShiny apps need to be “connected” to RStudio or a remote RStudio server\nYou can deploy shiny apps online\n\nusing Posit’s cloud server (free/fee) - https://www.shinyapps.io/\ncreating a shiny server\n\nMake sure that your app lives in its own folder and there are no other .R, .qmd, or .rmd files in that folder. The folder is what gets deployed."
+  },
+  {
+    "objectID": "slides/23/slides23.html#ui",
+    "href": "slides/23/slides23.html#ui",
+    "title": "Shiny - UI and Server",
+    "section": "UI",
+    "text": "UI\nContains everything you see in the app\n\nInputs that allow the user to interact with the app\noutputs generated by the app in different formats (text, tables, charts, images, etc.)\nAlso controls where inputs and outputs appear on the page"
+  },
+  {
+    "objectID": "slides/23/slides23.html#server",
+    "href": "slides/23/slides23.html#server",
+    "title": "Shiny - UI and Server",
+    "section": "Server",
+    "text": "Server\nCreates the outputs that appear on the page\n\nUses a set of instructions written via R functions and commands\nRecall that outputs update automatically when we change input values in the UI\nThis is due to a concept known as reactivity (more later)"
+  },
+  {
+    "objectID": "slides/23/slides23.html#your-turn",
+    "href": "slides/23/slides23.html#your-turn",
+    "title": "Shiny - UI and Server",
+    "section": "Your turn",
+    "text": "Your turn\n\n\nIn RStudio, follow the path File &gt; New File &gt; Shiny Web App... to open the shiny app template\nRun the app by clicking “Run App” on the navigator bar above the R script\nIdentify the input(s) and output(s) that appear in the app\nReturn to the code. Which part of the shiny app (ui or server) creates the inputs and outputs? What functions are used to create them?"
+  },
+  {
+    "objectID": "slides/23/slides23.html#defining-inputs",
+    "href": "slides/23/slides23.html#defining-inputs",
+    "title": "Shiny - UI and Server",
+    "section": "Defining Inputs",
+    "text": "Defining Inputs\nDone in ui\n\nsliderInput() - slider input widget\nselectInput() - list of options to select from\ntextInput() - box to input text\nMany more options here"
+  },
+  {
+    "objectID": "slides/23/slides23.html#building-inputs",
+    "href": "slides/23/slides23.html#building-inputs",
+    "title": "Shiny - UI and Server",
+    "section": "Building Inputs",
+    "text": "Building Inputs\nAs seen, many types of inputs can be made using particular input functions\n\nAll input controls in shiny have two main parameters\n\ninputId - must be unique\nlabel - technically optional, but is what the user sees when interacting with that input in your app\n\nOther parameters depending on exact input function"
+  },
+  {
+    "objectID": "slides/23/slides23.html#creating-output-placeholders",
+    "href": "slides/23/slides23.html#creating-output-placeholders",
+    "title": "Shiny - UI and Server",
+    "section": "Creating Output Placeholders",
+    "text": "Creating Output Placeholders\nDone in ui - these functions do not build outputs, they only create placeholders and indicate what type of output they will be (e.g. plot, table, text)\n\nUI output functions\n\ntextOutput()\nplotOutput()\ntableOutput()\nand more\n\nThe outputId of these functions will be a character string that you specify (and that the server will call)"
+  },
+  {
+    "objectID": "slides/23/slides23.html#server---creating-output-objects",
+    "href": "slides/23/slides23.html#server---creating-output-objects",
+    "title": "Shiny - UI and Server",
+    "section": "Server - Creating Output Objects",
+    "text": "Server - Creating Output Objects\nServer builds output objects via three steps:\n\nTakes in input values defined by ui (ui inputs all appear in input list - access via input$inputId)\nGenerates output using rendering function (e.g. renderPlot(), renderText(), etc.)\nSaves outputs in the outputs list - output$object_name - object_name should match the outputId written in the ui code that creates output placeholders"
+  },
+  {
+    "objectID": "slides/23/slides23.html#your-turn-1",
+    "href": "slides/23/slides23.html#your-turn-1",
+    "title": "Shiny - UI and Server",
+    "section": "Your turn",
+    "text": "Your turn\n\n\nIn the geyser app, what is the inputId of the one input defined by the ui? What is the outputId of the output defined by the ui?\nWhat ___Input() and ___Output() functions are used in the ui?\nWhere are how are these inputs and outputs used in the server? What render___() function is used to generate the output?"
+  },
+  {
+    "objectID": "slides/23/slides23.html#reactivity",
+    "href": "slides/23/slides23.html#reactivity",
+    "title": "Shiny - UI and Server",
+    "section": "Reactivity",
+    "text": "Reactivity\nWhen you change input in the UI (e.g. changing the number of bins for the geyser histogram), the output changes automatically\n\nThis is thanks to the render___() functions - called reactive functions\nOther reactive functions\nReactive functions are followed by ({})"
+  },
+  {
+    "objectID": "slides/23/slides23.html#reactive-functions",
+    "href": "slides/23/slides23.html#reactive-functions",
+    "title": "Shiny - UI and Server",
+    "section": "Reactive Functions",
+    "text": "Reactive Functions\nWhen you change input in the UI (e.g. changing the number of bins for the geyser histogram), the output changes automatically\n\nThis is thanks to the render___() functions - called reactive functions\nOther reactive functions\nReactive functions are followed by ({})"
+  },
+  {
+    "objectID": "slides/23/slides23.html#reactive-objects",
+    "href": "slides/23/slides23.html#reactive-objects",
+    "title": "Shiny - UI and Server",
+    "section": "Reactive Objects",
+    "text": "Reactive Objects\nAll objects created inside reactive functions are reactive objects\n\nWhen we call a reactive object later, we must put a pair of parentheses () after it\nNot always relevant, but appears frequently when subsetting data based on user input, or whenever code is duplicated for multiple outputs"
+  },
+  {
+    "objectID": "slides/23/slides23.html#example-a-very-basic-app",
+    "href": "slides/23/slides23.html#example-a-very-basic-app",
+    "title": "Shiny - UI and Server",
+    "section": "Example: A very basic app",
+    "text": "Example: A very basic app\n\n\n\n\n\n\n\n\n\n\n\nImage credit: https://shiny.rstudio.com/articles/understanding-reactivity.html"
+  },
+  {
+    "objectID": "slides/23/slides23.html#how-does-printinputa-know-when-to-change",
+    "href": "slides/23/slides23.html#how-does-printinputa-know-when-to-change",
+    "title": "Shiny - UI and Server",
+    "section": "How does print(input$a) know when to change?",
+    "text": "How does print(input$a) know when to change?\n\n\n\n\n\n\n\n\n\n\n\nImage credit: https://shiny.rstudio.com/articles/understanding-reactivity.html"
+  },
+  {
+    "objectID": "slides/23/slides23.html#reactivity-via-carrier-pigeon",
+    "href": "slides/23/slides23.html#reactivity-via-carrier-pigeon",
+    "title": "Shiny - UI and Server",
+    "section": "Reactivity via carrier pigeon",
+    "text": "Reactivity via carrier pigeon\n\n\n\n\n\n\n\n\n\n\n\nImage credit: https://shiny.rstudio.com/articles/understanding-reactivity.html"
+  },
+  {
+    "objectID": "slides/23/slides23.html#reactivity-via-carrier-pigeon-1",
+    "href": "slides/23/slides23.html#reactivity-via-carrier-pigeon-1",
+    "title": "Shiny - UI and Server",
+    "section": "Reactivity via carrier pigeon",
+    "text": "Reactivity via carrier pigeon\n\n\n\n\n\n\n\n\n\n\n\nImage credit: https://shiny.rstudio.com/articles/understanding-reactivity.html"
+  },
+  {
+    "objectID": "slides/23/slides23.html#example",
+    "href": "slides/23/slides23.html#example",
+    "title": "Shiny - UI and Server",
+    "section": "Example",
+    "text": "Example\n\nscreenshotuiserver\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nui &lt;- fluidPage(\n  h1(\"Example app\"), # Level-1 header\n    inputPanel(\n      numericInput(\"nrows\", \"Number of rows\", 10)\n    ),\n    mainPanel(\n      plotOutput(\"plot\"),\n      tableOutput(\"table\")\n    )\n)\n\n\n\n\nserver &lt;- function(input, output, session) {\n  output$plot &lt;- renderPlot({\n    plot(head(cars, input$nrows))\n  })\n  \n  output$table &lt;- renderTable({\n    head(cars, input$nrows)\n  })\n}"
+  },
+  {
+    "objectID": "slides/23/slides23.html#reactive-expressions-reduce-duplication",
+    "href": "slides/23/slides23.html#reactive-expressions-reduce-duplication",
+    "title": "Shiny - UI and Server",
+    "section": "Reactive expressions reduce duplication",
+    "text": "Reactive expressions reduce duplication\nTo reduce duplication, we can create a reactive expression for the data selected\n\nserver &lt;- function(input, output, session) {\n  # Creating a reactive expression for the data\n  df &lt;- reactive({\n    head(cars, input$nrows)\n  })\n  \n  output$plot &lt;- renderPlot({\n    plot(df()) # Now we have to call df() like a function\n  })\n  \n  output$table &lt;- renderTable({\n    df()\n  })\n}"
+  },
+  {
+    "objectID": "slides/23/slides23.html#your-turn-2",
+    "href": "slides/23/slides23.html#your-turn-2",
+    "title": "Shiny - UI and Server",
+    "section": "Your turn",
+    "text": "Your turn\n\n\nHistograms with one bin are not terribly informative - change the app so that the minimum number of bins a user can select is instead 5\nPick four colors. Modify the app to allow the user to select one of these colors for the histogram. Hint: use selectInput() in the ui and modify the hist() code in the server so that this input is used in place of darkgray\nAdd a textInput() that allows users to change the title of the histogram to whatever they specify\nThe faithful dataset contains a duration column as well. Add a second input and output to visualize the duration of eruptions.\nExtra challenge: write code that allows the user to input minimum and maximum values for both duration and waiting time and outputs a scatterplot of that subset of data"
+  },
+  {
+    "objectID": "slides/23/slides23.html#your-turn---modifying-the-geyser-app",
+    "href": "slides/23/slides23.html#your-turn---modifying-the-geyser-app",
+    "title": "Shiny - UI and Server",
+    "section": "Your turn - Modifying the geyser app",
+    "text": "Your turn - Modifying the geyser app\n\n\nHistograms with one bin are not terribly informative - change the app so that the minimum number of bins a user can select is instead 5\nPick four colors. Modify the app to allow the user to select one of these colors for the histogram. Hint: use selectInput() in the ui and modify the hist() code in the server so that this input is used in place of darkgray\nAdd a textInput() that allows users to change the title of the histogram to whatever they specify\nThe faithful dataset contains a duration column as well. Add a second input and output to visualize the duration of eruptions.\nExtra challenge: write code that allows the user to input minimum and maximum values for both duration and waiting time and outputs a scatterplot of that subset of data"
   }
 ]
