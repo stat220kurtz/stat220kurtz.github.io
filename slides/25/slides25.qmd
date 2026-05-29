@@ -1,5 +1,5 @@
 ---
-title: "Shiny Design"
+title: "Shiny Design - <br> Layouts and<br> Themes"
 subtitle: Day 25
 title-slide-attributes:
   data-background-image: ../img/shiny-logo.png
@@ -39,7 +39,50 @@ slides_theme = theme_minimal(
 theme_set(slides_theme)
 ```
 
-## Warm up{.smaller}
+## Shiny Inputs
+
+Recall that shiny allows a user to interact with visuals/data by directly manipulating inputs
+
+- Inputs are defined in the ui code
+
+:::: {.columns}
+
+::: {.column width="60%"}
+
+```{r}
+#| eval: false
+ui <- fluidPage(
+  numericInput("num", "Number one", value = 0, min = 0, max = 100),
+  sliderInput("num2", "Number two", value = 50, min = 0, max = 100),
+  selectInput("state", "What's your favourite state?", state.name)
+)
+```
+
+:::
+
+::: {.column width="40%"}
+![](../img/shiny-inputs.png)
+:::
+::::
+
+## Other ui code
+
+- ui also controls how app "looks" (server code changes not required)
+
+```{r eval=FALSE}
+ui <- fluidPage(
+  h1("Example app"), # Level-1 header
+    inputPanel( # layout container that can group multiple input widgets
+      numericInput("nrows", "Number of rows", 10)
+    ),
+    mainPanel( # layout container than contains output elements
+      plotOutput("plot"),
+      tableOutput("table")
+    )
+)
+```
+
+## Warm Up{.smaller}
 
 ::: {.task .nonincremental}
 Open the following shinyapps and explore a little bit. 
@@ -63,96 +106,9 @@ With the folks around you, discuss:
 countdown::countdown(6)
 ```
 
-# AskAManager app 
-
-<https://minecr.shinyapps.io/manager-survey/>
-
-## Your turn
-
-I've posted a new version of the app at <https://stat220-s25.github.io/files/25-starter-app.R>
-
-::: {.task .nonincremental}
-- Move the initial data preparation code to an R **script** called `data-prep.R`
-- Write the cleaned dataset to a CSV or .Rds file
-    + `write_rds(manager_survey, "manager-survey/data/manager-survey.rds")`
-- In the `app.R` file, load the data with `read_csv`
-    + `manager_survey <- read_rds("data/manager-survey.rds")`
-:::
-
-```{r}
-#| echo: false
-countdown::countdown(3)
-```
- 
-## Shiny inputs
-
-:::: {.columns}
-
-::: {.column width="50%"}
-```{r}
-#| eval: false
-
-xxxxInput("id", 
-          "Label", 
-          value,
-          choices)
-```
-:::
-
-::: {.column width="50%"}
-- `"id"` is how you refer to the input in the server function (`input$id`)
-- `"Label"` is how the input is labeled in the app
-- `value` refers to the default value (not all inputs have this option)
-- `choices` refers to the possible options that are listed (not all inputs have this option)
-:::
-
-::::
 
 
-## Shiny inputs
 
-:::: {.columns}
-
-::: {.column width="60%"}
-
-```{r}
-#| eval: false
-ui <- fluidPage(
-  numericInput("num", "Number one", value = 0, min = 0, max = 100),
-  sliderInput("num2", "Number two", value = 50, min = 0, max = 100),
-  selectInput("state", "What's your favourite state?", state.name)
-)
-```
-
-:::
-
-::: {.column width="40%"}
-![](../img/shiny-inputs.png)
-:::
-::::
-
-## Your turn
-
-::: {.task .nonincremental}
-- Add a `sliderInput` to the appropriate tab panel
-```{r}
-#| eval: false
-sliderInput(
-  inputId = "ylim",
-  label = _______ ,
-  min = 0,
-  value = c(0, 1000000),
-  max = __________,
-  width = "100%"
-)
-```
-- Edit your ggplot code for the individual salary plot to display only the data points that are within these slider values
-:::
-
-```{r}
-#| echo: false
-countdown::countdown(4)
-```
 
 # Layouts {.maize}
 
@@ -324,7 +280,7 @@ ui <- navbarPage(
 
 
 fluidPage(
-  theme = bslib::bs_theme(...)
+  theme = bslib::bs_theme(...) # e.g. theme = bs_theme(bootswatch = "darkly"),
 )
 ```
 
@@ -337,8 +293,8 @@ fluidPage(
 
 fluidPage(
   theme = bslib::bs_theme(
-    bg = "#003069", 
-    fg = "#ffd24f", 
+    bg = "#003069", # background color
+    fg = "#ffd24f", # foreground color
     base_font = "Montserrat",
     heading_font = "Playfair Display SemiBold"
 )
@@ -354,7 +310,7 @@ fluidPage(
 #| code-line-number: 2
 
 server <- function(input, output, session) {
-  thematic::thematic_shiny()
+  thematic::thematic_shiny() #matches plot's style to app's
   
   output$distPlot <- renderPlot({
     ggplot(...)
@@ -365,16 +321,37 @@ server <- function(input, output, session) {
 
 ![](../img/carleton-graph-theme.png){width="50%" fig-align="center"}
 
-## {.nostretch}
+## Live Theme Experimenting {.nostretch}
 
-Add `theme = bslib::bs_theme()` to your `ui()` function, and `bslib::bs_themer()` to your server function to try out different options interactively
+
 
 ![](../img/bslib-themer.gif)
+
+## How?
+
+- Add `theme = bslib::bs_theme()` to your `ui()` function, and `bslib::bs_themer()` to your server function to try out different options interactively
+
+- Minimize (don't close!) app and notice code updating in console - `bs_theme_update()`. Copy code!
+
+- When happy,
+
+```{r}
+#| eval: false
+#| code-line-number: 2
+
+library(bslib)
+my_theme <- bs_theme(PASTE ALL ARGUMENTS FROM CODE COPIED)
+
+ui <- fluidPage(
+  theme = my_theme,
+  ...
+)
+```
 
 ## Your turn
 
 ::: {.task .nonincremental}
-- Add a custom theme to the AskAManager app
+- Add a custom theme to the geyser app you created last class
 - Update the ggplot themes to match
 :::
 
@@ -396,3 +373,13 @@ countdown::countdown(4)
 
 - Your app and files should be in their own **folder** and the entire folder is what you "deploy". You do *not* want multiple `app.R` or `.Rmd` files in that folder! 
 :::
+
+## Your Turn
+
+::: {.task .nonincremental}
+- If you haven't already, sign up for a shiny apps account. Then
+- Use the remaining time to keep playing with the geyser app. Continue making changes suggested last class, keep playing with theme and layout. Or
+- Work on homework problem 5
+- When you have 5-10 minutes left, make sure you have an app that will run (even if it isn't done), and follow previous slide to try to publish it to shinyapps.io
+:::
+

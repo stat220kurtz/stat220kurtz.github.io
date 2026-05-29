@@ -186,7 +186,7 @@ Done in ui
 
 - `textInput()` - box to input text
 
-- Many more options [here]("https://shiny.posit.co/r/reference/shiny/1.6.0/")
+- Many more options [here](https://shiny.posit.co/r/reference/shiny/1.6.0/)
 
 ## Building Inputs
 
@@ -212,7 +212,7 @@ Done in ui - these functions do **not** build outputs, they only create placehol
   
   - `tableOutput()`
   
-  - and [more]("https://shiny.posit.co/r/reference/shiny/1.6.0/")
+  - and [more](https://shiny.posit.co/r/reference/shiny/1.6.0/)
   
 - The `outputId` of these functions will be a character string that you specify (and that the server will call)
 
@@ -222,7 +222,7 @@ Server builds output objects via three steps:
 
 - Takes in input values defined by ui (ui inputs all appear in `input` list - access via `input$inputId`)
 
-- Generates output using rendering function (e.g. `renderPlot()`, `renderText()`, [etc.]("https://shiny.posit.co/r/reference/shiny/1.6.0/"))
+- Generates output using rendering function (e.g. `renderPlot()`, `renderText()`, [etc.](https://shiny.posit.co/r/reference/shiny/1.6.0/))
 
 - Saves outputs in the outputs list - `output$object_name` - object_name should match the outputId written in the ui code that creates output placeholders
 
@@ -248,7 +248,7 @@ When you change input in the UI (e.g. changing the number of bins for the geyser
 
 - This is thanks to the `render___()` functions - called **reactive** functions
 
-- Other [reactive functions]("https://shiny.posit.co/r/reference/shiny/1.6.0/")
+- Other [reactive functions](https://shiny.posit.co/r/reference/shiny/1.6.0/)
 
 - Reactive functions are followed by `({})`
 

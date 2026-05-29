@@ -26,7 +26,7 @@
     "href": "index.html",
     "title": "Stat 220: Intro to Data Science",
     "section": "",
-    "text": "This page contains an outline of the topics, content, and assignments for the term. Note that this schedule will be updated as the term progresses and the timeline of topics and assignments might be updated. Any major changes to due dates will be announced in class and indicated in bold here.\n\n\n\n\n\n\n\n\nWEEK\nDOW\nDATE\nPREPARE\nTOPIC\nMATERIALS\nDUE\n\n\n\n\n1\nM\nMon, Mar 30\n📝complete welcome survey\nWelcome + data, R review\nslides01\n\n\n\n\n1\nW\nWed, Apr 1\n📚 R basics  📚 R4DS 28.1-28.5  📺 git and GitHub for poets  📝 Read syllabus\nGithub + reproducible reports\nslides02  02-example-unvotes  UN report to replicate\n\n\n\n\n1\nF\nFri, Apr 3\n📝 10 minute activity on markdown  📚 R4DS Ch1  📺 intro to ggplot\nggplot\nslides03  03-ggplot-intro  Survivor data\nHW 1\n\n\n2\nM\nMon, Apr 6\n📚 DataViz 17-21 \nTheming + Design\nslides04  TB Data\n\n\n\n\n2\nW\nWed, Apr 8\n📚 DataViz 15 \nMaps/spatial data\nslides05  05-maps  ACS Data\nHW 2\n\n\n2\nF\nFri, Apr 10\n📺 first 15 minutes of Accessible Data Science Beyond Visual Models  📚 Skim Writing Alt Text to Communicate the Meaning in Data Visualizations\nAccesibility for data viz\nslides06\n\n\n\n\n3\nM\nMon, Apr 13\n📚 R4DS 3.1-3.4 \nVerbs\nslides07  07-verbs\n\n\n\n\n3\nW\nWed, Apr 15\n📚 R4DS 3.5  📚 R4DS 5.1-5.4 \nGroups and summarizing Tidy data\nslides08  08-dplyr2\nHW 3\n\n\n3\nF\nFri, Apr 17\n📚 R4DS 4 \nCode style\nslides09\n\n\n\n\n4\nM\nMon, Apr 20\n📚 R4DS 19.1-19.3\nCombining datasets\nslides10  10-combining\n\n\n\n\n4\nW\nWed, Apr 22\n📚 R4DS 7.1-7.4  📚 R4DS 17.1-17.3 \nImport data and dates/times\nslides11  11-import\nHW 4\n\n\n4\nF\nFri, Apr 24\nNO CLASS - FEEL FREE TO TAKE A BREAK, CATCH UP, OR LEARN TO BUILD A WEBSITE\nOPTIONAL: building a website using GitHub Pages  Note: in YouTube tutorial, she clones repo slightly differently than we do. You can use usual procedure.\nGetting started with GitHub Pages  YouTube Tutorial with Quarto and GitHub Pages\n\n\n\n\n5\nM\nMon, Apr 27\n📚 R4DS 16 \nWorking with factors\nslides12  12-factors\nPortfolio 1\n\n\n5\nW\nWed, Apr 29\n📚 R4DS 14  📚 R4DS 15.1-15.5\nWorking with strings and Regex\nslides13  13-strings-regex\n\n\n\n\n5\nF\nFri, May 1\n📚 MDSR 19.2  🌎 Google ngram viewer\nIntro to Text Analysis\nslides14  14-text-case-study\nHW 5\n\n\n6\nM\nMon, May 4\n\n\n🏝️ Midterm Break; no class\n\n\n\n\n\n\n6\nW\nWed, May 6\n📚 The Trouble with Sentiment Analysis\nText Analysis\nslides15  15-sentiment\n\n\n\n\n6\nF\nFri, May 8\n📚 R4DS 25\nFunctions\nslides16  16-functions\nPortfolio 2\n\n\n7\nM\nMon, May 11\n\n\n\n\n\n\n\n\n\n\n7\nW\nWed, May 13\n📚 MDSR 7.1-7.3\nIteration\nslides17  17-iteration\nHW6\n\n\n7\nF\nFri, May 15\n\n\nIteration II\nslides18  18-iteration-2\n\n\n\n\n8\nM\nMon, May 18\n\n\nAPIs\nslides19  19-apis\nHW7\n\n\n8\nW\nWed, May 20\n📚 R4DS 24.2;24.5  📝 install and test selectorGadget\nScraping I\nslides20  20-scraping\nFinal Project Idea Form\n\n\n8\nF\nFri, May 22\n\n\nWork session\n\n\nFinal Project Ranking Form\n\n\n9\nM\nMon, May 25\n🌎 Explore htmlWidgets gallery + source code  🌎 Explore NZ Earthquakes and source code\nIntro to Interactivity\nslides22  22-interactivity  22-dashboard-example\nHW8  Portfolio 3\n\n\n9\nW\nWed, May 27\nPick one:  📺 Shiny basics playlist  📚Ch 1-2 of Mastering Shiny\nShiny 1\nslides23\n\n\n\n\n9\nF\nFri, May 29\nPick one:  📺 Reactivity in shiny playlist  📚Ch 3 of Mastering Shiny\nShiny 2\ntbd\n\n\n\n\n10\nM\nMon, Jun 1\nYour demo (if presenting today)  Come ready to listen/ask questions (if not presenting today)\nProject Demos Groups presenting: abortion, colleges, pacs, partisanship\ntbd\nPortfolio 4\n\n\n10\nW\nWed, Jun 3\nYour demo (if presenting today)  Come ready to listen/ask questions (if not presenting today)\nProject Demos Groups presenting: birds, lassa virus, plants, political geography\ntbd\nHW9\n\n\n11\nM\nMon, Jun 8\n\n\nFinal Project Due @ end of finals period (9:30 pm)\ntbd\nFinal Project",
+    "text": "This page contains an outline of the topics, content, and assignments for the term. Note that this schedule will be updated as the term progresses and the timeline of topics and assignments might be updated. Any major changes to due dates will be announced in class and indicated in bold here.\n\n\n\n\n\n\n\n\nWEEK\nDOW\nDATE\nPREPARE\nTOPIC\nMATERIALS\nDUE\n\n\n\n\n1\nM\nMon, Mar 30\n📝complete welcome survey\nWelcome + data, R review\nslides01\n\n\n\n\n1\nW\nWed, Apr 1\n📚 R basics  📚 R4DS 28.1-28.5  📺 git and GitHub for poets  📝 Read syllabus\nGithub + reproducible reports\nslides02  02-example-unvotes  UN report to replicate\n\n\n\n\n1\nF\nFri, Apr 3\n📝 10 minute activity on markdown  📚 R4DS Ch1  📺 intro to ggplot\nggplot\nslides03  03-ggplot-intro  Survivor data\nHW 1\n\n\n2\nM\nMon, Apr 6\n📚 DataViz 17-21 \nTheming + Design\nslides04  TB Data\n\n\n\n\n2\nW\nWed, Apr 8\n📚 DataViz 15 \nMaps/spatial data\nslides05  05-maps  ACS Data\nHW 2\n\n\n2\nF\nFri, Apr 10\n📺 first 15 minutes of Accessible Data Science Beyond Visual Models  📚 Skim Writing Alt Text to Communicate the Meaning in Data Visualizations\nAccesibility for data viz\nslides06\n\n\n\n\n3\nM\nMon, Apr 13\n📚 R4DS 3.1-3.4 \nVerbs\nslides07  07-verbs\n\n\n\n\n3\nW\nWed, Apr 15\n📚 R4DS 3.5  📚 R4DS 5.1-5.4 \nGroups and summarizing Tidy data\nslides08  08-dplyr2\nHW 3\n\n\n3\nF\nFri, Apr 17\n📚 R4DS 4 \nCode style\nslides09\n\n\n\n\n4\nM\nMon, Apr 20\n📚 R4DS 19.1-19.3\nCombining datasets\nslides10  10-combining\n\n\n\n\n4\nW\nWed, Apr 22\n📚 R4DS 7.1-7.4  📚 R4DS 17.1-17.3 \nImport data and dates/times\nslides11  11-import\nHW 4\n\n\n4\nF\nFri, Apr 24\nNO CLASS - FEEL FREE TO TAKE A BREAK, CATCH UP, OR LEARN TO BUILD A WEBSITE\nOPTIONAL: building a website using GitHub Pages  Note: in YouTube tutorial, she clones repo slightly differently than we do. You can use usual procedure.\nGetting started with GitHub Pages  YouTube Tutorial with Quarto and GitHub Pages\n\n\n\n\n5\nM\nMon, Apr 27\n📚 R4DS 16 \nWorking with factors\nslides12  12-factors\nPortfolio 1\n\n\n5\nW\nWed, Apr 29\n📚 R4DS 14  📚 R4DS 15.1-15.5\nWorking with strings and Regex\nslides13  13-strings-regex\n\n\n\n\n5\nF\nFri, May 1\n📚 MDSR 19.2  🌎 Google ngram viewer\nIntro to Text Analysis\nslides14  14-text-case-study\nHW 5\n\n\n6\nM\nMon, May 4\n\n\n🏝️ Midterm Break; no class\n\n\n\n\n\n\n6\nW\nWed, May 6\n📚 The Trouble with Sentiment Analysis\nText Analysis\nslides15  15-sentiment\n\n\n\n\n6\nF\nFri, May 8\n📚 R4DS 25\nFunctions\nslides16  16-functions\nPortfolio 2\n\n\n7\nM\nMon, May 11\n\n\n\n\n\n\n\n\n\n\n7\nW\nWed, May 13\n📚 MDSR 7.1-7.3\nIteration\nslides17  17-iteration\nHW6\n\n\n7\nF\nFri, May 15\n\n\nIteration II\nslides18  18-iteration-2\n\n\n\n\n8\nM\nMon, May 18\n\n\nAPIs\nslides19  19-apis\nHW7\n\n\n8\nW\nWed, May 20\n📚 R4DS 24.2;24.5  📝 install and test selectorGadget\nScraping I\nslides20  20-scraping\nFinal Project Idea Form\n\n\n8\nF\nFri, May 22\n\n\nWork session\n\n\nFinal Project Ranking Form\n\n\n9\nM\nMon, May 25\n🌎 Explore htmlWidgets gallery + source code  🌎 Explore NZ Earthquakes and source code\nIntro to Interactivity\nslides22  22-interactivity  22-dashboard-example\nHW8  Portfolio 3\n\n\n9\nW\nWed, May 27\nPick one:  📺 Shiny basics playlist  📚Ch 1-2 of Mastering Shiny\nShiny 1\nslides23\n\n\n\n\n9\nF\nFri, May 29\nPick one:  📺 Reactivity in shiny playlist  📚Ch 3 of Mastering Shiny\nShiny 2\nslides24\n\n\n\n\n10\nM\nMon, Jun 1\nYour demo (if presenting today)  Come ready to listen/ask questions (if not presenting today)\nProject Demos Groups presenting: abortion, colleges, pacs, partisanship\ntbd\nPortfolio 4\n\n\n10\nW\nWed, Jun 3\nYour demo (if presenting today)  Come ready to listen/ask questions (if not presenting today)\nProject Demos Groups presenting: birds, lassa virus, plants, political geography\ntbd\nHW9\n\n\n11\nM\nMon, Jun 8\n\n\nFinal Project Due @ end of finals period (9:30 pm)\ntbd\nFinal Project",
     "crumbs": [
       "Course information",
       "Schedule"
@@ -5975,5 +5975,159 @@
     "title": "Shiny - UI and Server",
     "section": "Your turn - Modifying the geyser app",
     "text": "Your turn - Modifying the geyser app\n\n\nHistograms with one bin are not terribly informative - change the app so that the minimum number of bins a user can select is instead 5\nPick four colors. Modify the app to allow the user to select one of these colors for the histogram. Hint: use selectInput() in the ui and modify the hist() code in the server so that this input is used in place of darkgray\nAdd a textInput() that allows users to change the title of the histogram to whatever they specify\nThe faithful dataset contains a duration column as well. Add a second input and output to visualize the duration of eruptions.\nExtra challenge: write code that allows the user to input minimum and maximum values for both duration and waiting time and outputs a scatterplot of that subset of data"
+  },
+  {
+    "objectID": "slides/25/slides25.html#warm-up",
+    "href": "slides/25/slides25.html#warm-up",
+    "title": "Shiny Design -  Layouts and Themes",
+    "section": "Warm Up",
+    "text": "Warm Up\n\nOpen the following shinyapps and explore a little bit.\n\nData Wrangling\nBiodiversity in NPS\nHex Memory Game\nLake Profile Dashboard\nClassification Trees\n\nWith the folks around you, discuss:\n\nDid any apps stand out as enjoyable or useful?\nWhat features or design choices make an app stand out?\nAre there any small tweaks you could make to make them more usable?"
+  },
+  {
+    "objectID": "slides/25/slides25.html#your-turn",
+    "href": "slides/25/slides25.html#your-turn",
+    "title": "Shiny Design -  Layouts and Themes",
+    "section": "Your turn",
+    "text": "Your turn\n\n\nAdd a custom theme to the geyser app you created last class\nUpdate the ggplot themes to match"
+  },
+  {
+    "objectID": "slides/25/slides25.html#shiny-inputs",
+    "href": "slides/25/slides25.html#shiny-inputs",
+    "title": "Shiny Design -  Layouts and Themes",
+    "section": "Shiny Inputs",
+    "text": "Shiny Inputs\nRecall that shiny allows a user to interact with visuals/data by directly manipulating inputs\n\nInputs are defined in the ui code\n\n\n\n\nui &lt;- fluidPage(\n  numericInput(\"num\", \"Number one\", value = 0, min = 0, max = 100),\n  sliderInput(\"num2\", \"Number two\", value = 50, min = 0, max = 100),\n  selectInput(\"state\", \"What's your favourite state?\", state.name)\n)"
+  },
+  {
+    "objectID": "slides/25/slides25.html#shiny-inputs-1",
+    "href": "slides/25/slides25.html#shiny-inputs-1",
+    "title": "Shiny Design -  Layouts, Themes, and HTML",
+    "section": "Shiny inputs",
+    "text": "Shiny inputs\n\n\n\nui &lt;- fluidPage(\n  numericInput(\"num\", \"Number one\", value = 0, min = 0, max = 100),\n  sliderInput(\"num2\", \"Number two\", value = 50, min = 0, max = 100),\n  selectInput(\"state\", \"What's your favourite state?\", state.name)\n)"
+  },
+  {
+    "objectID": "slides/25/slides25.html#your-turn-1",
+    "href": "slides/25/slides25.html#your-turn-1",
+    "title": "Shiny Design -  Layouts and Themes",
+    "section": "Your Turn",
+    "text": "Your Turn\n\n\nIf you haven’t already, sign up for a shiny apps account. Then\nUse the remaining time to keep playing with the geyser app. Continue making changes suggested last class, keep playing with theme and layout. Or\nWork on homework problem 5\nWhen you have 5-10 minutes left, make sure you have an app that will run (even if it isn’t done), and follow previous slide to try to publish it to shinyapps.io"
+  },
+  {
+    "objectID": "slides/25/slides25.html#page-with-sidebar",
+    "href": "slides/25/slides25.html#page-with-sidebar",
+    "title": "Shiny Design -  Layouts and Themes",
+    "section": "Page with sidebar",
+    "text": "Page with sidebar\n\n\n\nfluidPage(\n  titlePanel(\n    # app title/description\n  ),\n  sidebarLayout(\n    sidebarPanel(\n      # inputs\n    ),\n    mainPanel(\n      # outputs\n    )\n  )\n)"
+  },
+  {
+    "objectID": "slides/25/slides25.html#multi-row",
+    "href": "slides/25/slides25.html#multi-row",
+    "title": "Shiny Design -  Layouts and Themes",
+    "section": "Multi-row",
+    "text": "Multi-row\n\n\n\nfluidPage(\n  fluidRow(\n    column(4, \n      ...\n    ),\n    column(8, \n      ...\n    )\n  ),\n  fluidRow(\n    column(6, \n      ...\n    ),\n    column(6, \n      ...\n    )\n  )\n)"
+  },
+  {
+    "objectID": "slides/25/slides25.html#multi-page-tabsets",
+    "href": "slides/25/slides25.html#multi-page-tabsets",
+    "title": "Shiny Design -  Layouts and Themes",
+    "section": "Multi-page: Tabsets",
+    "text": "Multi-page: Tabsets\n\n\n\nui &lt;- fluidPage(\n  sidebarLayout(\n    sidebarPanel(\n      textOutput(\"panel\")\n    ),\n    mainPanel(\n      tabsetPanel(\n        id = \"tabset\",\n        tabPanel(\"panel 1\", \"one\"),\n        tabPanel(\"panel 2\", \"two\"),\n        tabPanel(\"panel 3\", \"three\")\n      )\n    )\n  )\n)\nserver &lt;- function(input, output, session) {\n  output$panel &lt;- renderText({\n    paste(\"Current panel: \", input$tabset)\n  })\n}"
+  },
+  {
+    "objectID": "slides/25/slides25.html#multi-page-nav-list",
+    "href": "slides/25/slides25.html#multi-page-nav-list",
+    "title": "Shiny Design -  Layouts and Themes",
+    "section": "Multi-page: nav list",
+    "text": "Multi-page: nav list\n\n\n\nui &lt;- fluidPage(\n  navlistPanel(\n    id = \"tabset\",\n    \"Heading 1\",\n    tabPanel(\"panel 1\", \"Panel one contents\"),\n    \"Heading 2\",\n    tabPanel(\"panel 2\", \"Panel two contents\"),\n    tabPanel(\"panel 3\", \"Panel three contents\")\n  )\n)"
+  },
+  {
+    "objectID": "slides/25/slides25.html#multi-page-nav-bar",
+    "href": "slides/25/slides25.html#multi-page-nav-bar",
+    "title": "Shiny Design -  Layouts and Themes",
+    "section": "Multi-page: nav bar",
+    "text": "Multi-page: nav bar\n\n\n\nui &lt;- navbarPage(\n  \"Page title\",   \n  tabPanel(\"panel 1\", \"one\"),\n  tabPanel(\"panel 2\", \"two\"),\n  tabPanel(\"panel 3\", \"three\"),\n  navbarMenu(\"subpanels\", \n    tabPanel(\"panel 4a\", \"four-a\"),\n    tabPanel(\"panel 4b\", \"four-b\"),\n    tabPanel(\"panel 4c\", \"four-c\")\n  )\n)"
+  },
+  {
+    "objectID": "slides/25/slides25.html#theming-built-in-themes",
+    "href": "slides/25/slides25.html#theming-built-in-themes",
+    "title": "Shiny Design -  Layouts and Themes",
+    "section": "Theming: built-in themes",
+    "text": "Theming: built-in themes\n\nfluidPage(\n  theme = bslib::bs_theme(...) # e.g. theme = bs_theme(bootswatch = \"darkly\"),\n)"
+  },
+  {
+    "objectID": "slides/25/slides25.html#theming-customize",
+    "href": "slides/25/slides25.html#theming-customize",
+    "title": "Shiny Design -  Layouts and Themes",
+    "section": "Theming: customize",
+    "text": "Theming: customize\n\nfluidPage(\n  theme = bslib::bs_theme(\n    bg = \"#003069\", # background color\n    fg = \"#ffd24f\", # foreground color\n    base_font = \"Montserrat\",\n    heading_font = \"Playfair Display SemiBold\"\n)"
+  },
+  {
+    "objectID": "slides/25/slides25.html#plot-theming",
+    "href": "slides/25/slides25.html#plot-theming",
+    "title": "Shiny Design -  Layouts and Themes",
+    "section": "Plot theming",
+    "text": "Plot theming\n\nserver &lt;- function(input, output, session) {\n  thematic::thematic_shiny() #matches plot's style to app's\n  \n  output$distPlot &lt;- renderPlot({\n    ggplot(...)\n  })\n}"
+  },
+  {
+    "objectID": "slides/25/slides25.html#section",
+    "href": "slides/25/slides25.html#section",
+    "title": "Shiny Design -  Layouts and Themes",
+    "section": "",
+    "text": "Add theme = bslib::bs_theme() to your ui() function, and bslib::bs_themer() to your server function to try out different options interactively"
+  },
+  {
+    "objectID": "slides/25/slides25.html#your-turn-2",
+    "href": "slides/25/slides25.html#your-turn-2",
+    "title": "Shiny Design",
+    "section": "Your turn",
+    "text": "Your turn\n\n\nAdd a custom theme to the AskAManager app\nUpdate the ggplot themes to match"
+  },
+  {
+    "objectID": "slides/25/slides25.html#deploying-an-app",
+    "href": "slides/25/slides25.html#deploying-an-app",
+    "title": "Shiny Design -  Layouts and Themes",
+    "section": "Deploying an app",
+    "text": "Deploying an app\n\nShiny apps need to be “connected” to RStudio or a remote RStudio server\nYou can deploy shiny apps online\n\nusing Posit’s cloud server (free/fee) - https://www.shinyapps.io/\n\n“Getting started” guide will walk you through connecting RStudio to your shinyapps.io account\nnote: there is also now an option to deploy via Connect Cloud from your github. Feel free to try it!\n\ncreating a shiny server\n\nYour app and files should be in their own folder and the entire folder is what you “deploy”. You do not want multiple app.R or .Rmd files in that folder!"
+  },
+  {
+    "objectID": "slides/25/slides25.html#ui",
+    "href": "slides/25/slides25.html#ui",
+    "title": "Shiny Design -  Layouts, Themes, and HTML",
+    "section": "UI",
+    "text": "UI\nRecall that the part of a shiny app that determines how an app looks is the ui\n\nManipulating an app’s layout, then, will not require changes to the server code"
+  },
+  {
+    "objectID": "slides/25/slides25.html#shiny",
+    "href": "slides/25/slides25.html#shiny",
+    "title": "Shiny Design -  Layouts, Themes, and HTML",
+    "section": "Shiny",
+    "text": "Shiny\nRecall that shiny allows a user to interact with visuals/data by directly manipulating inputs\n\nInputs are defined in the ui code\n\n\n\n\nui &lt;- fluidPage(\n  numericInput(\"num\", \"Number one\", value = 0, min = 0, max = 100),\n  sliderInput(\"num2\", \"Number two\", value = 50, min = 0, max = 100),\n  selectInput(\"state\", \"What's your favourite state?\", state.name)\n)"
+  },
+  {
+    "objectID": "slides/25/slides25.html#other-ui-code",
+    "href": "slides/25/slides25.html#other-ui-code",
+    "title": "Shiny Design -  Layouts and Themes",
+    "section": "Other ui code",
+    "text": "Other ui code\n\nui also controls how app “looks” (server code changes not required)\n\n\nui &lt;- fluidPage(\n  h1(\"Example app\"), # Level-1 header\n    inputPanel( # layout container that can group multiple input widgets\n      numericInput(\"nrows\", \"Number of rows\", 10)\n    ),\n    mainPanel( # layout container than contains output elements\n      plotOutput(\"plot\"),\n      tableOutput(\"table\")\n    )\n)"
+  },
+  {
+    "objectID": "slides/25/slides25.html#explore",
+    "href": "slides/25/slides25.html#explore",
+    "title": "Shiny Design -  Layouts, Themes, and HTML",
+    "section": "Explore",
+    "text": "Explore\n\nOpen the following shinyapps and explore a little bit.\n\nData Wrangling\nBiodiversity in NPS\nHex Memory Game\nLake Profile Dashboard\nClassification Trees\n\nWith the folks around you, discuss:\n\nDid any apps stand out as enjoyable or useful?\nWhat features or design choices make an app stand out?\nAre there any small tweaks you could make to make them more usable?"
+  },
+  {
+    "objectID": "slides/25/slides25.html#live-theme-experimenting",
+    "href": "slides/25/slides25.html#live-theme-experimenting",
+    "title": "Shiny Design -  Layouts and Themes",
+    "section": "Live Theme Experimenting",
+    "text": "Live Theme Experimenting"
+  },
+  {
+    "objectID": "slides/25/slides25.html#how",
+    "href": "slides/25/slides25.html#how",
+    "title": "Shiny Design -  Layouts and Themes",
+    "section": "How?",
+    "text": "How?\n\nAdd theme = bslib::bs_theme() to your ui() function, and bslib::bs_themer() to your server function to try out different options interactively\nMinimize (don’t close!) app and notice code updating in console - bs_theme_update(). Copy code!\nWhen happy,\n\n\nlibrary(bslib)\nmy_theme &lt;- bs_theme(PASTE ALL ARGUMENTS FROM CODE COPIED)\n\nui &lt;- fluidPage(\n  theme = my_theme,\n  ...\n)"
   }
 ]
