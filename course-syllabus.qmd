@@ -1,6 +1,6 @@
 ---
 title: "Stat220: Introduction to Data Science"
-subtitle: "Spring 2026"
+subtitle: "Winter 2027"
 execute:
   freeze: true
 typst-logo:
@@ -14,7 +14,7 @@ format:
 
 -   **Meetings:** MWF 4a, MW 12:30 - 1:40, F 1:10-2:10, CMC 102
 -   **Professor:** Emily Kurtz, ekurtz\@carleton.edu, CMC 225
--   **Office Hours:** M 2-3, T 10:30 - 11:30 (by appointment only), W 11:30-12:30, F 12-1, CMC 225
+-   **Office Hours:** M 12:30-1:30, T 10:30 - 11:30 (by appointment only), W 10-11, F 10-11, CMC 225
 -   **Texts**
   - [*R for Data Science* (2nd Ed)](https://r4ds.hadley.nz/) by Wickham, Çetinkaya-Rundel, Grolemund
   - [*Modern Data Science with R*](https://mdsr-book.github.io/mdsr3e/) by Baumer, Kaplan, Horton 
@@ -50,15 +50,15 @@ There will be three course meetings per week (Mondays, Wednesdays, and Fridays).
 
 ## Assignments
 
-Homework will be distributed via GitHub. You will submit homework assignments via Gradescope. You will use `quarto` for all assignments and submit all necessary work for each assignment on GitHub.
+Homework will be distributed via GitHub. You will submit pdfs of homework assignments via Gradescope. You will use `quarto` for all assignments and commit and push all necessary work for each assignment to GitHub.
 
 ## Portfolio Projects
 
-Portfolio project require you to integrate several smaller computational tasks and require clear communication of the proposed solution or findings to a broader audience. You will typically work alone or in pairs.
+Portfolio projects require you to integrate several smaller computational tasks and require clear communication of the proposed solution or findings to a broader audience. You will typically work alone or in pairs.
 
 ## Final Project
 
-The final project is a capstone experience synthesizing everything you've learned over the course of the term. This is an opportunity for you to exercise your creativity and create something meaningful. The final project is open-ended and more details will follow. You will work in small groups of about 3.
+The final project is a capstone experience synthesizing everything you've learned over the course of the term. This is an opportunity for you to exercise your creativity and do something meaningful to you. You will work in small groups of about 3.
 
 ## Communication
 
@@ -75,11 +75,11 @@ Each assignment will include a short rubric with the specifications of how I wil
 +--------------------+--------------------------------------------------------------+-----------------------------------------+
 |                    | How it's evaluated                                           | How it's recorded                       |
 +====================+==============================================================+=========================================+
-| Homework Problems  | Completeness, Correctness, and Effort                        | Successful or Not Successful            |
+| Homework Problems  | Completeness, Correctness, and Effort                        | Points                                  |
 +--------------------+--------------------------------------------------------------+-----------------------------------------+
 | Portfolio Projects | Completeness, effort, correctness, and communication quality | Excellent, Successful, or Revision      |
 +--------------------+--------------------------------------------------------------+-----------------------------------------+
-| Final Project      | Completeness, effort, correctness, and communication quality | Excellent, Succesful, or Not Successful |
+| Final Project      | Completeness, effort, correctness, and communication quality | Excellent, Successful, or Not Successful|
 +--------------------+--------------------------------------------------------------+-----------------------------------------+
 
 ## Earning a course grade
@@ -89,9 +89,9 @@ Your course grade is assigned using the table below. Each row indicates the mini
 +------------+-------------------+------------------------------+---------------+
 |            | Homework Problems | Portfolio Projects (4 total) | Final Project |
 +============+===================+==============================+===============+
-| A          | 85%               | 2 Excellent, 2 Successful    | Excellent     |
+| A          | 87%               | 2 Excellent, 2 Successful    | Excellent     |
 +------------+-------------------+------------------------------+---------------+
-| B          | 75%               | 4 Successful                 | Successful    |
+| B          | 77%               | 1 Excellent, 3 Successful    | Successful    |
 +------------+-------------------+------------------------------+---------------+
 | C          | 65%               | 3 Successful                 | Successful    |
 +------------+-------------------+------------------------------+---------------+
@@ -120,14 +120,16 @@ Your course grade is assigned using the table below. Each row indicates the mini
 
 I expect daily attendance and participation. Missing \>5 class meetings or ongoing, consistent issues with being on-task will result in a 1/3 grade deduction.
 
+There are two classes that you *must* make every attempt to attend. These are the last two classes of the term, when groups will be presenting their projects. If you know you must miss these classes due to schedule conflicts (e.g. tournaments, trips due to study abroad or immigration, etc.), you must let me know early in the term. If you must miss these classes due to illness or another emergency, you need to make every effort to let me know *before* the class. These presentations are a part of your final project grade (both days - you earn points for presenting with your group and by giving other groups feedback). If you miss one of these days and let me know ahead of time, I may be able to make alternate plans for you to earn those points, but I cannot retroactively do so and I do **not** guarantee that will allow for an alternate assignment to earn back those points.
+
 ## Important points about this grading system
 
--   Different categories of coursework do not "average together": you can't make up for less-than-great work on portfolio projects by doing very well on quizzes, for instance. Each course grade requires *consistent quality across all bins* to earn the grade
+-   Different categories of coursework do not "average together": you can't make up for less-than-great work on portfolio projects by doing very well on the final project, for instance. Each course grade requires *consistent quality across all bins* to earn the grade
 -   You do not have to do everything. If you want an "A" in the class, for example, you don't have to do every portfolio assignment perfectly, just do at least two very well and two pretty well.
 
 ## Tokens
 
-You will each get 3 tokens for the term. If using a token for an extension, you must submit the [token request form](https://forms.gle/GrYXUyMtLATkhq8e7) **before** the assignment/project/check-in is due. If using a token for a portfolio project revision, you must submit the form within a week of receiving your grade on the project. You will receive a confirmation email of your token request submission as a receipt that one token has been spent.
+You will each get 3 tokens for the term. If using a token for an extension, you must submit the [token request form](https://forms.gle/GrYXUyMtLATkhq8e7) **before** the assignment/project/check-in is due. If using a token for a portfolio project revision, you must submit the form within a week of receiving your grade on the project. You will receive a confirmation email of your token request submission as a receipt that one token has been spent. Do not wait for a personal response for me. So long as you have submitted the request within the time frame outlined above, you are good to go with the extension or revision plan.
 
 -   Turning in a token provides either (a) a 48-hour extension on a homework assignment, portfolio project, or final project milestone check-in, or (b) a revision on a portfolio project
 -   Tokens cannot be used for the final project due-date
@@ -142,7 +144,7 @@ You are expected to follow Carleton's [policies regarding academic integrity](ht
 
 Large-language models (e.g. ChatGPT, Gemini, etc.) should only be used for coding or debugging help after you’ve attempted to code the problem on your own, and you should never type homework problems directly into a prompt. You should never copy and paste any course materials *into* a large-language model, and you should never copy and paste anything *out of* a large-language model into your course materials. Copying, paraphrasing, summarizing, or submitting work generated by anyone but yourself without proper attribution is considered academic dishonesty (this includes output from LLMs).
 
-“AI” tools are new for all of us and it’s OK to have questions about what is and isn’t appropriate. Please ask if you are unsure of whether or not your actions are complying with the assignment instructions. Always default to acknowledging any help received. Cases of suspected academic dishonesty are handled by the Provost’s Office and I am obligated to report any suspected violations of this policy.
+AI tools are new for all of us and it’s OK to have questions about what is and isn’t appropriate. Please ask if you are unsure of whether or not your actions are complying with the assignment instructions. Always default to acknowledging any help received. Cases of suspected academic dishonesty are handled by the Provost’s Office and I am obligated to report any suspected violations of this policy.
 
 # Commitment to an Inclusive and Collaborative Atmosphere
 
@@ -150,7 +152,7 @@ We all come to class with different backgrounds and experiences, and this divers
 
 # Resources
 
-**ACCOMMODATIONS:** Carleton College is committed to providing equitable access to learning opportunities for all students. The Office of Accessibility Resources (Henry House, 107 Union Street) is the campus office that collaborates with students who have disabilities to provide and/or arrange reasonable accommodations. If you have, or think you may have, a disability, please contact OAR\@carleton.edu to arrange a confidential discussion regarding equitable access and reasonable accommodations. You are also welcome to contact me privately to discuss your academic needs. However, all disability-related accommodations must be arranged, in advance, through OAR.
+**ACCOMMODATIONS:** Carleton College is committed to providing equitable access to learning opportunities for all students. The Office of Accessibility Resources (Henry House, 107 Union Street) is the campus office that collaborates with students who have disabilities to provide and/or arrange reasonable accommodations. If you have, or think you may have, a disability, please contact OAR\@carleton.edu to arrange a confidential discussion regarding equitable access and reasonable accommodations. You are also welcome to contact me privately to discuss your academic needs. However, all disability-related accommodations must be arranged, in advance, through OAR.
 
 **STATS LAB:** The Stats Lab (CMC 304) offers drop-in help R/RStudio help sessions run by friendly and knowledgeable lab assistants on most weekday evenings and some weekend times. Lab assistants may not be familiar with the 220 material, but you are still welcome to drop in and ask basic R questions.
 

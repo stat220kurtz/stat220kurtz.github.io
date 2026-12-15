@@ -4,7 +4,7 @@ execute:
   freeze: false
 ---
 
-This page contains an outline of the topics, content, and assignments for the term. Note that this schedule will be updated as the term progresses and the timeline of topics and assignments might be updated. Any major changes to due dates will be announced in class and indicated in **bold** here.
+This page contains an outline of the topics, content, and assignments for the term. Note that this schedule will be updated as the term progresses and the timeline of topics and assignments might be updated. Any major changes to due dates will be announced in class and indicated in **bold** here. 
 
 ```{r}
 #| echo: false
@@ -14,7 +14,7 @@ library(googlesheets4)
 library(gt)
 library(tidyverse)
 gs4_deauth()
-d <- read_sheet("https://docs.google.com/spreadsheets/d/1VQ3bmJ2cQUn9wQOYuk7wBCe6xMPhsRtiQlzj7l-BKiM/edit?usp=sharing")
+d <- read_sheet("https://docs.google.com/spreadsheets/d/1D4kyzR6SEd6ljXLl9oB5iNP5cleFchotwfgC3DookU4/edit?usp=sharing")
 
 ```
 

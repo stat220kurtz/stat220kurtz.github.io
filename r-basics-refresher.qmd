@@ -18,7 +18,7 @@ library(tidyverse)
 ```
 
 :::{.callout-note}
-Above we see a lot of extra info printed when we load the `tidyverse`. These messages are just telling you what packages are now available to you and warning you that a few functions (e.g., `filter`) have been replaced by the `tidyverse` version. We'll see how to suppress these messages later.
+Above we see a lot of extra info printed when we load the `tidyverse`. These messages are simply telling you what packages are now available to you and warning you that a few functions (e.g., `filter`) have been replaced by the `tidyverse` version. We'll see how to suppress these messages later.
 :::
 
 ## Creating and naming objects

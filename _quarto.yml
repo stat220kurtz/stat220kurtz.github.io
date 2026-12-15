@@ -8,7 +8,7 @@ project:
 website:
   page-navigation: true
   title: "Stat 220"
-  description: "Homepage for Stat 220 - Intro to Data Science at Carleton College, Spring 2026."
+  description: "Homepage for Stat 220 - Intro to Data Science at Carleton College, Winter 2027"
 
   repo-url: https://github.com/stat220kurtz/stat220kurtz.github.io
 
@@ -29,28 +29,24 @@ website:
     search: true
     collapse-level: 1
     contents:
-      - section: "Course information"
-        contents:
-          - href: course-syllabus.qmd
-            text: Syllabus
-          - href: index.qmd
-            text: Schedule
-          - href: course-links.qmd
-            text: Useful links
-          - href: course-faq.qmd
-            text: FAQ
-      - section: "Computing"
-        contents:
-          - href: computing/computing-access.qmd
-            text: Access
-          - href: computing/rstudio-stat220.qmd
-            text: Rstudio in Stat 220
-          - href: computing/git-stat220.qmd
-            text: Git/GitHub in Stat 220
-          - href: computing/commandline.qmd
-            text: Command Line Git
-          - href: computing/computing-cheatsheets.qmd
-            text: Cheatsheets
+        - href: course-syllabus.qmd
+          text: Syllabus
+        - href: index.qmd
+          text: Schedule
+        - href: course-links.qmd
+          text: Useful links
+        - href: course-faq.qmd
+          text: FAQ
+        - href: computing-access.qmd
+          text: Access
+        - href: rstudio-stat220.qmd
+          text: Rstudio in Stat 220
+        - href: git-stat220.qmd
+          text: Git/GitHub in Stat 220
+        - href: commandline.qmd
+          text: Command Line Git
+        - href: computing-cheatsheets.qmd
+          text: Cheatsheets
           
   page-footer:
     right: "This page is built with ☕️ and [Quarto](https://quarto.org/)."

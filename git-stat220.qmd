@@ -2,44 +2,31 @@
 title: "GitHub Class Guide for STAT 220" 
 ---
 
+This guide covers working with GitHub repos and R projects. We will follow the same general workflow for all homeworks and projects, so you will get good at this process through practice. Your first time through, this piece of advice may not make sense, but after a few times, it will start to. I am putting this advice here because it's a good thing to check *before* you start any new assignments:
+
+**A good habit to start with**: Make sure to CLOSE OUT OF OLD PROJECTS before you start a new assignment. To do so, go to File > Close Project. If this option is not available to choose, it means you are not currently in a project (and can open a new one that corresponds to the assignment you would like to start working on). This will avoid the issue of working on new homework problems in an old assignment repo.
+
 ## Individual assignments
 
-If you followed the suggestions in the [Rstudio in Stat 220](rstudio-stat220.qmd) page, then you should already have an assignments folder on your computer or maize account.
+If you followed the suggestions in the [Rstudio in Stat 220](rstudio-stat220.html) page, then you should already have an assignments folder on your computer or maize account.
 
-Each new assignment/project will be posted as a repository on GitHub and added directly to your account (within the Stat220 organization). This repository will contain assignment details (README, .Rmd).
+Each new assignment/project will be posted as a repository on GitHub and added directly to your account (within the Stat220 organization). This repository will contain assignment details (README, .Rmd). Thus repository will also contain an R project, so that all work done for the assignment in R is contained together.
 
 You will be able to see repos you have access to both in GitHub itself and on GitHub Desktop.
 
-### Creating an individual assignment repo and project
+### Cloning assignment repos and opening R projects
 
 1.  Make sure you are logged into your account on GitHub Desktop. 
 2   There, go to File > Clone Repository, which will open a small window.
 3.  Make sure the default GitHub.com tab is chosen at the top of the window. Find your homework repo, such as `hw01-username` (where your username is attached).
 4.  Click on the repo you want to clone, and click the blue Clone button at the bottom. The repo is now accessible on GitHub Desktop!
-5.  Now open up RStudio and create a project as follows:
+5.  Open up RStudio. Go to File > Open Project and navigate to where your repository lives on your computer. Select the R project file within that repository, which will open up the project within RStudio for you.
 
--   Click the **Project** button in the upper right corner of your RStudio window and select **New Project...**
-
-```{r echo=FALSE, fig.align='center'}
-knitr::include_graphics("images/maize_project.png")
-```
-
--   Select **Version Control** and then **New Project**
-
-```{r echo=FALSE, fig.align='center', out.width="50%"}
-knitr::include_graphics("images/maize_version.png")
-knitr::include_graphics("images/maize_git.png")
-```
-
--   Paste the link you just copied into the Repository URL box. Leave the Project directory name blank (or keep the auto-filled name). Use the **Browse** button to find your **assignments** folder, then click **Create Project**
-
-```{r echo=FALSE, fig.align='center', out.width="70%"}
-knitr::include_graphics("images/maize_clone.png")
-```
+**How do I know I did it right?** You will see the name of the project you are working within at the top left corner of RStudio.
 
 ### Working on your assignment
 
-An RStudio project should now open, which will allow you to start working on your homework assignment. You should see the project assignment name in the top left side of RStudio. You will probably see a blank console screen when you open a new project. Look in the **Files** tab for your homework .Rmd file. Click on whatever file you want to edit (probably the .Rmd file) and edit away. Make sure that your current assignment's project is the one open and showing in the upper right project name. To **open** a project, click on the `.Rproj` file or use the **Open Project...** option available in the upper right project link.
+An RStudio project should now open, which will allow you to start working on your homework assignment. As mentioned, you should see the project assignment name in the top left side of RStudio. You will probably see a blank console screen when you open a new project. Look in the **Files** tab for your homework .Rmd file. Click on whatever file you want to edit (probably the .Rmd file) and edit away. Make sure that your current assignment's project is the one open and showing in the upper right project name. To **open** a project, click on the `.Rproj` file or use the **Open Project...** option available in the upper right project link.
 
 #### Commits
 
@@ -58,6 +45,8 @@ At some point you'll want to get the updated version of the assignment back onto
 
 To "turn in" an assignment, all you need to do is push all your relevant files to Github by the deadline, and then link your submission on Gradescope.
 
+**You need to push changes to submit your assignment. Commits are not enough for us to see any changes you made, so your assignment will look like it's not done if all you do is commit!**
+
 ------------------------------------------------------------------------
 
 ## Group work
@@ -75,6 +64,36 @@ For group homework, I suggest that only the *recorder* edit the group-homework-x
 When you are working together on a Github project, you should commit and push your modifications frequently. You will also need to frequently **pull** updates from Github down to your local version of RStudio. These updates are changes that your teammates have made since your last pull. To pull in changes, click the "Pull origin" button in GitHub Desktop.
 
 If you get an error about conflict after pulling or pushing, don't freak out! This can happen if you edit a file (usually an .Rmd or .R file) in a location that was also changed by a teammate. When this happens you should attempt to fix the **merge conflict**. Take a look at [this resource site](http://r-pkgs.had.co.nz/git.html#git-pull) and try to fix the merge conflict in Rstudio. If that doesn't work contact me! Seriously, don't be afraid. I do this a lot myself and it can be frustrating, but we will get through it!
+
+## Other Information
+
+What if, in this class, another class, or in the wild that is non-Carleton life, you want to make a repo and associated R project for yourself to work with? That's a useful skill!
+
+
+1. In GitHub, navigate to your repositories (click your picture/avatar in the upper right corner and click Repositories). Then click the green New button.
+2. Give your repository a name. You can also give it a description, set it to Public or Private, and add a README, gitignore, license, etc. Don't stress those decisions too much for now.
+3. Once you've created the repo in GitHub, copy the url for the repo. Then, open up RStudio and create a project as follows:
+
+-   Click the **Project** button in the upper right corner of your RStudio window and select **New Project...**
+
+```{r echo=FALSE, fig.align='center'}
+knitr::include_graphics("images/maize_project.png")
+```
+
+-   Select **Version Control** and then **New Project**
+
+```{r echo=FALSE, fig.align='center', out.width="50%"}
+knitr::include_graphics("images/maize_version.png")
+knitr::include_graphics("images/maize_git.png")
+```
+
+-   Paste the link you just copied into the Repository URL box. Leave the Project directory name blank (or keep the auto-filled name). Use the **Browse** button to find your **assignments** folder (or wherever you'd like the repo saved on your computer), then click **Create Project**
+
+```{r echo=FALSE, fig.align='center', out.width="70%"}
+knitr::include_graphics("images/maize_clone.png")
+```
+
+You've now made a repo from scratch! Do your R work within the repo by opening the R project as you usually would.
 
 ------------------------------------------------------------------------
 

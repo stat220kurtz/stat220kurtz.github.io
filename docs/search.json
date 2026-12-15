@@ -26,9 +26,8 @@
     "href": "index.html",
     "title": "Stat 220: Intro to Data Science",
     "section": "",
-    "text": "This page contains an outline of the topics, content, and assignments for the term. Note that this schedule will be updated as the term progresses and the timeline of topics and assignments might be updated. Any major changes to due dates will be announced in class and indicated in bold here.\n\n\n\n\n\n\n\n\nWEEK\nDOW\nDATE\nPREPARE\nTOPIC\nMATERIALS\nDUE\n\n\n\n\n1\nM\nMon, Mar 30\n📝complete welcome survey\nWelcome + data, R review\nslides01\n\n\n\n\n1\nW\nWed, Apr 1\n📚 R basics  📚 R4DS 28.1-28.5  📺 git and GitHub for poets  📝 Read syllabus\nGithub + reproducible reports\nslides02  02-example-unvotes  UN report to replicate\n\n\n\n\n1\nF\nFri, Apr 3\n📝 10 minute activity on markdown  📚 R4DS Ch1  📺 intro to ggplot\nggplot\nslides03  03-ggplot-intro  Survivor data\nHW 1\n\n\n2\nM\nMon, Apr 6\n📚 DataViz 17-21 \nTheming + Design\nslides04  TB Data\n\n\n\n\n2\nW\nWed, Apr 8\n📚 DataViz 15 \nMaps/spatial data\nslides05  05-maps  ACS Data\nHW 2\n\n\n2\nF\nFri, Apr 10\n📺 first 15 minutes of Accessible Data Science Beyond Visual Models  📚 Skim Writing Alt Text to Communicate the Meaning in Data Visualizations\nAccesibility for data viz\nslides06\n\n\n\n\n3\nM\nMon, Apr 13\n📚 R4DS 3.1-3.4 \nVerbs\nslides07  07-verbs\n\n\n\n\n3\nW\nWed, Apr 15\n📚 R4DS 3.5  📚 R4DS 5.1-5.4 \nGroups and summarizing Tidy data\nslides08  08-dplyr2\nHW 3\n\n\n3\nF\nFri, Apr 17\n📚 R4DS 4 \nCode style\nslides09\n\n\n\n\n4\nM\nMon, Apr 20\n📚 R4DS 19.1-19.3\nCombining datasets\nslides10  10-combining\n\n\n\n\n4\nW\nWed, Apr 22\n📚 R4DS 7.1-7.4  📚 R4DS 17.1-17.3 \nImport data and dates/times\nslides11  11-import\nHW 4\n\n\n4\nF\nFri, Apr 24\nNO CLASS - FEEL FREE TO TAKE A BREAK, CATCH UP, OR LEARN TO BUILD A WEBSITE\nOPTIONAL: building a website using GitHub Pages  Note: in YouTube tutorial, she clones repo slightly differently than we do. You can use usual procedure.\nGetting started with GitHub Pages  YouTube Tutorial with Quarto and GitHub Pages\n\n\n\n\n5\nM\nMon, Apr 27\n📚 R4DS 16 \nWorking with factors\nslides12  12-factors\nPortfolio 1\n\n\n5\nW\nWed, Apr 29\n📚 R4DS 14  📚 R4DS 15.1-15.5\nWorking with strings and Regex\nslides13  13-strings-regex\n\n\n\n\n5\nF\nFri, May 1\n📚 MDSR 19.2  🌎 Google ngram viewer\nIntro to Text Analysis\nslides14  14-text-case-study\nHW 5\n\n\n6\nM\nMon, May 4\n\n\n🏝️ Midterm Break; no class\n\n\n\n\n\n\n6\nW\nWed, May 6\n📚 The Trouble with Sentiment Analysis\nText Analysis\nslides15  15-sentiment\n\n\n\n\n6\nF\nFri, May 8\n📚 R4DS 25\nFunctions\nslides16  16-functions\nPortfolio 2\n\n\n7\nM\nMon, May 11\n\n\n\n\n\n\n\n\n\n\n7\nW\nWed, May 13\n📚 MDSR 7.1-7.3\nIteration\nslides17  17-iteration\nHW6\n\n\n7\nF\nFri, May 15\n\n\nIteration II\nslides18  18-iteration-2\n\n\n\n\n8\nM\nMon, May 18\n\n\nAPIs\nslides19  19-apis\nHW7\n\n\n8\nW\nWed, May 20\n📚 R4DS 24.2;24.5  📝 install and test selectorGadget\nScraping I\nslides20  20-scraping\nFinal Project Idea Form\n\n\n8\nF\nFri, May 22\n\n\nWork session\n\n\nFinal Project Ranking Form\n\n\n9\nM\nMon, May 25\n🌎 Explore htmlWidgets gallery + source code  🌎 Explore NZ Earthquakes and source code\nIntro to Interactivity\nslides22  22-interactivity  22-dashboard-example\nHW8  Portfolio 3\n\n\n9\nW\nWed, May 27\nPick one:  📺 Shiny basics playlist  📚Ch 1-2 of Mastering Shiny\nShiny 1\nslides23\n\n\n\n\n9\nF\nFri, May 29\nPick one:  📺 Reactivity in shiny playlist  📚Ch 3 of Mastering Shiny\nShiny 2\nslides24\n\n\n\n\n10\nM\nMon, Jun 1\nYour demo (if presenting today)  Come ready to listen/ask questions (if not presenting today)\nProject Demos Groups presenting: abortion, colleges, pacs, partisanship\ntbd\nPortfolio 4\n\n\n10\nW\nWed, Jun 3\nYour demo (if presenting today)  Come ready to listen/ask questions (if not presenting today)\nProject Demos Groups presenting: birds, lassa virus, plants, political geography\ntbd\nHW9\n\n\n11\nM\nMon, Jun 8\n\n\nFinal Project Due @ end of finals period (9:30 pm)\ntbd\nFinal Project",
+    "text": "This page contains an outline of the topics, content, and assignments for the term. Note that this schedule will be updated as the term progresses and the timeline of topics and assignments might be updated. Any major changes to due dates will be announced in class and indicated in bold here.\n\n\n\n\n\n\nWEEK\nDOW\nDATE\nPREPARE\nTOPIC\nMATERIALS\nDUE\n\n\n\n1\nM\nMon, Jan 4\n📝complete welcome survey\n\nWelcome + data, R review\ntbd\n\n\n\n1\nW\nWed, Jan 6\n📚 R basics  📚 R4DS 28.1-28.5  📺 git and GitHub for poets  📺 Git, GitHub, & GitHub Desktop for beginners (in particular the first twelve minutes)  📝 Read syllabus\nGithub + reproducible reports\ntbd\n\n\n\n1\nF\nSat, Jan 9\n📝 10 minute activity on markdown  📚 R4DS Ch1  📺 intro to ggplot\n\nggplot\ntbd\nHW 1\n\n\n2\nM\nMon, Jan 11\n📚 DataViz 17-21 \n\nTheming + Design\ntbd\n\n\n\n2\nW\nWed, Jan 13\n📚 DataViz 15 \n\nSpatial data\ntbd\nHW 2\n\n\n2\nF\nSat, Jan 16\n📺 first 15 minutes of Accessible Data Science Beyond Visual Models  📚 Skim Writing Alt Text to Communicate the Meaning in Data Visualizations\n\nAccesibility for data viz\ntbd\n\n\n\n3\nM\nMon, Jan 18\n📚 R4DS 3.1-3.4 \n\nVerbs\ntbd\n\n\n\n3\nW\nWed, Jan 20\n📚 R4DS 3.5  📚 R4DS 5.1-5.4 \n\nGroups and summarizing Tidy data\ntbd\nHW 3\n\n\n3\nF\nSat, Jan 23\n📚 R4DS 4 \n\nCode style\ntbd\n\n\n\n4\nM\nMon, Jan 25\n📚 R4DS 19.1-19.3\n\nCombining datasets\ntbd\nPortfolio 1\n\n\n4\nW\nWed, Jan 27\n📚 R4DS 7.1-7.4  📚 R4DS 17.1-17.3 \n\nImport data and dates/times\ntbd\nHW 4\n\n\n4\nF\nSat, Jan 30\n📚 R4DS 16 \n\nWorking with factors\ntbd\n\n\n\n5\nM\nMon, Feb 1\n📚 R4DS 14  📚 R4DS 15.1-15.5\n\nText - Strings and Regex\ntbd\n\n\n\n5\nW\nWed, Feb 3\n📚 MDSR 19.2  🌎 Google ngram viewer\n\nText Analysis I\ntbd\nHW 5\n\n\n5\nF\nSat, Feb 6\n📚 The Trouble with Sentiment Analysis\n\nText Analysis II\ntbd\nPortfolio 2\n\n\n6\nM\nMon, Feb 8\n\n🏝️ Midterm Break; no class\ntbd\n\n\n\n6\nW\nWed, Feb 10\n📚 R4DS 25\n\nFunctions\ntbd\n\n\n\n6\nF\nSat, Feb 13\n📚 MDSR 7.1-7.3\n\nIteration\ntbd\nHW6\n\n\n7\nM\nMon, Feb 15\n\nIteration II\ntbd\nPortfolio 3\n\n\n7\nW\nWed, Feb 17\n\nScraping I\ntbd\nHW7\n\n\n7\nF\nSat, Feb 20\n📚 R4DS 24.2;24.5  📝 install and test selectorGadget\n\nScraping II\ntbd\nFinal Project Idea Form\n\n\n8\nM\nMon, Feb 22\n\nAPIs\ntbd\nFinal Project Ranking Form\n\n\n8\nW\nWed, Feb 24\n🌎 Explore htmlWidgets gallery + source code  🌎 Explore NZ Earthquakes and source code\n\nIntro to Interactivity\ntbd\n\nHW8 Portfolio 3\n\n\n\n8\nF\nSat, Feb 27\nPick one:  📺 Shiny basics playlist  📚Ch 1-2 of Mastering Shiny\n\nShiny 1\ntbd\n\n\n\n9\nM\nMon, Mar 1\nPick one:  📺 Reactivity in shiny playlist  📚Ch 3 of Mastering Shiny\n\nShiny 2\ntbd\n\n\n\n9\nW\nWed, Mar 3\n\nShiny 3/SQL\ntbd\n\n\n\n9\nF\nSat, Mar 6\n\nWork Day\ntbd\nPortfolio 4\n\n\n10\nM\nMon, Mar 8\nYour demo (if presenting today)  Come ready to listen/ask questions (if not presenting today)\nProject Demos Groups presenting: abortion, colleges, pacs, partisanship\ntbd\n\n\n\n10\nW\nWed, Mar 10\nYour demo (if presenting today)  Come ready to listen/ask questions (if not presenting today)\nProject Demos Groups presenting: birds, lassa virus, plants, political geography\ntbd\nHW9\n\n\n11\nM\nMon, Mar 15\n\nFinal Project Due @ end of finals period (9:30 pm)\ntbd\nFinal Project",
     "crumbs": [
-      "Course information",
       "Schedule"
     ]
   },
@@ -37,9 +36,8 @@
     "href": "course-syllabus.html",
     "title": "Stat220: Introduction to Data Science",
     "section": "",
-    "text": "Meetings: MWF 4a, MW 12:30 - 1:40, F 1:10-2:10, CMC 102\nProfessor: Emily Kurtz, ekurtz@carleton.edu, CMC 225\nOffice Hours: M 2-3, T 10:30 - 11:30 (by appointment only), W 11:30-12:30, F 12-1, CMC 225\nTexts\nR for Data Science (2nd Ed) by Wickham, Çetinkaya-Rundel, Grolemund\nModern Data Science with R by Baumer, Kaplan, Horton\nFundamentals of Data Visualization by Wilke\nSoftware\nMaize RStudio Server\nR (optional), free\nRStudio (optional), free",
+    "text": "Meetings: MWF 4a, MW 12:30 - 1:40, F 1:10-2:10, CMC 102\nProfessor: Emily Kurtz, ekurtz@carleton.edu, CMC 225\nOffice Hours: M 12:30-1:30, T 10:30 - 11:30 (by appointment only), W 10-11, F 10-11, CMC 225\nTexts\nR for Data Science (2nd Ed) by Wickham, Çetinkaya-Rundel, Grolemund\nModern Data Science with R by Baumer, Kaplan, Horton\nFundamentals of Data Visualization by Wilke\nSoftware\nMaize RStudio Server\nR (optional), free\nRStudio (optional), free",
     "crumbs": [
-      "Course information",
       "Syllabus"
     ]
   },
@@ -50,7 +48,6 @@
     "section": "Meetings",
     "text": "Meetings\nThere will be three course meetings per week (Mondays, Wednesdays, and Fridays). Daily attendance and active participation is expected. Course meetings will combine demonstrations/lecture and in-class group exercises. On most days, I’ll ask you to complete a reading or watch a short video before class.",
     "crumbs": [
-      "Course information",
       "Syllabus"
     ]
   },
@@ -59,9 +56,8 @@
     "href": "course-syllabus.html#assignments",
     "title": "Stat220: Introduction to Data Science",
     "section": "Assignments",
-    "text": "Assignments\nHomework will be distributed via GitHub. You will submit homework assignments via Gradescope. You will use quarto for all assignments and submit all necessary work for each assignment on GitHub.",
+    "text": "Assignments\nHomework will be distributed via GitHub. You will submit pdfs of homework assignments via Gradescope. You will use quarto for all assignments and commit and push all necessary work for each assignment to GitHub.",
     "crumbs": [
-      "Course information",
       "Syllabus"
     ]
   },
@@ -70,9 +66,8 @@
     "href": "course-syllabus.html#portfolio-projects",
     "title": "Stat220: Introduction to Data Science",
     "section": "Portfolio Projects",
-    "text": "Portfolio Projects\nPortfolio project require you to integrate several smaller computational tasks and require clear communication of the proposed solution or findings to a broader audience. You will typically work alone or in pairs.",
+    "text": "Portfolio Projects\nPortfolio projects require you to integrate several smaller computational tasks and require clear communication of the proposed solution or findings to a broader audience. You will typically work alone or in pairs.",
     "crumbs": [
-      "Course information",
       "Syllabus"
     ]
   },
@@ -92,9 +87,8 @@
     "href": "course-syllabus.html#final-project",
     "title": "Stat220: Introduction to Data Science",
     "section": "Final Project",
-    "text": "Final Project\nThe final project is a capstone experience synthesizing everything you’ve learned over the course of the term. This is an opportunity for you to exercise your creativity and create something meaningful. The final project is open-ended and more details will follow. You will work in small groups of about 3.",
+    "text": "Final Project\nThe final project is a capstone experience synthesizing everything you’ve learned over the course of the term. This is an opportunity for you to exercise your creativity and do something meaningful to you. You will work in small groups of about 3.",
     "crumbs": [
-      "Course information",
       "Syllabus"
     ]
   },
@@ -105,7 +99,6 @@
     "section": "Communication",
     "text": "Communication\nAssignments and slides will be shared publicly on our course website. Grades will be posted on Gradescope. Any time-sensitive announcements will be sent via Moodle. It is your responsibility to make sure that your notification settings allow time-sensitive announcements to reach you.",
     "crumbs": [
-      "Course information",
       "Syllabus"
     ]
   },
@@ -114,9 +107,8 @@
     "href": "course-syllabus.html#how-each-assignment-is-graded",
     "title": "Stat220: Introduction to Data Science",
     "section": "How each assignment is graded",
-    "text": "How each assignment is graded\nEach assignment will include a short rubric with the specifications of how I will evaluate your work. In general, these are the “marks” that you can receive on each course component:\n\n\n\n\n\n\n\n\n\nHow it’s evaluated\nHow it’s recorded\n\n\n\n\nHomework Problems\nCompleteness, Correctness, and Effort\nSuccessful or Not Successful\n\n\nPortfolio Projects\nCompleteness, effort, correctness, and communication quality\nExcellent, Successful, or Revision\n\n\nFinal Project\nCompleteness, effort, correctness, and communication quality\nExcellent, Succesful, or Not Successful",
+    "text": "How each assignment is graded\nEach assignment will include a short rubric with the specifications of how I will evaluate your work. In general, these are the “marks” that you can receive on each course component:\n\n\n\n\n\n\n\n\n\nHow it’s evaluated\nHow it’s recorded\n\n\n\n\nHomework Problems\nCompleteness, Correctness, and Effort\nPoints\n\n\nPortfolio Projects\nCompleteness, effort, correctness, and communication quality\nExcellent, Successful, or Revision\n\n\nFinal Project\nCompleteness, effort, correctness, and communication quality\nExcellent, Successful, or Not Successful",
     "crumbs": [
-      "Course information",
       "Syllabus"
     ]
   },
@@ -125,9 +117,8 @@
     "href": "course-syllabus.html#earning-a-course-grade",
     "title": "Stat220: Introduction to Data Science",
     "section": "Earning a course grade",
-    "text": "Earning a course grade\nYour course grade is assigned using the table below. Each row indicates the minimum percentage of “Successful” results needed to satisfy the requirement of that grade. To earn a grade, complete all requirements listed in the row for that grade.\n\n\n\n\n\n\n\n\n\n\nHomework Problems\nPortfolio Projects (4 total)\nFinal Project\n\n\n\n\nA\n85%\n2 Excellent, 2 Successful\nExcellent\n\n\nB\n75%\n4 Successful\nSuccessful\n\n\nC\n65%\n3 Successful\nSuccessful\n\n\nD\n50%\n2 Successful\nSuccessful",
+    "text": "Earning a course grade\nYour course grade is assigned using the table below. Each row indicates the minimum percentage of “Successful” results needed to satisfy the requirement of that grade. To earn a grade, complete all requirements listed in the row for that grade.\n\n\n\n\n\n\n\n\n\n\nHomework Problems\nPortfolio Projects (4 total)\nFinal Project\n\n\n\n\nA\n87%\n2 Excellent, 2 Successful\nExcellent\n\n\nB\n77%\n1 Excellent, 3 Successful\nSuccessful\n\n\nC\n65%\n3 Successful\nSuccessful\n\n\nD\n50%\n2 Successful\nSuccessful",
     "crumbs": [
-      "Course information",
       "Syllabus"
     ]
   },
@@ -138,7 +129,6 @@
     "section": "Plus/minus grades",
     "text": "Plus/minus grades\n“Plus” and “minus” grades will be given if you complete all the requirements for a base letter grade and make sufficient progress toward the next grade. Below is an overview:\n\nIf “B” base grade:\n\nand A in one bin: “B+”\nand A in two bins: “A-”\n\nIf “C” base grade:\n\nand at least B in one bin: “C+”\nand at least B in two bins: “B-”\n\nIf “D” base grade:\n\nand at least C in one bins: “D+”\nand at least C in two bins: “C-”\n\nIf “F” base grade:\n\nand at least D in two bins: “D-”\n\n\nExample: Mira finishes the course with 91% of homework problems successfully completed, 3/4 portfolio projects marked “excellent”, and a “Successful” final project. Mira satisfies everything in the “B” row, and meets the “A” threshold for two bins (homework and portfolio projects). Mira earns an A-.",
     "crumbs": [
-      "Course information",
       "Syllabus"
     ]
   },
@@ -147,9 +137,8 @@
     "href": "course-syllabus.html#attendance-and-participation-policy",
     "title": "Stat220: Introduction to Data Science",
     "section": "Attendance and participation policy",
-    "text": "Attendance and participation policy\nI expect daily attendance and participation. Missing &gt;5 class meetings or ongoing, consistent issues with being on-task will result in a 1/3 grade deduction.",
+    "text": "Attendance and participation policy\nI expect daily attendance and participation. Missing &gt;5 class meetings or ongoing, consistent issues with being on-task will result in a 1/3 grade deduction.\nThere are two classes that you must make every attempt to attend. These are the last two classes of the term, when groups will be presenting their projects. If you know you must miss these classes due to schedule conflicts (e.g. tournaments, trips due to study abroad or immigration, etc.), you must let me know early in the term. If you must miss these classes due to illness or another emergency, you need to make every effort to let me know before the class. These presentations are a part of your final project grade (both days - you earn points for presenting with your group and by giving other groups feedback). If you miss one of these days and let me know ahead of time, I may be able to make alternate plans for you to earn those points, but I cannot retroactively do so and I do not guarantee that will allow for an alternate assignment to earn back those points.",
     "crumbs": [
-      "Course information",
       "Syllabus"
     ]
   },
@@ -158,9 +147,8 @@
     "href": "course-syllabus.html#important-points-about-this-grading-system",
     "title": "Stat220: Introduction to Data Science",
     "section": "Important points about this grading system",
-    "text": "Important points about this grading system\n\nDifferent categories of coursework do not “average together”: you can’t make up for less-than-great work on portfolio projects by doing very well on quizzes, for instance. Each course grade requires consistent quality across all bins to earn the grade\nYou do not have to do everything. If you want an “A” in the class, for example, you don’t have to do every portfolio assignment perfectly, just do at least two very well and two pretty well.",
+    "text": "Important points about this grading system\n\nDifferent categories of coursework do not “average together”: you can’t make up for less-than-great work on portfolio projects by doing very well on the final project, for instance. Each course grade requires consistent quality across all bins to earn the grade\nYou do not have to do everything. If you want an “A” in the class, for example, you don’t have to do every portfolio assignment perfectly, just do at least two very well and two pretty well.",
     "crumbs": [
-      "Course information",
       "Syllabus"
     ]
   },
@@ -180,9 +168,8 @@
     "href": "course-syllabus.html#tokens",
     "title": "Stat220: Introduction to Data Science",
     "section": "Tokens",
-    "text": "Tokens\nYou will each get 3 tokens for the term. If using a token for an extension, you must submit the token request form before the assignment/project/check-in is due. If using a token for a portfolio project revision, you must submit the form within a week of receiving your grade on the project. You will receive a confirmation email of your token request submission as a receipt that one token has been spent.\n\nTurning in a token provides either (a) a 48-hour extension on a homework assignment, portfolio project, or final project milestone check-in, or (b) a revision on a portfolio project\nTokens cannot be used for the final project due-date\nYou can only revise a portfolio project; you cannot revise homeworks, the final project, or final project milestone check-ins.\nYou can revise the same portfolio project multiple times, if needed, but you must spend a token each time.\nA portfolio project must be completed with a good-faith effort to be eligible for revision. If I deem a submission to be “not assessable” due to a lack of effort, then it cannot be revised\nAll revisions must be submitted by 5:00pm on the last day of class",
+    "text": "Tokens\nYou will each get 3 tokens for the term. If using a token for an extension, you must submit the token request form before the assignment/project/check-in is due. If using a token for a portfolio project revision, you must submit the form within a week of receiving your grade on the project. You will receive a confirmation email of your token request submission as a receipt that one token has been spent. Do not wait for a personal response for me. So long as you have submitted the request within the time frame outlined above, you are good to go with the extension or revision plan.\n\nTurning in a token provides either (a) a 48-hour extension on a homework assignment, portfolio project, or final project milestone check-in, or (b) a revision on a portfolio project\nTokens cannot be used for the final project due-date\nYou can only revise a portfolio project; you cannot revise homeworks, the final project, or final project milestone check-ins.\nYou can revise the same portfolio project multiple times, if needed, but you must spend a token each time.\nA portfolio project must be completed with a good-faith effort to be eligible for revision. If I deem a submission to be “not assessable” due to a lack of effort, then it cannot be revised\nAll revisions must be submitted by 5:00pm on the last day of class",
     "crumbs": [
-      "Course information",
       "Syllabus"
     ]
   },
@@ -215,7 +202,6 @@
     "section": "",
     "text": "RStudio Server\n🔗 Carleton’s Maize Server\n\n\nCourse GitHub organization\n🔗 GitHub\n\n\nSpend a Token\n🔗 Spend a token\n\n\nTextbooks\n🔗 Modern Data Science with R (MDS)\n🔗 R for Data Science (R4DS)\n🔗 Fundamentals of Data Visualization\n\n\nPackage documentation\n🔗 ggplot2: ggplot2.tidyverse.org\n🔗 dplyr: dplyr.tidyverse.org\n🔗 tidyr: tidyr.tidyverse.org\n🔗 forcats: forcats.tidyverse.org\n🔗 stringr: stringr.tidyverse.org\n🔗 lubridate: lubridate.tidyverse.org\n🔗 readr: readr.tidyverse.org",
     "crumbs": [
-      "Course information",
       "Useful links"
     ]
   },
@@ -1302,7 +1288,7 @@
     "href": "computing/computing-access.html",
     "title": "R, RStudio, and GitHub Desktop",
     "section": "",
-    "text": "I expect you to use RStudio to run R in this course. If you have taken STAT 120 or another STAT course, you have likely encountered and perhaps even used the Maize server. For STAT 220, I highly encourage you to not use the Maize server and instead download your own version of R and RStudio. There are many reasons why your own version will be preferable for this class, but to list a few:\n\nthe computational needs for this class may at times (especially later in the term) collectively exceed what the Maize server can handle\npart of this course will involve using Git and GitHub, and for beginners (and even more advanced users!) I believe using a Git client is easier\nyou don’t have to have internet access or be on campus/VPN into campus to access RStudio\n\nThat said, if you do not have a personal computer or if yours is particularly old and slow (I’ve done plenty of R coding on $250, 5+ year old laptops, so this likely will not impact you), then the Maize server is a great option. If you think your computer will not be up to the task for this class, skip to the Maize section of this page and follow those instructions.\n\nYou must download both R and RStudio. To do so, visit the sites below. Use the default download and install options for each, and make sure you are selecting the appropriate download for your operating system (Windows or MacOS).\n\nDownload the latest version of R for your operating system from https://cran.r-project.org/\nDownload the free RStudio desktop version from https://posit.co/download/rstudio-desktop/\n\nIf you have R and RStudio on your computer already, make sure that you have recently updated both.\nTo check your version of R, run the command getRversion() and compare your version to the newest version posted on https://cran.r-project.org/.\nIn RStudio, check for updates with the menu option Help &gt; Check for updates.\nIf you need to update either R or RStudio, then simply download a fresh version following the download links at the beginning of this section.",
+    "text": "I expect you to use RStudio to run R in this course. If you have taken STAT 120 or another STAT course, you have likely encountered and used the Maize server. For STAT 220, I highly encourage you to not use the Maize server and instead download your own version of R and RStudio. There are many reasons why your own version will be preferable for this class, but to list a few:\n\nthe computational needs for this class may at times (especially later in the term) collectively exceed what the Maize server can handle\npart of this course will involve using Git and GitHub, and for beginners (and even more advanced users!) I believe using a Git client is easier\nyou don’t have to have internet access or be on campus/VPN into campus to access RStudio\nif you use R post-Carleton, you won’t be working on Maize\n\nThat said, if you do not have a personal computer or if yours is particularly old and slow (I’ve done plenty of R coding on $250, 5+ year old laptops, so this likely will not impact you), then the Maize server is a great option. If you think your computer will not be up to the task for this class, skip to the Maize section of this page and follow those instructions.\n\nYou must download both R and RStudio. To do so, visit the sites below. Use the default download and install options for each, and make sure you are selecting the appropriate download for your operating system (Windows or MacOS).\n\nDownload the latest version of R for your operating system from https://cran.r-project.org/\nDownload the free RStudio desktop version from https://posit.co/download/rstudio-desktop/\n\nIf you have R and RStudio on your computer already, make sure that you have recently updated both.\nTo check your version of R, run the command getRversion() and compare your version to the newest version posted on https://cran.r-project.org/.\nIn RStudio, check for updates with the menu option Help &gt; Check for updates.\nIf you need to update either R or RStudio, then simply download a fresh version following the download links at the beginning of this section.",
     "crumbs": [
       "Computing",
       "Access"
@@ -1313,7 +1299,7 @@
     "href": "computing/computing-access.html#rrstudio",
     "title": "R, RStudio, and GitHub Desktop",
     "section": "",
-    "text": "I expect you to use RStudio to run R in this course. If you have taken STAT 120 or another STAT course, you have likely encountered and perhaps even used the Maize server. For STAT 220, I highly encourage you to not use the Maize server and instead download your own version of R and RStudio. There are many reasons why your own version will be preferable for this class, but to list a few:\n\nthe computational needs for this class may at times (especially later in the term) collectively exceed what the Maize server can handle\npart of this course will involve using Git and GitHub, and for beginners (and even more advanced users!) I believe using a Git client is easier\nyou don’t have to have internet access or be on campus/VPN into campus to access RStudio\n\nThat said, if you do not have a personal computer or if yours is particularly old and slow (I’ve done plenty of R coding on $250, 5+ year old laptops, so this likely will not impact you), then the Maize server is a great option. If you think your computer will not be up to the task for this class, skip to the Maize section of this page and follow those instructions.\n\nYou must download both R and RStudio. To do so, visit the sites below. Use the default download and install options for each, and make sure you are selecting the appropriate download for your operating system (Windows or MacOS).\n\nDownload the latest version of R for your operating system from https://cran.r-project.org/\nDownload the free RStudio desktop version from https://posit.co/download/rstudio-desktop/\n\nIf you have R and RStudio on your computer already, make sure that you have recently updated both.\nTo check your version of R, run the command getRversion() and compare your version to the newest version posted on https://cran.r-project.org/.\nIn RStudio, check for updates with the menu option Help &gt; Check for updates.\nIf you need to update either R or RStudio, then simply download a fresh version following the download links at the beginning of this section.",
+    "text": "I expect you to use RStudio to run R in this course. If you have taken STAT 120 or another STAT course, you have likely encountered and used the Maize server. For STAT 220, I highly encourage you to not use the Maize server and instead download your own version of R and RStudio. There are many reasons why your own version will be preferable for this class, but to list a few:\n\nthe computational needs for this class may at times (especially later in the term) collectively exceed what the Maize server can handle\npart of this course will involve using Git and GitHub, and for beginners (and even more advanced users!) I believe using a Git client is easier\nyou don’t have to have internet access or be on campus/VPN into campus to access RStudio\nif you use R post-Carleton, you won’t be working on Maize\n\nThat said, if you do not have a personal computer or if yours is particularly old and slow (I’ve done plenty of R coding on $250, 5+ year old laptops, so this likely will not impact you), then the Maize server is a great option. If you think your computer will not be up to the task for this class, skip to the Maize section of this page and follow those instructions.\n\nYou must download both R and RStudio. To do so, visit the sites below. Use the default download and install options for each, and make sure you are selecting the appropriate download for your operating system (Windows or MacOS).\n\nDownload the latest version of R for your operating system from https://cran.r-project.org/\nDownload the free RStudio desktop version from https://posit.co/download/rstudio-desktop/\n\nIf you have R and RStudio on your computer already, make sure that you have recently updated both.\nTo check your version of R, run the command getRversion() and compare your version to the newest version posted on https://cran.r-project.org/.\nIn RStudio, check for updates with the menu option Help &gt; Check for updates.\nIf you need to update either R or RStudio, then simply download a fresh version following the download links at the beginning of this section.",
     "crumbs": [
       "Computing",
       "Access"
@@ -1368,7 +1354,7 @@
     "href": "computing/computing-access.html#other-tangentially-related-information",
     "title": "R, RStudio, and GitHub Desktop",
     "section": "Other Tangentially Related Information",
-    "text": "Other Tangentially Related Information\nLaTeX outside RStudio\nIf you’d like a stand alone LaTeX package, you could install the basic installations of either:\n\nMacTeX for Mac (3.2GB!)\nMiKTeX for Windows (190MB)\nYou could also write documents in LaTeX using Overleaf.\n\nYou may be interested in your own LaTeX if you are taking math classes or other classes where you’d like to incorporate a lot of mathematical symbols/equations into your writing. But you can actually do all of that in RStudio as well (albeit with slightly less/less obvious control over the layout and such).\nCommand Line Git\nFor this class, I do not recommend using Git at the command line (in fact, while I used to use Git this way, these days I myself even use GitHub Desktop), but there are some more advanced workflows that are easier to do using command line Git. These will not be relevant to the class, but if you are interested (now or way in the future), here is more information.\nInstalling Git\nDirections for both Windows & Mac here at http://happygitwithr.com/install-git.html.\n\nWindows users should follow Option 1 in 6.2.\nMac users can follow Option 1 in 6.3 if comfortable, otherwise follow Option 2\nLinux users can follow 6.4.\n\nAcknowledgements\nThis page borrows heavily from an installation guide written by Adam Loy and is based on the guide from stat545.com. It is licensed under the CC BY-NC 3.0 Creative Commons License.",
+    "text": "Other Tangentially Related Information\nLaTeX outside RStudio\nIf you’d like a stand alone LaTeX package, you could install the basic installations of either:\n\nMacTeX for Mac (3.2GB!)\nMiKTeX for Windows (190MB)\nYou could also write documents in LaTeX using Overleaf.\n\nYou may be interested in your own LaTeX if you are taking math classes or other classes where you’d like to incorporate a lot of mathematical symbols/equations into your writing. But you can actually do all of that in RStudio as well (albeit with slightly less/less obvious control over the layout and such).\nCommand Line Git\nFor this class, I do not recommend using Git at the command line (in fact, while I used to use Git this way, these days I myself even use GitHub Desktop), but there are some more advanced workflows that are easier to do using command line Git. These will not be relevant to the class, but if you are interested (now or way in the future), here is more information.\nInstalling Git\nDirections for both Windows & Mac here at http://happygitwithr.com/install-git.html.\n\nWindows users should follow Option 1 in 6.2.\nMac users can follow Option 1 in 6.3 if comfortable, otherwise follow Option 2\nLinux users can follow 6.4.",
     "crumbs": [
       "Computing",
       "Access"
@@ -6129,5 +6115,359 @@
     "title": "Shiny Design -  Layouts and Themes",
     "section": "How?",
     "text": "How?\n\nAdd theme = bslib::bs_theme() to your ui() function, and bslib::bs_themer() to your server function to try out different options interactively\nMinimize (don’t close!) app and notice code updating in console - bs_theme_update(). Copy code!\nWhen happy,\n\n\nlibrary(bslib)\nmy_theme &lt;- bs_theme(PASTE ALL ARGUMENTS FROM CODE COPIED)\n\nui &lt;- fluidPage(\n  theme = my_theme,\n  ...\n)"
+  },
+  {
+    "objectID": "slides/test.html",
+    "href": "slides/test.html",
+    "title": "Untitled",
+    "section": "",
+    "text": "Quarto enables you to weave together content and executable code into a finished presentation. To learn more about Quarto presentations see https://quarto.org/docs/presentations/."
+  },
+  {
+    "objectID": "slides/test.html#quarto",
+    "href": "slides/test.html#quarto",
+    "title": "Untitled",
+    "section": "",
+    "text": "Quarto enables you to weave together content and executable code into a finished presentation. To learn more about Quarto presentations see https://quarto.org/docs/presentations/."
+  },
+  {
+    "objectID": "slides/test.html#bullets",
+    "href": "slides/test.html#bullets",
+    "title": "Untitled",
+    "section": "Bullets",
+    "text": "Bullets\nWhen you click the Render button a document will be generated that includes:\n\nContent authored with markdown\nOutput from executable code"
+  },
+  {
+    "objectID": "slides/test.html#code",
+    "href": "slides/test.html#code",
+    "title": "Untitled",
+    "section": "Code",
+    "text": "Code\nWhen you click the Render button a presentation will be generated that includes both content and the output of embedded code. You can embed code like this:\n\n1 + 1\n\n[1] 2"
+  },
+  {
+    "objectID": "slides/slides-cheat-sheet.html",
+    "href": "slides/slides-cheat-sheet.html",
+    "title": "Slides Cheat Sheet",
+    "section": "",
+    "text": "First year at Carleton!\nTaught at Swarthmore for 5 years before moving here this fall\nPhD in Statistics & Data Science from Carnegie Mellon University\nGrew up in Minnesota, went to St Ben’s as an undergrad\n\n\n\n\n\n\n. . .\n\n\n\n\n\n\nprogramming with data\nstatistical modeling\ndomain knowledge\ncommunication\n\n\n\n\n\n\n\nImage by Adam Loy  adapted from work of Joe Blitzstein, Hanspeter Pfister, and Hadley Wickham\n\n\n\nWith your neighbor(s):\nChoose two countries to compare to the U.S. voting record in the U.N. over the years.\nWhat did you learn?\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCollaboration Allowed\n\n\n\nHomework Problems\nYou are allowed and encouraged to collaborate on homework. You may also use outside resources, but your submitted work must be your own and reflect your own understanding .\n\n\nLab Quiz Problems\n\nNo collaboration is allowed at all . You may use your own notes for resubmissions, but should not use outside resources.\n\n\nPortfolio Projects\nYou are expected to collaborate with your group, but cannot rely on external sources other than to help motivate the questions or provide other background information. Getting answers on significant parts of solutions from outside resources is not allowed.\n\n\nFinal Project\nYou are expected to collaborate with your group, but cannot rely on external sources other than to help motivate the questions or provide other background information. Any outside resources should be properly cited.\n\n\n\n\nTreat generative AI, such as ChatGPT or Gemini, the same as other online resources.\n\nGuiding principles:\n\n(1) Cognitive dimension: Working with AI should not reduce your ability to think clearly. AI should facilitate—rather than hinder—learning.\n(2) Ethical dimension: Students using AI should be transparent about their use and make sure it aligns with academic integrity.\n\n\n❌ AI tools for writing code: You may not use generative AI to take a “first pass” at a coding task. Do not type coursework prompts directly into AI tools.\n✅ AI tools for debugging code: You may make use of the technology to get help with error messages or trying to fix issues\n❌ AI tools for narrative: Unless instructed otherwise, you may not use generative AI to write narrative on assignments. In general, you may use generative AI as a resource as you complete assignments but not to answer the exercises for you.\n\n\n\nAdapted from Mine Çetinkaya-Rundel\n\n\nhttps://github.com/stat220-w25\n\n\nFill out the Welcome Survey for collection of your account names, later this week you will be invited to the course organization.\n\n\n\nin case you don’t yet have a GitHub account…"
+  },
+  {
+    "objectID": "slides/slides-cheat-sheet.html#columns",
+    "href": "slides/slides-cheat-sheet.html#columns",
+    "title": "Slides Cheat Sheet",
+    "section": "",
+    "text": "First year at Carleton!\nTaught at Swarthmore for 5 years before moving here this fall\nPhD in Statistics & Data Science from Carnegie Mellon University\nGrew up in Minnesota, went to St Ben’s as an undergrad"
+  },
+  {
+    "objectID": "slides/slides-cheat-sheet.html#only-graph-from-code",
+    "href": "slides/slides-cheat-sheet.html#only-graph-from-code",
+    "title": "Slides Cheat Sheet",
+    "section": "",
+    "text": ". . ."
+  },
+  {
+    "objectID": "slides/slides-cheat-sheet.html#background-image-half",
+    "href": "slides/slides-cheat-sheet.html#background-image-half",
+    "title": "Slides Cheat Sheet",
+    "section": "",
+    "text": "programming with data\nstatistical modeling\ndomain knowledge\ncommunication"
+  },
+  {
+    "objectID": "slides/slides-cheat-sheet.html#full-size-image",
+    "href": "slides/slides-cheat-sheet.html#full-size-image",
+    "title": "Slides Cheat Sheet",
+    "section": "",
+    "text": "Image by Adam Loy  adapted from work of Joe Blitzstein, Hanspeter Pfister, and Hadley Wickham"
+  },
+  {
+    "objectID": "slides/slides-cheat-sheet.html#countdown",
+    "href": "slides/slides-cheat-sheet.html#countdown",
+    "title": "Slides Cheat Sheet",
+    "section": "",
+    "text": "With your neighbor(s):\nChoose two countries to compare to the U.S. voting record in the U.N. over the years.\nWhat did you learn?"
+  },
+  {
+    "objectID": "slides/slides-cheat-sheet.html#table-column-widths",
+    "href": "slides/slides-cheat-sheet.html#table-column-widths",
+    "title": "Slides Cheat Sheet",
+    "section": "",
+    "text": "Collaboration Allowed\n\n\n\nHomework Problems\nYou are allowed and encouraged to collaborate on homework. You may also use outside resources, but your submitted work must be your own and reflect your own understanding .\n\n\nLab Quiz Problems\n\nNo collaboration is allowed at all . You may use your own notes for resubmissions, but should not use outside resources.\n\n\nPortfolio Projects\nYou are expected to collaborate with your group, but cannot rely on external sources other than to help motivate the questions or provide other background information. Getting answers on significant parts of solutions from outside resources is not allowed.\n\n\nFinal Project\nYou are expected to collaborate with your group, but cannot rely on external sources other than to help motivate the questions or provide other background information. Any outside resources should be properly cited."
+  },
+  {
+    "objectID": "slides/slides-cheat-sheet.html#use-of-generative-artificial-intelligence-ai",
+    "href": "slides/slides-cheat-sheet.html#use-of-generative-artificial-intelligence-ai",
+    "title": "Slides Cheat Sheet",
+    "section": "",
+    "text": "Treat generative AI, such as ChatGPT or Gemini, the same as other online resources.\n\nGuiding principles:\n\n(1) Cognitive dimension: Working with AI should not reduce your ability to think clearly. AI should facilitate—rather than hinder—learning.\n(2) Ethical dimension: Students using AI should be transparent about their use and make sure it aligns with academic integrity.\n\n\n❌ AI tools for writing code: You may not use generative AI to take a “first pass” at a coding task. Do not type coursework prompts directly into AI tools.\n✅ AI tools for debugging code: You may make use of the technology to get help with error messages or trying to fix issues\n❌ AI tools for narrative: Unless instructed otherwise, you may not use generative AI to write narrative on assignments. In general, you may use generative AI as a resource as you complete assignments but not to answer the exercises for you.\n\n\n\nAdapted from Mine Çetinkaya-Rundel"
+  },
+  {
+    "objectID": "slides/slides-cheat-sheet.html#linktask",
+    "href": "slides/slides-cheat-sheet.html#linktask",
+    "title": "Slides Cheat Sheet",
+    "section": "",
+    "text": "https://github.com/stat220-w25\n\n\nFill out the Welcome Survey for collection of your account names, later this week you will be invited to the course organization."
+  },
+  {
+    "objectID": "slides/slides-cheat-sheet.html#handwriting-font",
+    "href": "slides/slides-cheat-sheet.html#handwriting-font",
+    "title": "Slides Cheat Sheet",
+    "section": "",
+    "text": "in case you don’t yet have a GitHub account…"
+  },
+  {
+    "objectID": "rstudio-stat220.html",
+    "href": "rstudio-stat220.html",
+    "title": "Using RStudio in Stat 220",
+    "section": "",
+    "text": "There will be a lot of RStudio content thrown your way this term, most in the form of .qmd (Quarto) files. To stay organized, I strongly suggest you create a stat220 folder that contains the following subfolders:\nTo get started with this organization, follow the steps below.",
+    "crumbs": [
+      "Rstudio in Stat 220"
+    ]
+  },
+  {
+    "objectID": "rstudio-stat220.html#file-organization-using-your-own-rstudio",
+    "href": "rstudio-stat220.html#file-organization-using-your-own-rstudio",
+    "title": "Using RStudio in Stat 220",
+    "section": "File organization: Using your own RStudio",
+    "text": "File organization: Using your own RStudio\nCreate a folder called stat220 somewhere on your computer. Within this folder create an assignments subfolder. Then complete step 5 from below (the Maize section) to create a activities RStudio project folder.",
+    "crumbs": [
+      "Rstudio in Stat 220"
+    ]
+  },
+  {
+    "objectID": "rstudio-stat220.html#file-organization-using-maize",
+    "href": "rstudio-stat220.html#file-organization-using-maize",
+    "title": "Using RStudio in Stat 220",
+    "section": "File organization: Using maize",
+    "text": "File organization: Using maize\nThe server (online) version of RStudio is run from a Unix server. You can navigate this file system using Unix commands, but I assume that most or all of you will just use RStudio to access your files on this server.\n1. In RStudio, click the Files tab in the lower right-hand window. Note: this is not the same as the File menu option.\n\n\n\n\n\n\n\n\n2. Verify that you are in your HOME folder (should simply say Home right under the New Folder button). To navigate to your Home folder (if somehow you are not in it), click the … button (far right side of the Files tab) and enter a ~ (tilde) symbol\n\n\n\n\n\n\n\n\n3. Click the New Folder button and name the folder stat220.\n\n\n\n\n\n\n\n\n4. Click on this newly created (empty) stat220 folder. Within the folder create another New Folder and name it assignments.\n\n\n\n\n\n\n\n\n5. Within the stat220 folder, create an RStudio project called activities with the following steps:\n\n\na. Click the Project button in the upper right corner of your RStudio window and select New Project….\n\n\n\n\n\n\n\n\n\n\n\nb. Select New Directory and then New Project\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nc. Enter activities as the Directory name and use the Browse button to find your stat220 folder. Then click Create Project.\n\n\n\n\n\n\n\n\n\n\n\nd. You should now have a new folder called activities in your stat220 folder and this folder will contain an RStudio project .Rproj. Feel free to add subfolders to this activities folder (e.g. slides, examples, etc).\n\n\n\n\n\n\n\n\n\nWarning: Do not create an RStudio project in the main stat220 folder because it is not good practice to have RStudio projects in subfolders of another project (e.g. a project within a project is not recommended).",
+    "crumbs": [
+      "Rstudio in Stat 220"
+    ]
+  },
+  {
+    "objectID": "rstudio-stat220.html#rstudio-projects",
+    "href": "rstudio-stat220.html#rstudio-projects",
+    "title": "Using RStudio in Stat 220",
+    "section": "RStudio projects",
+    "text": "RStudio projects\nOnce you’ve created a project, your R session should be running within that project folder. You can check which project you are in by checking the project name in the upper left part of your RStudio window.\nRunning R from an RStudio project sets your working directory to the project folder. This allows for easy file path access to all files related to this project.\nTo start a project, click on the .Rproj file or use the Open Project… option shown in step 5 above.",
+    "crumbs": [
+      "Rstudio in Stat 220"
+    ]
+  },
+  {
+    "objectID": "rstudio-stat220.html#best-practices-or-what-not-to-do",
+    "href": "rstudio-stat220.html#best-practices-or-what-not-to-do",
+    "title": "Using RStudio in Stat 220",
+    "section": "Best practices (or what not to do)",
+    "text": "Best practices (or what not to do)\n\nNever save files to a lab computer hard drive (e.g. desktop, downloads, etc). They will be erased when you log off.\nDo not use gmail as a file storage system! Avoid emailing yourself files that you created (and saved) on a lab computer. Eventually you will lose work this way.\nAvoid using online versions of google drive and dropbox. Similar to gmail, downloading, editing a doc, then uploading it back to drive/dropbox is another great way to lose work.\nAvoid this and this.",
+    "crumbs": [
+      "Rstudio in Stat 220"
+    ]
+  },
+  {
+    "objectID": "rstudio-stat220.html#acknowledgments",
+    "href": "rstudio-stat220.html#acknowledgments",
+    "title": "Using RStudio in Stat 220",
+    "section": "Acknowledgments",
+    "text": "Acknowledgments\nThis guide is based on the guide from Katie St. Clair and is licensed under the CC BY-NC 3.0 Creative Commons License.",
+    "crumbs": [
+      "Rstudio in Stat 220"
+    ]
+  },
+  {
+    "objectID": "git-stat220.html",
+    "href": "git-stat220.html",
+    "title": "GitHub Class Guide for STAT 220",
+    "section": "",
+    "text": "This guide covers working with GitHub repos and R projects. We will follow the same general workflow for all homeworks and projects, so you will get good at this process through practice. Your first time through, this piece of advice may not make sense, but after a few times, it will start to. I am putting this advice here because it’s a good thing to check before you start any new assignments:\nA good habit to start with: Make sure to CLOSE OUT OF OLD PROJECTS before you start a new assignment. To do so, go to File &gt; Close Project. If this option is not available to choose, it means you are not currently in a project (and can open a new one that corresponds to the assignment you would like to start working on). This will avoid the issue of working on new homework problems in an old assignment repo.",
+    "crumbs": [
+      "Git/GitHub in Stat 220"
+    ]
+  },
+  {
+    "objectID": "git-stat220.html#individual-assignments",
+    "href": "git-stat220.html#individual-assignments",
+    "title": "GitHub Class Guide for STAT 220",
+    "section": "Individual assignments",
+    "text": "Individual assignments\nIf you followed the suggestions in the Rstudio in Stat 220 page, then you should already have an assignments folder on your computer or maize account.\nEach new assignment/project will be posted as a repository on GitHub and added directly to your account (within the Stat220 organization). This repository will contain assignment details (README, .Rmd). Thus repository will also contain an R project, so that all work done for the assignment in R is contained together.\nYou will be able to see repos you have access to both in GitHub itself and on GitHub Desktop.\nCloning assignment repos and opening R projects\n\nMake sure you are logged into your account on GitHub Desktop. 2 There, go to File &gt; Clone Repository, which will open a small window.\nMake sure the default GitHub.com tab is chosen at the top of the window. Find your homework repo, such as hw01-username (where your username is attached).\nClick on the repo you want to clone, and click the blue Clone button at the bottom. The repo is now accessible on GitHub Desktop!\nOpen up RStudio. Go to File &gt; Open Project and navigate to where your repository lives on your computer. Select the R project file within that repository, which will open up the project within RStudio for you.\n\nHow do I know I did it right? You will see the name of the project you are working within at the top left corner of RStudio.\nWorking on your assignment\nAn RStudio project should now open, which will allow you to start working on your homework assignment. As mentioned, you should see the project assignment name in the top left side of RStudio. You will probably see a blank console screen when you open a new project. Look in the Files tab for your homework .Rmd file. Click on whatever file you want to edit (probably the .Rmd file) and edit away. Make sure that your current assignment’s project is the one open and showing in the upper right project name. To open a project, click on the .Rproj file or use the Open Project… option available in the upper right project link.\nCommits\nAfter you make changes to the homework assignment, commit them. What are commits you ask? Commits are essentially taking a snapshot of your projects. Commits save this snapshot to your local version of Git (located on your hard drive or the maize server). For example, if I make changes to a code so that it prints “Hello world”, and then commit them with an informative message, I can look at the history of my commits and view the code that I wrote at that time. If I made some more changes to the function that resulted in an error, I could go back to the commit where the code was originally working. This prevents you from creating several versions of your homework (homework-v1, homework-v2, …) or from trying to remember what your code originally looked like.\nGitHub Desktop passively tracks the files in your repo that you have changed, along with the changes that were made. When you want to make a commit, open up GitHub Desktop and make sure the repo you are working on in RStudio is selected (the top left of GitHub Desktop will list a “Current repository”). Then, in the bottom left, you will see a blue (currently unclickable) “Commit x files to main” - where x is the number of files that have been changed. If you do not wish to commit changes for all files, you can unselect those which you do not wish to commit on the left hand side. Otherwise, add a summary of the changes you have made in the “Summary (required)” field and, if desired, elaborate in the “Description” box. Once you are done, click the blue button. You have made a commit!\nTwo things about committing.\n\nYou should commit somewhat frequently. At minimum, if you’re doing a homework assignment, you should make a commit each time that you’ve finished a question.\nLeave informative commit messages. “Added stuff” will not help you if you’re looking at your commit history in a year. A message like “Added initial version of hello-world function” will be more useful.\nPushing changes to Github\nAt some point you’ll want to get the updated version of the assignment back onto GitHub, either so that we can help you with your code or so that it can be graded. You will also want to push work frequently when you have a shared GitHub repo for project collaborations (i.e. more than one person is working on a project and code). If you are ready to push, make sure your commits are up to date, and in GitHub Desktop, go to the repo you would like to push. You should see a blue “Push origin” button. Click the button, and your changes have been pushed!\nTo “turn in” an assignment, all you need to do is push all your relevant files to Github by the deadline, and then link your submission on Gradescope.\nYou need to push changes to submit your assignment. Commits are not enough for us to see any changes you made, so your assignment will look like it’s not done if all you do is commit!",
+    "crumbs": [
+      "Git/GitHub in Stat 220"
+    ]
+  },
+  {
+    "objectID": "git-stat220.html#group-work",
+    "href": "git-stat220.html#group-work",
+    "title": "GitHub Class Guide for STAT 220",
+    "section": "Group work",
+    "text": "Group work\nCollaborative Github assignments are pretty similar to individual assignments.\nCreating a group/partner assignment repo and project\nIn GitHub Desktop, find the repo for your group, for example if your group name is “team01” the you might find the mp1-team01 repo. Clone this repo to your computer/maize account using the same steps done for an individual assignment.\nWorking with collaborative repos\nFor group homework, I suggest that only the recorder edit the group-homework-x.Rmd file to avoid merge conflicts! Other group members can create a new Markdown doc to run and save commands. Only the recorder needs to push changes (answers) to the Github repo and all others can then pull these changes (i.e. the final answers) after the HW is submitted.\nWhen you are working together on a Github project, you should commit and push your modifications frequently. You will also need to frequently pull updates from Github down to your local version of RStudio. These updates are changes that your teammates have made since your last pull. To pull in changes, click the “Pull origin” button in GitHub Desktop.\nIf you get an error about conflict after pulling or pushing, don’t freak out! This can happen if you edit a file (usually an .Rmd or .R file) in a location that was also changed by a teammate. When this happens you should attempt to fix the merge conflict. Take a look at this resource site and try to fix the merge conflict in Rstudio. If that doesn’t work contact me! Seriously, don’t be afraid. I do this a lot myself and it can be frustrating, but we will get through it!",
+    "crumbs": [
+      "Git/GitHub in Stat 220"
+    ]
+  },
+  {
+    "objectID": "git-stat220.html#other-information",
+    "href": "git-stat220.html#other-information",
+    "title": "GitHub Class Guide for STAT 220",
+    "section": "Other Information",
+    "text": "Other Information\nWhat if, in this class, another class, or in the wild that is non-Carleton life, you want to make a repo and associated R project for yourself to work with? That’s a useful skill!\n\nIn GitHub, navigate to your repositories (click your picture/avatar in the upper right corner and click Repositories). Then click the green New button.\nGive your repository a name. You can also give it a description, set it to Public or Private, and add a README, gitignore, license, etc. Don’t stress those decisions too much for now.\nOnce you’ve created the repo in GitHub, copy the url for the repo. Then, open up RStudio and create a project as follows:\n\n\nClick the Project button in the upper right corner of your RStudio window and select New Project…\n\n\n\n\n\n\n\n\n\n\n\nSelect Version Control and then New Project\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nPaste the link you just copied into the Repository URL box. Leave the Project directory name blank (or keep the auto-filled name). Use the Browse button to find your assignments folder (or wherever you’d like the repo saved on your computer), then click Create Project\n\n\n\n\n\n\n\n\n\n\nYou’ve now made a repo from scratch! Do your R work within the repo by opening the R project as you usually would.",
+    "crumbs": [
+      "Git/GitHub in Stat 220"
+    ]
+  },
+  {
+    "objectID": "git-stat220.html#additional-resources",
+    "href": "git-stat220.html#additional-resources",
+    "title": "GitHub Class Guide for STAT 220",
+    "section": "Additional resources",
+    "text": "Additional resources\n\nGit, GitHub, & GitHub Desktop for beginners\nRstudio, Git and GitHub\nGitHub Guides\n\n\nAcknowledgements\nMost of this content in this guide was taken from https://github.com/jfiksel/github-classroom-for-students and edited by Adam Loy for our classroom use. and is licensed under the CC BY-NC 3.0 Creative Commons License.",
+    "crumbs": [
+      "Git/GitHub in Stat 220"
+    ]
+  },
+  {
+    "objectID": "computing-access.html",
+    "href": "computing-access.html",
+    "title": "R, RStudio, and GitHub Desktop",
+    "section": "",
+    "text": "I expect you to use RStudio to run R in this course. If you have taken STAT 120 or another STAT course, you have likely encountered and used the Maize server. For STAT 220, I highly encourage you to not use the Maize server and instead download your own version of R and RStudio. There are many reasons why your own version will be preferable for this class, but to list a few:\n\nthe computational needs for this class may at times (especially later in the term) collectively exceed what the Maize server can handle\npart of this course will involve using Git and GitHub, and for beginners (and even more advanced users!) I believe using a Git client is easier\nyou don’t have to have internet access or be on campus/VPN into campus to access RStudio\nif you use R post-Carleton, you won’t be working on Maize\n\nThat said, if you do not have a personal computer or if yours is particularly old and slow (I’ve done plenty of R coding on $250, 5+ year old laptops, so this likely will not impact you), then the Maize server is a great option. If you think your computer will not be up to the task for this class, skip to the Maize section of this page and follow those instructions.\n\nYou must download both R and RStudio. To do so, visit the sites below. Use the default download and install options for each, and make sure you are selecting the appropriate download for your operating system (Windows or MacOS).\n\nDownload the latest version of R for your operating system from https://cran.r-project.org/\nDownload the free RStudio desktop version from https://posit.co/download/rstudio-desktop/\n\nIf you have R and RStudio on your computer already, make sure that you have recently updated both.\nTo check your version of R, run the command getRversion() and compare your version to the newest version posted on https://cran.r-project.org/.\nIn RStudio, check for updates with the menu option Help &gt; Check for updates.\nIf you need to update either R or RStudio, then simply download a fresh version following the download links at the beginning of this section.",
+    "crumbs": [
+      "Access"
+    ]
+  },
+  {
+    "objectID": "computing-access.html#rrstudio",
+    "href": "computing-access.html#rrstudio",
+    "title": "R, RStudio, and GitHub Desktop",
+    "section": "",
+    "text": "I expect you to use RStudio to run R in this course. If you have taken STAT 120 or another STAT course, you have likely encountered and used the Maize server. For STAT 220, I highly encourage you to not use the Maize server and instead download your own version of R and RStudio. There are many reasons why your own version will be preferable for this class, but to list a few:\n\nthe computational needs for this class may at times (especially later in the term) collectively exceed what the Maize server can handle\npart of this course will involve using Git and GitHub, and for beginners (and even more advanced users!) I believe using a Git client is easier\nyou don’t have to have internet access or be on campus/VPN into campus to access RStudio\nif you use R post-Carleton, you won’t be working on Maize\n\nThat said, if you do not have a personal computer or if yours is particularly old and slow (I’ve done plenty of R coding on $250, 5+ year old laptops, so this likely will not impact you), then the Maize server is a great option. If you think your computer will not be up to the task for this class, skip to the Maize section of this page and follow those instructions.\n\nYou must download both R and RStudio. To do so, visit the sites below. Use the default download and install options for each, and make sure you are selecting the appropriate download for your operating system (Windows or MacOS).\n\nDownload the latest version of R for your operating system from https://cran.r-project.org/\nDownload the free RStudio desktop version from https://posit.co/download/rstudio-desktop/\n\nIf you have R and RStudio on your computer already, make sure that you have recently updated both.\nTo check your version of R, run the command getRversion() and compare your version to the newest version posted on https://cran.r-project.org/.\nIn RStudio, check for updates with the menu option Help &gt; Check for updates.\nIf you need to update either R or RStudio, then simply download a fresh version following the download links at the beginning of this section.",
+    "crumbs": [
+      "Access"
+    ]
+  },
+  {
+    "objectID": "computing-access.html#git-and-github",
+    "href": "computing-access.html#git-and-github",
+    "title": "R, RStudio, and GitHub Desktop",
+    "section": "Git and GitHub",
+    "text": "Git and GitHub\nGitHub is a cloud-based service for hosting git projects. It allows multiple users to share and contribute to projects and it is how you will be submitting homework assignments and projects for this class.\nIf you are using a local install of R/RStudio, then you will need to install GitHub Desktop for this class.\nBefore you do that, though, create a GitHub account at https://github.com/.\nInstalling GitHub Desktop and Setup\nGitHub Desktop is a Git client, which allows you to perform Git commands using a GUI instead of the command line. You can click the green “Download now” button at that link to download and install GitHub Desktop.\nOnce you have installed GitHub Desktop, you can learn more about setting it up here: https://docs.github.com/en/desktop/overview/getting-started-with-github-desktop.",
+    "crumbs": [
+      "Access"
+    ]
+  },
+  {
+    "objectID": "computing-access.html#latex",
+    "href": "computing-access.html#latex",
+    "title": "R, RStudio, and GitHub Desktop",
+    "section": "LaTeX",
+    "text": "LaTeX\nWhen using your own local version of R and RStudio, you need a LaTeX compiler to create a pdf document from a R Markdown or Quarto file.\nInstalling LaTeX (not needed if you are using the maize server)\nIf you don’t already have a tex package installed on your computer, the easiest option to create pdf’s is to use the tinytex R package. This can be installed with the following R commands (simply run them in the RStudio console):\n\ninstall.packages(\"tinytex\")\ntinytex::install_tinytex()  # install TinyTeX",
+    "crumbs": [
+      "Access"
+    ]
+  },
+  {
+    "objectID": "computing-access.html#maize",
+    "href": "computing-access.html#maize",
+    "title": "R, RStudio, and GitHub Desktop",
+    "section": "Maize",
+    "text": "Maize\nWe have a Carleton server hosting Rstudio at https://maize.mathcs.carleton.edu/. Your files on this account will be accessible as long as you are a student at Carleton. Use your Carleton credentials to access your account, and you need to either be on campus or use the Carleton VPN if not to use this server.\nVPN\nIf you use the Maize server and plan to do work off campus, you will need to use the Carleton VPN.\nTo install the GlobalProtect VPN follow directions provided by ITS.\nGit and LaTeX\nYou do not need to install Git or LaTeX if you use the Maize server, as these are already on campus computers. You can, by default, create pdf files from R Markdown or Quarto files when using the Maize server. However, you will not be able to use GitHub Desktop and will instead need to use Git at the command line. See the Command Line Git page on this website.",
+    "crumbs": [
+      "Access"
+    ]
+  },
+  {
+    "objectID": "computing-access.html#other-tangentially-related-information",
+    "href": "computing-access.html#other-tangentially-related-information",
+    "title": "R, RStudio, and GitHub Desktop",
+    "section": "Other Tangentially Related Information",
+    "text": "Other Tangentially Related Information\nLaTeX outside RStudio\nIf you’d like a stand alone LaTeX package, you could install the basic installations of either:\n\nMacTeX for Mac (3.2GB!)\nMiKTeX for Windows (190MB)\nYou could also write documents in LaTeX using Overleaf.\n\nYou may be interested in your own LaTeX if you are taking math classes or other classes where you’d like to incorporate a lot of mathematical symbols/equations into your writing. But you can actually do all of that in RStudio as well (albeit with slightly less/less obvious control over the layout and such).\nCommand Line Git\nFor this class, I do not recommend using Git at the command line (in fact, while I used to use Git this way, these days I myself even use GitHub Desktop), but there are some more advanced workflows that are easier to do using command line Git. These will not be relevant to the class, but if you are interested (now or way in the future), here is more information.\nInstalling Git\nDirections for both Windows & Mac here at http://happygitwithr.com/install-git.html.\n\nWindows users should follow Option 1 in 6.2.\nMac users can follow Option 1 in 6.3 if comfortable, otherwise follow Option 2\nLinux users can follow 6.4.",
+    "crumbs": [
+      "Access"
+    ]
+  },
+  {
+    "objectID": "commandline.html",
+    "href": "commandline.html",
+    "title": "Command Line Git",
+    "section": "",
+    "text": "This is a guide for students using the Maize server (or those who are otherwise interested in using Git at the command line) to setup Git and GitHub for use in Stat 220.\nIf you are using the maize RStudio server, then you can connect to GitHub without any extra software downloads. If you are using RStudio on your computer, then you will need to download Git software (as directed in Computing Access) to use GitHub connected projects.\nI will host all of our course materials on GitHub, and you will use GitHub to submit homework and collaborate on projects.",
+    "crumbs": [
+      "Command Line Git"
+    ]
+  },
+  {
+    "objectID": "commandline.html#getting-setup-with-git-and-github",
+    "href": "commandline.html#getting-setup-with-git-and-github",
+    "title": "Command Line Git",
+    "section": "Getting setup with Git and GitHub",
+    "text": "Getting setup with Git and GitHub\nIf you are not working on the maize RStudio server, then make sure that you have installed all of the software mentioned in Computing Access. In addition, you should install the usethis and gitcreds R packages.\nIf you plan to use command line Git, then you need to connect Git and GitHub by doing the following:\n\nIf you haven’t already, register for account on GitHub (https://github.com/). I recommend using a username that incorporates your name (e.g. emilylucindakurtz). Please use your Carleton email with this account (you can connect multiple emails to a single GitHub account)\nSetup options in Git by running the following code chunk in your console:\nlibrary(usethis)\nuse_git_config(user.name = \"Jane Doe\", user.email = \"jane@example.org\")\nchanging the first two lines to your own name and email (this should be the email associated with your GitHub account).\nIn order to commit and push to GitHub via R, you need to create a PAT (Personal Access Token). This is like a Password 2.0. When RStudio prompts you for your GitHub username and password, use your PAT instead.\n\nComplete the steps in Happy Git with R Ch 9.3 to get a personal access token. I recommend using the “classic” token, but either should work. You will need workflow, user, and repo scopes (permissions) for this class, and I recommend setting it for 90 days so you won’t need a new one through the end of the term. Make sure to save this somewhere safe!\n\nIt will be annoying to type your PAT in anytime you want to push to github. If you’re working on your own computer you can tell R to store your git credentials. First, save your name and email:\n\nuse_git_config(user.name = \"Jane Doe\", user.email = \"jane@example.org\")\nThen, run the following command:\ngitcreds::gitcreds_set()\nWhen prompted for your password, use your PAT from Step 3.\n&gt; gitcreds::gitcreds_set()\n\n? Enter password or token: ghp_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n-&gt; Adding new credentials...\n-&gt; Removing credentials from cache...\n-&gt; Done.\nTo see if things are set up correctly, run\nusethis::git_sitrep()\nand one of the results should be something like the following:\n── GitHub user \n• Default GitHub host: \"https://github.com\"\n• Personal access token for \"https://github.com\": &lt;discovered&gt;\n• GitHub user: \"aluby\"\n• Token scopes: \"repo\", \"user\", and \"workflow\"\n• Email(s): \"aluby@carleton.edu\"\nif instead of &lt;discovered&gt; you see &lt;unset&gt;, you may need to enter your PAT again.\n\n\nAcknowledgements\nMost of this content in this guide was taken from https://github.com/jfiksel/github-classroom-for-students and edited by Adam Loy for our classroom use. and is licensed under the CC BY-NC 3.0 Creative Commons License.",
+    "crumbs": [
+      "Command Line Git"
+    ]
+  },
+  {
+    "objectID": "computing-cheatsheets.html",
+    "href": "computing-cheatsheets.html",
+    "title": "R cheatsheets",
+    "section": "",
+    "text": "The following cheatsheets come from https://posit.co/resources/cheatsheets. We won’t cover every function and functionality listed on them, but you might still find them useful as references.",
+    "crumbs": [
+      "Cheatsheets"
+    ]
+  },
+  {
+    "objectID": "r-basics-refresher.html",
+    "href": "r-basics-refresher.html",
+    "title": "R Basics",
+    "section": "",
+    "text": "In your previous statistics course at Carleton, you likely loaded at least one add-on R package. In this course, we’ll use a lot of tools found in the tidyverse suite of R packages. To load many of these packages at once, you can use the library(&lt;package_name&gt;) command. So to load the tidyverse we run:\n\nlibrary(tidyverse)\n\n\n\n\n\n\n\nNote\n\n\n\nAbove we see a lot of extra info printed when we load the tidyverse. These messages are simply telling you what packages are now available to you and warning you that a few functions (e.g., filter) have been replaced by the tidyverse version. We’ll see how to suppress these messages later."
+  },
+  {
+    "objectID": "r-basics-refresher.html#loading-r-packages",
+    "href": "r-basics-refresher.html#loading-r-packages",
+    "title": "R Basics",
+    "section": "",
+    "text": "In your previous statistics course at Carleton, you likely loaded at least one add-on R package. In this course, we’ll use a lot of tools found in the tidyverse suite of R packages. To load many of these packages at once, you can use the library(&lt;package_name&gt;) command. So to load the tidyverse we run:\n\nlibrary(tidyverse)\n\n\n\n\n\n\n\nNote\n\n\n\nAbove we see a lot of extra info printed when we load the tidyverse. These messages are simply telling you what packages are now available to you and warning you that a few functions (e.g., filter) have been replaced by the tidyverse version. We’ll see how to suppress these messages later."
+  },
+  {
+    "objectID": "r-basics-refresher.html#creating-and-naming-objects",
+    "href": "r-basics-refresher.html#creating-and-naming-objects",
+    "title": "R Basics",
+    "section": "Creating and naming objects",
+    "text": "Creating and naming objects\nAll R statements where you create objects have the form:\n\nobject_name &lt;- value\n\nAt first, we’ll be creating a lot of data objects. For example, we an load a data set containing the ratings for each episode of The Office using the code\n\noffice_ratings &lt;- readr::read_csv(\"https://raw.githubusercontent.com/rfordatascience/tidytuesday/master/data/2020/2020-03-17/office_ratings.csv\")\n\nIn this class you will be creating a lot of objects, so you’ll need to come up with names for those objects. Trying to think of informative/meaningful names for objects is hard, but necessary work! Below are the fundamental rules for naming objects in R:\n\nnames can’t start with a number\nnames are case-sensitive\nsome common letters are used internally by R and should be avoided as variable names (c, q, t, C, D, F, T, I)\nThere are reserved words that R won’t let you use for variable names (for, in, while, if, else, repeat, break, next)\nR will let you use the name of a predefined function—but don’t do it!\n\nYou can always check to see if you the name you want to use is already taken via exists():\nFor example lm exists\n\nexists(\"lm\")\n\n[1] TRUE\n\n\nbut carleton_college doesn’t.\n\nexists(\"carleton_college\")\n\n[1] FALSE\n\n\nThere are also a lot of naming styles out there, and if you have coded in another language, you may have already developed a preference. Below is an illustration by Allison Horst\n\n\n\n\n\n\n\n\nI generally follow the tidyverse style guide, so you’ll see that I use only lowercase letters, numbers, and _ (snake case)."
+  },
+  {
+    "objectID": "r-basics-refresher.html#overviews-of-data-frames",
+    "href": "r-basics-refresher.html#overviews-of-data-frames",
+    "title": "R Basics",
+    "section": "Overviews of data frames",
+    "text": "Overviews of data frames\nAbove, you loaded in a data set called office_ratings. Data sets are stored as a special data structure called a data frame. Data frames are the most-commonly used data structure for data analysis in R. For now, think of them like spreadsheets.\nOnce you have your data frame, you can get a quick overview of it using a few commands (below I use data_set as a generic placeholder for the data frame’s name):\n\n\n\n\n\n\nCommand\nDescription\n\n\n\nhead(data_set)\nprint the first 6 rows\n\n\ntail(data_set)\nprint the last 6 rows\n\n\nglimpse(data_set)\na quick overview where columns run down the screen and the data values run across. This allows you to see every column in the data frame.\n\n\nstr(data_set)\na quick overview like glimpse(), but without some of the formatting\n\n\nsummary(data_set)\nquick summary statistics for each column\n\n\ndim(data_set)\nthe number of rows and columns\n\n\nnrow(data_set)\nthe number of rows\n\n\nncol(data_set)\nthe number of columns"
+  },
+  {
+    "objectID": "r-basics-refresher.html#tibbles",
+    "href": "r-basics-refresher.html#tibbles",
+    "title": "R Basics",
+    "section": "Tibbles",
+    "text": "Tibbles\nA tibble, or a tbl_df is another version of a data frame which is used by default in a lot of the tidyverse packages that we’ll use.\n\nTibbles are data.frames that are lazy and surly: they do less (i.e. they don’t change variable names or types, and don’t do partial matching) and complain more (e.g. when a variable does not exist). This forces you to confront problems earlier, typically leading to cleaner, more expressive code. Tibbles also have an enhanced print() method which makes them easier to use with large datasets containing complex objects.\n\n\n\n\n\n\n\nNone Check point\n\n\n\nRun the above commands on the office_ratings data set. Compare and contrast the information returned by each command.\n\n\n\n\n\n\n\n\nTipGetting a spreadsheet\n\n\n\nIn RStudio, you can run the command View(data_set) to pull up a spreadsheet representation of a data frame. You can also click on the name of the data frame in the Environment pane. This can be a great way help you think about the data, and even has some interactive functions (e.g., filtering and searching); however, never include View(data_set) in an .Rmd file!!\n\n\n\n\n\n\n\n\nNoteReview from intro stats\n\n\n\nIn intro stats we used the terms cases (or observations) and variables to describe the rows and columns of a data frame, respectively."
+  },
+  {
+    "objectID": "r-basics-refresher.html#extracting-pieces-of-data-frames",
+    "href": "r-basics-refresher.html#extracting-pieces-of-data-frames",
+    "title": "R Basics",
+    "section": "Extracting pieces of data frames",
+    "text": "Extracting pieces of data frames\nSince data frames are the fundamental data structure for most analyses in R, it’s important to know how to work with them. You already know how to get an overview of a data frame, but that isn’t always very informative. Often, you want to extract pieces of a data frame, such as a specific column or row.\nExtracting rows\nData frames can be indexed by their row/column numbers. To extract elements of a data frame, the basic syntax is data_set[row.index, column.index]. So, to extract the 10th row of office_ratings we run\n\noffice_ratings[10, ]\n\n# A tibble: 1 × 6\n  season episode title    imdb_rating total_votes air_date  \n   &lt;dbl&gt;   &lt;dbl&gt; &lt;chr&gt;          &lt;dbl&gt;       &lt;dbl&gt; &lt;date&gt;    \n1      2       4 The Fire         8.4        2713 2005-10-11\n\n\nNotice that to extract an entire row, we leave the column index position blank.\nWe can also extract multiple rows by creating a vector of row indices. For example, we can extract the first 5 rows via\n\noffice_ratings[1:5, ]\n\n# A tibble: 5 × 6\n  season episode title         imdb_rating total_votes air_date  \n   &lt;dbl&gt;   &lt;dbl&gt; &lt;chr&gt;               &lt;dbl&gt;       &lt;dbl&gt; &lt;date&gt;    \n1      1       1 Pilot                 7.6        3706 2005-03-24\n2      1       2 Diversity Day         8.3        3566 2005-03-29\n3      1       3 Health Care           7.9        2983 2005-04-05\n4      1       4 The Alliance          8.1        2886 2005-04-12\n5      1       5 Basketball            8.4        3179 2005-04-19\n\n\nHere, 1:5 create a sequence of integers from 1 to 5.\nWe could also specify arbitrary row index values by combing the values into a vector. For example, we could extract the 1st, 13th, 64th, and 128th rows via\n\noffice_ratings[c(1, 13, 64, 128), ]\n\n# A tibble: 4 × 6\n  season episode title            imdb_rating total_votes air_date  \n   &lt;dbl&gt;   &lt;dbl&gt; &lt;chr&gt;                  &lt;dbl&gt;       &lt;dbl&gt; &lt;date&gt;    \n1      1       1 Pilot                    7.6        3706 2005-03-24\n2      2       7 The Client               8.6        2631 2005-11-08\n3      4      13 Job Fair                 7.9        1977 2008-05-08\n4      7      11 Classy Christmas         8.9        2138 2010-12-09\n\n\nExtracting columns\nSimilar to extracting rows, we can use a numeric index to extract the columns of a data frame. For example, to extract the 3rd column, we can run\n\noffice_ratings[,3]\n\n# A tibble: 188 × 1\n   title            \n   &lt;chr&gt;            \n 1 Pilot            \n 2 Diversity Day    \n 3 Health Care      \n 4 The Alliance     \n 5 Basketball       \n 6 Hot Girl         \n 7 The Dundies      \n 8 Sexual Harassment\n 9 Office Olympics  \n10 The Fire         \n# ℹ 178 more rows\n\n\nAlternatively, we can pass in the column name in quotes instead of the column number\n\noffice_ratings[,\"title\"]\n\n# A tibble: 188 × 1\n   title            \n   &lt;chr&gt;            \n 1 Pilot            \n 2 Diversity Day    \n 3 Health Care      \n 4 The Alliance     \n 5 Basketball       \n 6 Hot Girl         \n 7 The Dundies      \n 8 Sexual Harassment\n 9 Office Olympics  \n10 The Fire         \n# ℹ 178 more rows\n\n\nNotice that the extracted column is still formatted as a data frame (or tibble). If you want to extract the contents of the column and just have a vector of titles, you have a few options.\n\nYou could use double brackets with the column number:\n\n\noffice_ratings[[3]]\n\n\nYou could use double brackets with the column name in quotes:\n\n\noffice_ratings[[\"title\"]]\n\n\nYou could use the $ extractor with the column name (not in quotes):\n\n\noffice_ratings$title\n\n\n\n\n\n\n\nNone Check point\n\n\n\n\nExtract the 35th row of office_ratings.\nExtract rows 35, 36, 37, and 38 of office_ratings.\nExtract the imdb_rating column from office ratings using the column index number.\nExtract the imdb_rating column from office ratings using the column name."
+  },
+  {
+    "objectID": "r-basics-refresher.html#lists",
+    "href": "r-basics-refresher.html#lists",
+    "title": "R Basics",
+    "section": "Lists",
+    "text": "Lists\nIt turns out that data frames are special cases of lists, a more general data structure. In a data frame, each column is an element of the data list and each column must be of the same length. In general, lists can be comprised of elements of vastly different lengths and data types.\nAs an example, let’s construct a list of the faculty in the MAST department and what is being taught this winter.\n\nstat_faculty &lt;- c(\"Kelling\", \"Loy\", \"Luby\", \"Poppick\", \"St. Clair\", \"Wadsworth\")\nstat_courses &lt;- c(120, 220, 230, 250, 285, 330)\nmath_faculty &lt;- c(\"Brooke\", \"Davis\", \"Egge\", \"Gomez-Gonzales\", \"Haunsperger\", \"Johnson\", \n                  \"Meyer\", \"Montee\", \"Shrestha\",\"Terry\", \"Thompson\", \"Turnage-Butterbaugh\")\nmath_courses &lt;- c(101, 106, 111, 120, 210, 211, 232, 236, 240, 241, 251, 321, 333, 395)\n\nmast &lt;- list(stat_faculty = stat_faculty, stat_courses = stat_courses, \n             math_faculty = math_faculty, math_courses = math_courses)\n\nOverview of a list\nYou can get an overview of a list a few ways:\n\n\nglimpse(list_name) and str(list_name) list the elements of the list and the first few entries of each element.\n\n\nglimpse(mast)\n\nList of 4\n $ stat_faculty: chr [1:6] \"Kelling\" \"Loy\" \"Luby\" \"Poppick\" ...\n $ stat_courses: num [1:6] 120 220 230 250 285 330\n $ math_faculty: chr [1:12] \"Brooke\" \"Davis\" \"Egge\" \"Gomez-Gonzales\" ...\n $ math_courses: num [1:14] 101 106 111 120 210 211 232 236 240 241 ...\n\n\n\n\nlength(list_name) will tell you how many elements are in the list\n\n\nlength(mast)\n\n[1] 4\n\n\nExtracting elements of a list\nSince data frames are lists, you’ve already seen how to extract elements of a list. For example, to extract the stat_faculty you could run\n\nmast[[1]]\n\n[1] \"Kelling\"   \"Loy\"       \"Luby\"      \"Poppick\"   \"St. Clair\" \"Wadsworth\"\n\n\nor\n\nmast[[\"stat_faculty\"]]\n\n[1] \"Kelling\"   \"Loy\"       \"Luby\"      \"Poppick\"   \"St. Clair\" \"Wadsworth\"\n\n\n\n\n\n\n\n\nNote\n\n\n\nIf you had only used a single bracket above, the returned object would still be a list, which is typically not what we would want.\n\nmast[1]\n\n$stat_faculty\n[1] \"Kelling\"   \"Loy\"       \"Luby\"      \"Poppick\"   \"St. Clair\" \"Wadsworth\"\n\n\n\n\n\n\n\n\n\n\nNone Check point\n\n\n\nExtract the statistics courses offered this term."
+  },
+  {
+    "objectID": "r-basics-refresher.html#vectors",
+    "href": "r-basics-refresher.html#vectors",
+    "title": "R Basics",
+    "section": "Vectors",
+    "text": "Vectors\nThe columns of the office_ratings data frame and the elements of the mast list were comprised of (atomic) vectors. Unlike lists, all elements within a vector share the same type. For example, all names in the stat_faculty vector were character strings and all ratings in the imdb_rating column were numeric. We’ll deal with a variety of types of vectors in this course, including:\n\nnumeric\ncharacter (text)\nlogical (TRUE/FALSE)\n\nExtracting elements of a vector\nJust like with lists (and therefore data frames), we use brackets to extract elements from a vector. As an example, let’s work with the title column from office_ratings.\n\ntitle &lt;- office_ratings$title # vector of titles\n\nTo extract the 111th title, we run\n\ntitle[111]\n\n[1] \"New Leads\"\n\n\nor two extract the 100th through 111th titles, we run\n\ntitle[100:111]\n\n [1] \"Double Date\"          \"Murder\"               \"Shareholder Meeting\" \n [4] \"Scott's Tots\"         \"Secret Santa\"         \"The Banker\"          \n [7] \"Sabre\"                \"Manager and Salesman\" \"The Delivery: Part 1\"\n[10] \"The Delivery: Part 2\" \"St. Patrick's Day\"    \"New Leads\"           \n\n\nNegative indices\nSometimes, we want to “kick out” elements of our vector. To do this, we can use a negative index value. For example,\n\ntitle[-1]\n\nreturns all but the first title—that is, it kicks out the first title. To kick out multiple elements, we need to negate a vector of indices. For example, below we kick out the first 10 titles\n\ntitle[-c(1:10)]\n\nAnd now we kick out the 5th, 50th, and 150th titles\n\ntitle[-c(5, 50, 150)]\n\nThis idea can be adapted to lists and data frames. For example, to kick out the first row of office_ratings, we run\n\noffice_ratings[-1,]\n\n# A tibble: 187 × 6\n   season episode title             imdb_rating total_votes air_date  \n    &lt;dbl&gt;   &lt;dbl&gt; &lt;chr&gt;                   &lt;dbl&gt;       &lt;dbl&gt; &lt;date&gt;    \n 1      1       2 Diversity Day             8.3        3566 2005-03-29\n 2      1       3 Health Care               7.9        2983 2005-04-05\n 3      1       4 The Alliance              8.1        2886 2005-04-12\n 4      1       5 Basketball                8.4        3179 2005-04-19\n 5      1       6 Hot Girl                  7.8        2852 2005-04-26\n 6      2       1 The Dundies               8.7        3213 2005-09-20\n 7      2       2 Sexual Harassment         8.2        2736 2005-09-27\n 8      2       3 Office Olympics           8.4        2742 2005-10-04\n 9      2       4 The Fire                  8.4        2713 2005-10-11\n10      2       5 Halloween                 8.2        2561 2005-10-18\n# ℹ 177 more rows\n\n\nor to kick out the math courses from the mast list we run\n\nmast[-4]\n\n$stat_faculty\n[1] \"Kelling\"   \"Loy\"       \"Luby\"      \"Poppick\"   \"St. Clair\" \"Wadsworth\"\n\n$stat_courses\n[1] 120 220 230 250 285 330\n\n$math_faculty\n [1] \"Brooke\"              \"Davis\"               \"Egge\"               \n [4] \"Gomez-Gonzales\"      \"Haunsperger\"         \"Johnson\"            \n [7] \"Meyer\"               \"Montee\"              \"Shrestha\"           \n[10] \"Terry\"               \"Thompson\"            \"Turnage-Butterbaugh\"\n\n\nLogical indices\nIt’s great to be able to extract (or omit) elements using indices, but sometimes we don’t know what index value we should use. For example, if you wanted to extract all of the 300-level statistics courses from the stat_courses vector, you would need to manually determine that positions 2:5 meet that requirement. That’s a lot of work! A better alternative is to allow R to find the elements meeting that requirement using logical operators. Below is a table summarizing common logical operators in R.\n\n\nComparison\nMeaning\n\n\n\n&lt;\nless than\n\n\n&gt;\ngreater than\n\n\n&lt;=\nless than or equal to\n\n\n&gt;=\ngreater than or equal to\n\n\n==\nis equal to\n\n\n!=\nnot equal to\n\n\n\nIn order to extract the 300-level statistics courses, we’ll take two steps:\n\nWe’ll determine whether each course is numbered at least 300,\nthen we’ll use that sequence of TRUEs/FALSEs to extract the course.\n\nSo, first we use the logical operator &gt;= to compare stat_courses and 300. This returns TRUE if the element meets the specification and FALSE otherwise.\n\nstat_courses &gt;= 300\n\n[1] FALSE FALSE FALSE FALSE FALSE  TRUE\n\n\nNow, we can use this vector as our index. Only the TRUE elements will be extracted:\n\nstat_courses[stat_courses &gt;= 300]\n\n[1] 330\n\n\nThe same idea can be used with data frames and lists, just remember how to format the brackets and indices!\n\n\n\n\n\n\nNone Check point\n\n\n\n\nExtract all statistics courses below 250 from stat_courses.\nExtract all math courses except for 240 (probability) from math_courses.\nExtract all rows from season 3 of The Office."
   }
 ]
