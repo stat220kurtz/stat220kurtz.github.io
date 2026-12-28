@@ -131,7 +131,7 @@ There are two classes that you *must* make every attempt to attend. These are th
 
 You will each get 3 tokens for the term. If using a token for an extension, you must submit the [token request form](https://forms.gle/GrYXUyMtLATkhq8e7) **before** the assignment/project/check-in is due. If using a token for a portfolio project revision, you must submit the form within a week of receiving your grade on the project. You will receive a confirmation email of your token request submission as a receipt that one token has been spent. Do not wait for a personal response for me. So long as you have submitted the request within the time frame outlined above, you are good to go with the extension or revision plan.
 
--   Turning in a token provides either (a) a 48-hour extension on a homework assignment, portfolio project, or final project milestone check-in, or (b) a revision on a portfolio project
+-   Turning in a token provides either (a) a 72-hour extension on a homework assignment, portfolio project, or final project milestone check-in, or (b) a revision on a portfolio project
 -   Tokens cannot be used for the final project due-date
 -   You can only revise a portfolio project; you cannot revise homeworks, the final project, or final project milestone check-ins.
 -   You can revise the same portfolio project multiple times, if needed, but you must spend a token each time.
